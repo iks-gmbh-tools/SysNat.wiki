@@ -22,11 +22,9 @@ Comment: This is a first Test.
 `@LanguageTemplate("Click main item ^^.");`
 
 `public void clickMainMenuItem(String item); {`
-
     executableExample.clickMainMenuItem(item);
 
     executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked.");
-
 `}`
 
 10. Contact a domain expert and start a collaboration so that she or he defines what to test from a business point of view and you control the test application from the technical point of view (i.e. assure that the java code really performs the designated actions).
