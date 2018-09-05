@@ -23,9 +23,9 @@ Comment: This is a first Test.
 
 `public void clickMainMenuItem(String item); {`
 
-    `executableExample.clickMainMenuItem(item);`
+    executableExample.clickMainMenuItem(item);
 
-    `executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked.");`
+    executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked.");
 
 `}`
 
