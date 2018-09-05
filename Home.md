@@ -1,6 +1,6 @@
 # Software SYStems controlled by NATural language for TESTING
 ***
-SysNatTesting (or in short: SysNat or SNT) is a testing tool that supports BDD and DDD.
+SysNatTesting (or in short: SysNat or SNT) is a ATDD/BDD testing tool with the following features:
 
 **It** let you formulate system behaviour in a natural language DSL that is executable.
 
