@@ -30,16 +30,18 @@ Copyright by [IKS GmbH](https://www.iks-gmbh.com)
 
 Licenced under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
-Supported OSs: Windows
+Supported OS: Windows
 
-Supported JVMs: 1.8
+Supported JVMs: 1.8 (and higher)
  
 ***
 
 **Further information**
 
 [[How to apply it (User Guide)]]
+
 [[How to set it up (Developer Guide)]]
+
 [[How is it designed (Architectural guide)]]
  
 ***
