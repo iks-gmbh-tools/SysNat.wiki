@@ -1,2 +1,2 @@
-# SNT User Guide
+### SNT User Guide
 * * *
