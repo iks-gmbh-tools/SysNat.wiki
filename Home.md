@@ -40,7 +40,7 @@ Supported JVMs: 1.8 (and higher)
 
 [[How to set it up (Developer Guide)]]
 
-[[How is it designed (Architectural guide)]]
+[[How it is designed (Architectural guide)]]
  
 ***
 
