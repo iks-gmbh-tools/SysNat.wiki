@@ -1,4 +1,5 @@
-# software SYSstems controlled by NATural language for TESTING
+# Systems of software controlled by natural language for testing
+# ---                               ---                  -------
 ***
 SysNatTesting (or in short: SysNat or SNT) is a testing tool that supports BDD and DDD.
 
