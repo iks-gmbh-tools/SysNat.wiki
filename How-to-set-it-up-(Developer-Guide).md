@@ -19,11 +19,11 @@ Comment: This is a first Test.
 8. Restart SysNatTesting again (if new natural language instruction and java method match, then the test result will contain no error).
 9. Implement the body of the new java method (Use the guicontroller functions to manipulate the gui and do not forget to create a report message for each gui action). For instance:
 
- @LanguageTemplate("Click main item ^^.");
- public void clickMainMenuItem(String item); {
-    executableExample.clickMainMenuItem(item);
-    executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked.");
- }
+`@LanguageTemplate("Click main item ^^.");`
+`public void clickMainMenuItem(String item); {`
+    `executableExample.clickMainMenuItem(item);`
+    `executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked.");`
+`}`
 
 10. Contact a domain expert and start a collaboration so that she or he defines what to test from a business point of view and you control the test application from the technical point of view (i.e. assure that the java code really performs the designated actions).
 
