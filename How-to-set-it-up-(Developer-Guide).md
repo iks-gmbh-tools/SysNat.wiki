@@ -1,10 +1,9 @@
+The basic task of a developer working with SysNatTesting is to shield non-technical SNT-users from technical details.
+Concretely, this means
 
-### General setup
-1. Clone or download the sources.
-2. Import the projects is maven projects into IDE (Eclipse or IntelliJ).
-3. Make sure that all class level, module level and system level tests run successful.
-4. Create a launch configuration for the main class _SysNatTestingExecutor_ and run it.
-5. Use the ConfigSettingsDialog to select one of the predefined test applications, start the test execution and view the test result that is launched automatically after test execution.
+[[The general setup]]
+
+[[Introducing a new application under test]]
 
 ### Test-Application-Specific Setup
 1. Open file _SysNatExecutableExample/settings.config_ and add a new test application name to the list of names already present (let us assume that the application name is e.g. _MyTestApp_).
