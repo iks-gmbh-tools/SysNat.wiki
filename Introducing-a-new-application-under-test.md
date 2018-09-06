@@ -1,3 +1,5 @@
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
+* * *
 ### How to set up a new test application?
 
 1. In your local workspace, open _settings.config_ in [SysNatExecutableExample](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples) and add a new test application name to the list of names already present (let us assume that the new application name is e.g. _MyTestApp_).
