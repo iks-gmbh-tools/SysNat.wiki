@@ -8,12 +8,15 @@
 
 4. Create a new folder with a new empty executable example file which is going to contain the natural language instructions that control the test application. Name it _MyTestApp/FirstTest.nlxx_ and located in [the executable example directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/ExecutableExamples).
 
-5. For a smoke test of this test application setup put the following two lines into the new empty executable example file
 
-'XXID: <filename>'
-'Comment: This is a first test.'
+### Smoke test of the new test application setup
 
-5. Start SysNatTesting, select MyTestApp in the ConfigSettingsDialog, start the test execution and view the test result. The test report is expected to be launched automatically containing the information of one successfully executed test and the test execution details (which is only one line of comment for the smoke test).
+1. Put the following two lines into the nnewly created and still empty executable example file _FirstTest.nlxx_:
+
+`XXID: <filename>`
+`Comment: This is a first test.`
+
+2. Start SysNatTesting, in the ConfigSettingsDialog select _MyTestApp_, start the test execution and view the test result. The test report is launched automatically containing the information of one successfully executed test and the test execution details (which is currently only one line of comment for the smoke test).
 
 
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
