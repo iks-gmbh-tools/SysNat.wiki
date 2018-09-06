@@ -5,4 +5,7 @@ This statement has several concrete facets:
 
 [[Introducing a new application under test]]
 
+[[Introducing a new language pattern]]
+
+
 [Back](https://github.com/iks-github/SysNatTesting/wiki)
