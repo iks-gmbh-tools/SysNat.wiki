@@ -1,0 +1,20 @@
+How to introduce a new language pattern?
+
+1. Add a single new line into a existing executable example file (e.g. _FirstTest.nlxx).
+2. Restart SysNatTesting and the test execution.
+3. The execution fails and an error message suggests to add a new method to language template container (e.g. _MyTestAppBasics.java_).
+4. Copy the lines of code from the error message's suggestion into the language container.
+5. Rename of the method so that the name explains what is executed when other method is called.
+6. Implement the body of the new java method (Use the guicontroller functions to manipulate the gui and do not forget to create a report message for each gui action). For instance:
+
+`@LanguageTemplate("Click main item ^^.");`
+
+`public void clickMainMenuItem(String item); {`
+
+    executableExample.clickMainMenuItem(item);
+
+    executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked.");`
+
+`}`
+
+7. Restart SysNatTesting end of the test execution. If natural language instruction from the nlxx-file and the new java method match, then the test execution will be successful and the test result will contain one more line of details.
