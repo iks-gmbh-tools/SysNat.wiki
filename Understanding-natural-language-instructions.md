@@ -1,0 +1,13 @@
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
+* * *
+- Each line within a nlxx-file is regarded as a natural language instruction.
+- The single exception is that textual description of a Feature or Behaviour in the header of nlxx-files.
+- A natural language instruction may be represented by any sequence of characters.
+- A single instruction line may contain any number of data values or references on data objects.
+- Data values and references on data objects must be indicated by corresponding symbols.
+- All characters within two quotation marks are regarded as a data value (e.g. This is a "A data value").
+- All characters within the < and > symbol are regarded as a specification of an data object (e.g. An <order> is created).
+- All characters within two apostrophies are regarded as a reference on a data object (e.g. The 'order' contains the order number "123").
+* * *
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
+
