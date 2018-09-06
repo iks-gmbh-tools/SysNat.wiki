@@ -11,7 +11,7 @@
 
 ### Smoke test of the new test application setup
 
-1. Put the following two lines into the nnewly created and still empty executable example file _FirstTest.nlxx_:
+1. Put the following two lines into the newly created and still empty executable example file _FirstTest.nlxx_:
 
 `XXID: <filename>`
 
