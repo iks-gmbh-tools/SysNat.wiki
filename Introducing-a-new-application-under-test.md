@@ -1,0 +1,19 @@
+### How to set up a new test application?
+
+1. In your local workspace, open _settings.config_ in [SysNatExecutableExample](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples) and add a new test application name to the list of names already present (let us assume that the new application name is e.g. _MyTestApp_).
+
+2. Create a new properties file _MyTestApp.properties_ in [the execution properties directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.test.runtime.environment/src/main/resources/execution_properties) (you may copy an existing properties file and adapt the property value).
+
+3. Create a new source code package with a new Java file which represents a language template container. Name it _MyTestApp/MyTestAppBasics.java and locate it in [the language template package](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates). You may copy an existing language container Java file and delete all existing methods in it.
+
+4. Create a new folder with a new empty executable example file which is going to contain the natural language instructions that control the test application. Name it _MyTestApp/FirstTest.nlxx_ and located in [the executable example directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/ExecutableExamples).
+
+5. For a smoke test of this test application setup put the following two lines into the new empty executable example file
+
+'XXID: <filename>'
+'Comment: This is a first test.'
+
+5. Start SysNatTesting, select MyTestApp in the ConfigSettingsDialog, start the test execution and view the test result. The test report is expected to be launched automatically containing the information of one successfully executed test and the test execution details (which is only one line of comment for the smoke test).
+
+
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
