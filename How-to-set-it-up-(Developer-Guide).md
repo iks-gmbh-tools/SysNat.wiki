@@ -13,6 +13,8 @@ The last of these procedures will belong to the everyday work (at least until a 
 
 [[Understanding natural language instructions]]
 
+[[Understanding the match of template and instruction]]
+
 * * *
 
 [Back](https://github.com/iks-github/SysNatTesting/wiki)
