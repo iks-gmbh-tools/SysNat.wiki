@@ -10,6 +10,7 @@ This abstract task has several concrete facets which explained by the following 
 The last of these procedures will belong to the everyday work (at least until a sufficient natural language DSL is established). For a better understanding of this procedure have the following background in mind:
 
 [[Understanding language templates]]
+
 [[Understanding natural language instructions]]
 
 * * *
