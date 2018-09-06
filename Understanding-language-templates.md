@@ -1,3 +1,5 @@
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
+* * *
 ### What is a language template?
 
 - A language template represents a wording pattern which can be used in nlxx-files to control the test application.
