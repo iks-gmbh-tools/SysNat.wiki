@@ -6,4 +6,5 @@
 4. Create a launch configuration for the main class _SysNatTestingExecutor_ and run it.
 5. Use the ConfigSettingsDialog to select one of the predefined test applications, start the test execution and view the test result that is launched automatically after test execution.
 
+* * *
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
