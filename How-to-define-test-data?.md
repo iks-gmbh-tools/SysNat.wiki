@@ -49,7 +49,7 @@ If there are two or more dataset loaded the reference must contain the datasets 
     Enter in field "Name" the value "OrderData_1:name".
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F)
 
 [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)
 
