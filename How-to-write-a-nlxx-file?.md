@@ -25,5 +25,5 @@ For each XX definition some meta-information is required. For example, a unique 
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
 
-[Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-formulate-natural-language-instructions%3F)
 
