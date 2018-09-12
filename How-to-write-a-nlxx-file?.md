@@ -2,12 +2,12 @@
 * * *
 A nlxx file with more than one XX must be introduced with the instruction "Behaviour: <Short description or behaviour ID>". After this introducing behaviour instruction you may give a description of the system's behaviour or add meta-information about the behaviour. You may use an arbitrary number of lines for the purpose. A well structured nlxx with more than XX looks that way:
 
-    `Behaviour: Create a new order
+    Behaviour: Create a new order
     Requirement 1.2.3
     User story: As a customer, I wish to create an order in order to start a business process.
     The order management view allows to create new orders in several ways.`
- ``
- `XXID: Press create order button`
+    
+    XXID: Press create order button`
  `...`
  ``
  `XXID: Click create order menu`
