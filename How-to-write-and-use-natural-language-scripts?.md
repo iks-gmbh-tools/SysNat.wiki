@@ -1,10 +1,10 @@
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
-Natural language scripts are sequence of natural language instructions that are stored in a nls-file. When writing NL scripts, you should avoid using hardcoded test data - use value references to load datasets instead. The content of NL scripts looks like a nlxx file but lacks an header. Imagine you have written and NL script called "Create order.nls". Now you can reuse this script any time with different data. For the purpose different alternatives exist:
+Natural language (NL) scripts are sequence of natural language instructions that are stored in a nls-file. When writing NL scripts, you should avoid using hardcoded test data - use value references to load datasets instead. The content of NL scripts looks like a nlxx file but lacks an header. Imagine you have written and NL script called "Create order.nls". Now you can reuse this script any time with different data. For the purpose different alternatives exist:
 
-A) Using stage instruction "TestData"
+**A) Using stage instruction "TestData"**
 
-B) Defining test data with script call.
+**B) Defining test data with script call.**
 
 **A1)**
 
