@@ -33,6 +33,8 @@ Excel- files must be located in the directory "./testdata/<test application>" or
 
 TODO: add Excel documatation
 
+* * *
+
 To import data  from data or Excel files use the stage instruction "TestData", e.g. 
 
     XXID: Create new Order
