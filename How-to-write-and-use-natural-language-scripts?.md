@@ -47,7 +47,7 @@ Those three variants do the same: they all call an instruction that executes the
     
     "Create order" with "StandardOrderData"  and
        name=Donald
-       name=49
+       age=49
     .
 
 In the last variant, two values of the imported StandardOrderData are overwritten in order to create a special context.
