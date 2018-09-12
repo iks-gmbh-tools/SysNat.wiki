@@ -1,8 +1,8 @@
-### How to set up SysNat initially?
+## How to set up SysNat initially?
 
 If you setup SysNat for you team, you have to make the initial decision whether your non-technical colleagues work with an IDE or with a "simple" text editor (e.g. Notepad++). In the last case SysNat is started by a batch file, in the first case by a launch configuration of the IDE (e.g. Eclipse or IntelliJ).
 
-# Setup with IDE
+### Setup with IDE
 1. Clone or download the [workspace sources](https://github.com/iks-github/SysNatTesting/tree/master/workspace).
 2. Import the projects is maven projects into IDE (Eclipse or IntelliJ).
 3. Make sure that all class level, module level and system level tests run successful.
@@ -11,7 +11,7 @@ If you setup SysNat for you team, you have to make the initial decision whether 
 6. Configure the view of your IDE for an easy use for non-technical team members. This is done by hiding development tools in the toolbar and of the pop down menus of the project editor. Useful non-development tools in the toolbar that are valuable for non-technicians are for instance "Save", "Save All", "Run", "Search", "Last edit location", "Back", "Forward". Non-useful tools are typical for development such as "Debug", "New Java Class", "New Java Package".
 
 
-# Setup with Notepad++
+### Setup with Notepad++
 This site is under construction
 
 
