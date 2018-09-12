@@ -55,5 +55,5 @@ In the last B variant, two values of the imported StandardOrderData are overwrit
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-define-test-data%3F)
 
-[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-parametrized-tests%3F)
 
