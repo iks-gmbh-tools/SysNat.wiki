@@ -7,3 +7,6 @@ Each test case consists of two or more test phases. Typically, there are even th
 3. Compare the action's outcome will the test's expectation
 
 For this ubiquitous pattern in testing there exist different pattern names. One is called Arrange-Act-Assert, another is called Given-When-Then.
+* * *
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
