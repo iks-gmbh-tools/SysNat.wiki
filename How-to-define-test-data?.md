@@ -51,5 +51,5 @@ If there are two or more dataset loaded the reference must contain the datasets 
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
 
-[Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)
 
