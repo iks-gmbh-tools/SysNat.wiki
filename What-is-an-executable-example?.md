@@ -1,0 +1,9 @@
+An executable example can be regarded as a test case or a scenario for the system under test. It describes a detail of the system's behaviour and contains expectations of the behaviour's outcome. Thus, each test case represents an example and SysNat together with a developer of your team make this example executable. A executable example (in short XX) consists of an unique ID (called XXID) and a list of natural language instructions. If your system under test (the test application) has a graphical user interface (GUI), you can watch during execution how your natural language instructions controls test application's GUI. 
+
+Each test case consists of two or more test phases. Typically, there are even three phases: 
+
+1. Arrange preconditions (setting up the test context)
+2. Perform the action(s) under test
+3. Compare the action's outcome will the test's expectation
+
+For this ubiquitous pattern in testing there exist different pattern names. One is called Arrange-Act-Assert, another is called Given-When-Then.
