@@ -1,0 +1,55 @@
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+* * *
+There are two very different kinds of styles how tests can be formulated in natural language. Although those two kinds clearly differ, they can be mixed and combined, so that a discrimination may become difficult. Those two kinds are called the **Imperative Style** and the **Declarative Style**. Both styles have advantages and disadvantages as shown in the following table.
+
+TODO: ADD table
+
+Some BDD-Testing tools such as _JBehave_ and _Cucumber_ favour the declarative style. To promote this style Gherkin has been put into existence, a tiny DSL that allows to structure test cases and make this structure very readable. Have a look on an example:
+
+    Feature: Create a new order
+    The order management view allows to create new orders in several ways.
+    Requirement 1.2.3
+    User story: As a customer, I wish to create an order in order to start a business process.
+    
+    Scenario: Create new order
+    Given the order overview is visible.
+    When a new  order is created
+    Then the overview table contains one more entry.
+
+
+With _SysNat_ you would achieve the same with
+
+    Behaviour: Create a new order
+    The order management view allows to create new orders in several ways.
+    Requirement 1.2.3
+    User story: As a customer, I wish to create an order in order to start a business process.
+    
+    XX-ID: Create new order
+    The order overview is visible.
+    A new  order is created.
+    The overview table contains one more entry.
+
+These two examples for the declarative style illustrate that there are no details provided about what is actually executed. With the imperative style this would be different:
+
+    XX-ID: Create new order
+    
+    Test-Phase: Arrange
+    Click main menu "Order Management"
+    The number of entries in the order overview table is stored as <OrderNumber>.
+    Press "New" button.
+
+    Test-Phase: Act
+    Enter in field "Customer Name" the value "James Bond".
+    ...
+    Press "Save" button.
+
+    Test-Phase: Assert
+    Is the number of entries in the order overview table 'OrderNumber' increased by "1"?
+
+With _SysNat_ you may combine declarative and imperative style without mixing them. You can have the benefits from both styles by working with natural language scripts.
+
+* * *
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+
+[Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+
