@@ -1,6 +1,6 @@
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
-There are four options to define test data. Two of those options are using an important mechanism, the two others define test data within the nlxx file.
+There are four options to define test data. Two of those options are using an import mechanism, the two others define test data within the nlxx file.
 
 #### a) Hardcoded test data
 Hardcoded means that data values are embedded in the instruction line, e.g.  Enter in field "Name" the value "James Bond". To hardcode field names is a good thing to do, but to hardcode the actual test data does not allow to execute the current XX with different test data. 
