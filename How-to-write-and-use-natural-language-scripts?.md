@@ -53,7 +53,7 @@ These three A variants do the same: they all call an instruction that executes t
 In the last B variant, two values of the imported StandardOrderData are overwritten in order to create a special context.
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-define-test-data%3F)
 
-[Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)
 
