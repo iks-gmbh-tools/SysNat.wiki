@@ -49,7 +49,7 @@ These two examples for the declarative style illustrate that there are no detail
 With _SysNat_ you may combine declarative and imperative style without mixing them. You can have the benefits from both styles by working with natural language scripts.
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-a-nlxx-file%3F)
 
 [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F)
 
