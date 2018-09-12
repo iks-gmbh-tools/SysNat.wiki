@@ -14,7 +14,7 @@ The developer colleague who setup _SysNat_ for your team will show you where to 
     Archive_Directory
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-formulate-natural-language-instructions%3F)
 
-[Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F)
 
