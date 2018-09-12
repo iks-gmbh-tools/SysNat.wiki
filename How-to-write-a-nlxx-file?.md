@@ -1,11 +1,11 @@
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
-A nlxx file with more than one XX must be introduced with the instruction "Behaviour: <Short description or behaviour ID>". After this introducing behaviour instruction you may give a description of the system's behaviour or add meta-information about the behaviour. You may use an arbitrary number of lines for the purpose. A well structured nlxx with more than XX looks that way:
+A nlxx file with more than one XX must be introduced with the instruction "Behaviour: <Short description or behaviour ID>". After this introducing behaviour instruction you may give a description of the system's behaviour or add meta-information about the behaviour. You may use an arbitrary number of lines for the purpose. The first XXID line indicate the end of meta information lines. A well structured nlxx with more than XX looks that way:
 
     Behaviour: Create a new order
+    The order management view allows to create new orders in several ways.`
     Requirement 1.2.3
     User story: As a customer, I wish to create an order in order to start a business process.
-    The order management view allows to create new orders in several ways.`
     
     XXID: Press create order button`
     ...
