@@ -1,0 +1,46 @@
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+* * *
+Natural language scripts are sequence of natural language instructions that are stored in a nls-file. When writing NL scripts, you should avoid using hardcoded test data - use value references to load datasets instead. The content of NL scripts looks like a nlxx file but lacks an header. Imagine you have written and NL script called "Create order.nls". Now you can reuse this script any time with different data. For the purpose different alternatives exist:
+
+A) Using stage instruction "TestData"
+B) Defining test data with script call.
+
+**A1)**
+    XXID: Create order
+    TestData: StandardOrderData
+    Execute script "Create order".
+
+**A2)**
+    XXID: Create order
+    TestData: OrderData_1
+    "Create order".
+
+**A3)**
+    XXID: Create order
+    TestData: CustomizedOrderData
+    Create order.
+
+Those three variants do the same: they all call an instruction that executes the named script.
+
+**B1)**
+    XXID: Create order
+    Execute script "Create order" with "StandardOrderData" .
+
+**B2)**
+    XXID: Create order
+    "Create order" with "CustomizedOrderData" .
+
+**B3)**
+    XXID: Create order
+    "Create order" with "StandardOrderData"  and
+       name=Donald
+       name=49
+    .
+
+In the last variant, two values of the imported StandardOrderData are overwritten in order to create a special context.
+
+* * *
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+
+[Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+
