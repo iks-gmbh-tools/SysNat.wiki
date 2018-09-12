@@ -1,3 +1,7 @@
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
+
+* * *
+
 ## How to set up SysNat initially?
 
 If you setup SysNat for you team, you have to make the initial decision whether your non-technical colleagues work with an IDE or with a "simple" text editor (e.g. Notepad++). In the last case SysNat is started by a batch file, in the first case by a launch configuration of the IDE (e.g. Eclipse or IntelliJ).
