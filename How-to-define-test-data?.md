@@ -2,10 +2,10 @@
 * * *
 There are four options to define test data. Two of those options are using an important mechanism, the two others define test data within the nlxx file.
 
-### a) Hardcoded test data
+#### a) Hardcoded test data
 Hardcoded means that data values are embedded in the instruction line, e.g.  Enter in field "Name" the value "James Bond". To hardcode field names is a good thing to do, but to hardcode the actual test data does not allow to execute the current XX with different test data. 
 
-### b) In-file-embedded test data
+#### b) In-file-embedded test data
 
 With the stage instruction "Example Data" in the XX definition's header you may define any number of datasets within the nlxx file. This is done by the providing a data table in the following format:
 
@@ -13,7 +13,7 @@ With the stage instruction "Example Data" in the XX definition's header you may 
     |Lisa|20|female|
     |Bob|19|male|
 
-### c) Import from dat-files.
+#### c) Imported test data from dat-files.
 
 Dat-files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.dat". These files contain test data as keyvalue pairs, e.g.
 
@@ -27,7 +27,7 @@ Dat-files must be located in the directory "./testdata/<test application>" or on
 
 Datasets are separated by a "-" line.
 
-### d) Import from Excel-files
+#### d) Imported test data from Excel-files
 
 Excel- files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.xlsx". These files contain test data as a table in option b). To read  test data from an excel file...
 
