@@ -4,5 +4,5 @@ All instructions of the single executable example (XX) are stored in one text fi
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-an-executable-example%3F)
 
-[Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-a-nlxx-file%3F)
 
