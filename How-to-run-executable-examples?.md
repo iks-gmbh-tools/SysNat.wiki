@@ -16,5 +16,5 @@ The developer colleague who setup _SysNat_ for your team will show you where to 
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-formulate-natural-language-instructions%3F)
 
-[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F)
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-define-test-data%3F)
 
