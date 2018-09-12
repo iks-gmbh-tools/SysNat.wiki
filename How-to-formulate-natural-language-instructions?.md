@@ -29,9 +29,9 @@ With _SysNat_ you would achieve the same with
     A new  order is created.
     The overview table contains one more entry.
 
-These two examples for the declarative style illustrate that there are no details provided about what is actually executed. With the imperative style this would be different:
+These two examples for the declarative style illustrate that there are no details provided about what is actually executed. With the imperative style this is very different:
 
-    XX-ID: Create new order
+    XXID: Create new order
     
     Test-Phase: Arrange
     Click main menu "Order Management"
