@@ -10,5 +10,5 @@ Parametrized tests are similar to executable examples (XX) that are executed wit
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)
 
-[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-parametrized-tests%3F)
+[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-archive-test-results%3F)
 
