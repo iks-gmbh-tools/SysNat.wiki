@@ -27,7 +27,7 @@ B) **Defining test data with script call.**
     
     Create order.
 
-Those three variants do the same: they all call an instruction that executes the named script.
+These three A variants do the same: they all call an instruction that executes the named script.
 
 **B1)**
 
@@ -50,7 +50,7 @@ Those three variants do the same: they all call an instruction that executes the
        age=49
     .
 
-In the last variant, two values of the imported StandardOrderData are overwritten in order to create a special context.
+In the last B variant, two values of the imported StandardOrderData are overwritten in order to create a special context.
 
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
