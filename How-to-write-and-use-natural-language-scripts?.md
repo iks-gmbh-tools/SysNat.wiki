@@ -10,18 +10,21 @@ B) Defining test data with script call.
 
     XXID: Create order
     TestData: StandardOrderData
+    
     Execute script "Create order".
 
 **A2)**
 
     XXID: Create order
     TestData: OrderData_1
+    
     "Create order".
 
 **A3)**
 
     XXID: Create order
     TestData: CustomizedOrderData
+    
     Create order.
 
 Those three variants do the same: they all call an instruction that executes the named script.
@@ -29,16 +32,19 @@ Those three variants do the same: they all call an instruction that executes the
 **B1)**
 
     XXID: Create order
+    
     Execute script "Create order" with "StandardOrderData" .
 
 **B2)**
 
     XXID: Create order
+    
     "Create order" with "CustomizedOrderData" .
 
 **B3)**
 
     XXID: Create order
+    
     "Create order" with "StandardOrderData"  and
        name=Donald
        name=49
