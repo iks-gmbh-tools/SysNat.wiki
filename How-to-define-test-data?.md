@@ -1,0 +1,53 @@
+[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+* * *
+There are four options to define test data. Two of those options are using an important mechanism, the two others define test data within the nlxx file.
+
+### a) Hardcoded test data
+Hardcoded means that data values are embedded in the instruction line, e.g.  Enter in field "Name" the value "James Bond". To hardcode field names is a good thing to do, but to hardcode the actual test data does not allow to execute the current XX with different test data. 
+
+### b) In-file-embedded test data
+
+With the stage instruction "Example Data" in the XX definition's header you may define any number of datasets within the nlxx file. This is done by the providing a data table in the following format:
+
+    |name|age|gender|
+    |Lisa|20|female|
+    |Bob|19|male|
+
+### c) Import from dat-files.
+
+Dat-files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.dat". These files contain test data as keyvalue pairs, e.g.
+
+    name=Lisa
+    age=20
+    gender=female
+    -
+    name=Bob
+    age=19 
+    gender=male
+
+Datasets are separated by a "-" line.
+
+### d) Import from Excel-files
+
+Excel- files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.xlsx". These files contain test data as a table in option b). To read  test data from an excel file...
+
+TODO: add Excel documatation
+
+To import data  from data or Excel files use the stage instruction "TestData", e.g. 
+
+    XXID: Create new Order
+    TestData: OrderData
+
+To address a non-hardcoded test data value you have to use a value reference.  If there is only one test dataset loaded the reference looks very simple:
+
+    Enter in field "Name" the value ":name".
+
+If there are two or more dataset loaded the reference must contain the datasets name. The name of the dataset is represented by the file name plus the order number of the dataset within the file.
+
+    Enter in field "Name" the value "OrderData_1:name".
+
+* * *
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+
+[Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
+
