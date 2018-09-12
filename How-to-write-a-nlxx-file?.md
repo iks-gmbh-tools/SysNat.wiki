@@ -15,7 +15,7 @@ A nlxx file with more than one XX must be introduced with the instruction "Behav
 
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-an-executable-example%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
 
 [Next](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
 
