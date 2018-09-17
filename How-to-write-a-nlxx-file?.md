@@ -22,6 +22,7 @@ For each XX definition some meta-information is required. For example, a unique 
     Press "Import" button.
     ...
 
+For further information about writing nlxx files see [[Managing XXIDs and execution tags]].
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
 
