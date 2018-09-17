@@ -46,7 +46,7 @@ These two examples for the declarative style illustrate that there are no detail
     Test-Phase: Assert
     Is the number of entries in the order overview table 'OrderNumber' increased by "1"?
 
-With _SysNat_ you may combine declarative and imperative style without mixing them. You can have the benefits from both styles by working with natural language scripts.
+With _SysNat_ you may combine declarative and imperative style without mixing them. You can have the benefits from both styles by working with natural language scripts (see [aaa](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)).
 
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-a-nlxx-file%3F)
