@@ -1,0 +1,25 @@
+Imagine there are hundreds of language patterns defined and hundreds of nlxx and nls files written. Will this amount of natural language instructions be maintainable?
+
+For scalability and maintainability reasons the following best practices are important to follow:
+
+1. Consciously distinguish between the following types of natural language instructions:
+
+- Stage instructions (for meta information only)
+- Imperative statements (e.g. "Enter in field...")
+- Questions (e.g. "Is the number of...?"
+- Passive statements ("The number of table entries is being stored as <Order Number>.")
+
+1a) Use imperative statements only to operate the system under test. For applications with a graphical user interface this means manipulating the current view or page.
+
+1b) Use questions to prove an expected outcome. The expected outcome is supposed to have business value and is typically defined by a domain expert.
+
+1c) Use passive statements to store test data for further references during the current XX. _SysNat_ allows to "persist" any value or data object (e.g. file) that is created during test execution. For that purpose the instruction must contain a reference that can be used in later instructions to refer to this value data object.
+
+2. Don't repeat yourself (DRY) and avoid to build synonym instructions. Use the same expression for the same action, e.g. always use ^Enter in field "Name" value "Bob".^. Do not invent arbitrary variants like ^Into field "Name" put value "Bob".^ or ^For "Name" paste "Bob".^.
+
+3. Find for each graphical element (text field, selection box, radio button, checkbox, ...) a specific verb or expression that describes the manipulation operated on it, for instance, "Enter in field...", "Click button...", "Select in selection box...".
+
+Applying these best practices, the number of language templates remains relatively small and manageable. A list of already existing and available language templates are found in directory "./workspace/sysnat.natural.language.executable.examples/help".
+
+* * *
+[Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
