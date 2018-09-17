@@ -6,7 +6,7 @@ Each test case consists of two or more test phases. Typically, there are even th
 
 1. Arrange preconditions (setting up the test context)
 2. Perform the action(s) under test
-3. Compare the action's outcome will the test's expectation
+3. Compare the action's outcome with your expectation
 
 For this ubiquitous pattern in testing there exist different pattern names. One is called Arrange-Act-Assert, another is called Given-When-Then.
 
