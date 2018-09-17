@@ -30,7 +30,7 @@ Licenced under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.h
 
 Supported OS: Windows
 
-Supported JVMs: 1.8 (and higher)
+Supported JVMs: 1.8
  
 ***
 
