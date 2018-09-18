@@ -1,4 +1,4 @@
-[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+[Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
 There are two very different kinds of styles how tests can be formulated in natural language. Although those two kinds clearly differ, they can be mixed and combined, so that a discrimination may become difficult. Those two kinds are called the **Imperative Style** and the **Declarative Style**. Both styles have advantages and disadvantages as shown in the following table.
 
@@ -49,7 +49,5 @@ These two examples for the declarative style illustrate that there are no detail
 With _SysNat_ you may combine declarative and imperative style without mixing them. You can have the benefits from both styles by working with natural language scripts (see [How to write and use natural language scripts?](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)). Before you use the imperative style, please carefully consider the best practice [[Scalability in natural language testing]].
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-a-nlxx-file%3F)
-
-[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-a-nlxx-file%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F)
 
