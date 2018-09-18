@@ -36,6 +36,8 @@ Supported JVMs: 1.8
 
 **Further information**
 
+[[How to write and maintain natural language instructions?]]
+
 [[How to apply it (User Guide)]]
 
 [[How to set it up (Developer Guide)]]
