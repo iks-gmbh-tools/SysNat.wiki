@@ -47,9 +47,17 @@ To import data from dat or Excel files use the stage instruction "TestData", e.g
 
 To address a non-hardcoded test data value you have to use a value reference.  If there is only one test dataset loaded the reference looks very simple:
 
+    XXID: Example1
+    TestData:
+    |name|age|gender|
+    |Lisa|20|female|
+
     Enter in field "Name" the value ":name".
 
-If there are two or more dataset loaded the reference must contain the datasets name. The name of the dataset is represented by the file name plus the order number of the dataset within the file.
+If there are two or more datasets loaded the reference must contain the dataset's name. The name of the dataset is represented by the file name plus the order number of the dataset within the file.
+
+    XXID: Example2
+    TestData: OrderData
 
     Enter in field "Name" the value "OrderData_1:name".
 
