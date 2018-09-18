@@ -45,7 +45,7 @@ These three A variants do the same: they all call an instruction that executes t
 
     XXID: Create order
     
-    "Create order" with "StandardOrderData"  and
+    "Create order" with "StandardOrderData" and
        name=Donald
        age=49
     .
