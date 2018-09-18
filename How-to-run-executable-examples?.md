@@ -1,4 +1,4 @@
-[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+[Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
 _SysNat_ may be started directly using the configuration settings read from the _config.settings_ file (ask your developer where to find it). Alternatively, a user settings dialogue comes up that shows you the current settings from the _config.settings_ file. You may change the predefined settings in the dialogue and start test execution with the new settings.
 
@@ -14,7 +14,5 @@ The developer colleague who setup _SysNat_ for your team will show you where to 
     Archive_Directory
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-formulate-natural-language-instructions%3F)
-
-[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-define-test-data%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-formulate-natural-language-instructions%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-define-test-data%3F)
 
