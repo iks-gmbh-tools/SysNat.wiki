@@ -1,4 +1,4 @@
-[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+[Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
 There are four options to define test data. Two of those options are using an import mechanism, the two others define test data within the nlxx file.
 
@@ -62,7 +62,5 @@ If there are two or more datasets loaded the reference must contain the dataset'
     Enter in field "Name" the value "OrderData_1:name".
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F)
-
-[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)
 
