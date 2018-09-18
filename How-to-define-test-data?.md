@@ -12,6 +12,7 @@ To hardcode field names is a good thing to do, but to hardcode the actual test d
 #### b) In-file-embedded test data
 
 With the stage instruction "Example Data" or "TestData" in the XX definition's header you may define any number of datasets within the nlxx file. This is done by providing a data table in the following format:
+
     TestData:
     |name|age|gender|
     |Lisa|20|female|
