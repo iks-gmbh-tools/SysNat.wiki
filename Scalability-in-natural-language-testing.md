@@ -6,7 +6,7 @@ For scalability and maintainability reasons the following best practices are imp
 
 - Stage instructions (for meta information only)
 - Imperative statements (e.g. "Enter in field...")
-- Questions (e.g. "Is the number of table entries \"3}"?")
+- Questions (e.g. "Is the number of table entries \"3"?")
 - Passive statements ("The number of table entries is being stored as \<Order Number\>.")
 
 **1a)** Use imperative statements only to operate the system under test. For applications with a graphical user interface this means manipulating the current view or page.
