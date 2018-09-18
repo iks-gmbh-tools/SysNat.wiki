@@ -1,4 +1,4 @@
-[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+[Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
 An executable example can be regarded as a test case or a scenario for the system under test. It describes one specific detail of the system's behaviour and contains expectations of the behaviour's outcome. Thus, each test case represents an example and SysNat together with a developer of your team make this example executable. An executable example (in short XX) consists of an unique ID (called XXID) and a list of natural language instructions. If your system under test (the test application) has a graphical user interface (GUI), you can watch during test execution how your natural language instructions controls the test application's GUI. 
 
