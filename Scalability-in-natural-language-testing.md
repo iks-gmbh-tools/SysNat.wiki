@@ -19,7 +19,7 @@ For scalability and maintainability reasons the following best practices are imp
 
 **3)** Find for each graphical element (text field, selection box, radio button, checkbox, ...) a specific verb or expression that describes the manipulation operated on it, for instance, "Enter in field...", "Click button...", "Select in selection box...".
 
-Applying these best practices, the number of language templates remains relatively small and manageable. A list of already existing and available language templates are found in directory "./workspace/sysnat.natural.language.executable.examples/help".
+Applying these best practices, the number of language templates remains relatively small and manageable. A list of already existing and available language templates are found in the [help directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/help).
 
 * * *
 [Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
