@@ -15,7 +15,7 @@ For scalability and maintainability reasons the following best practices are imp
 
 **1c)** Use passive statements to store test data for further references during the current XX. _SysNat_ allows to "persist" any value or data object (e.g. file) that is created during test execution. For that purpose the instruction must contain a reference that can be used in later instructions to refer to this value data object.
 
-**2)** Don't repeat yourself (DRY) and avoid to build synonym instructions. Use the same expression for the same action, e.g. always use ^Enter in field "Name" value "Bob".^. Do not invent arbitrary variants like ^Into field "Name" put value "Bob".^ or ^For "Name" paste "Bob".^.
+**2)** Don't repeat yourself (DRY) and avoid to build synonym instructions. Use the same expression for the same action, e.g. always use "Enter in field "Name" value "Bob".". Do not invent arbitrary variants like "Into field "Name" put value "Bob"." or "For "Name" set "Bob".".
 
 **3)** Find for each graphical element (text field, selection box, radio button, checkbox, ...) a specific verb or expression that describes the manipulation operated on it, for instance, "Enter in field...", "Click button...", "Select in selection box...".
 
