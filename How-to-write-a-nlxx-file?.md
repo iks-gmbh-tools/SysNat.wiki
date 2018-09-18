@@ -1,4 +1,4 @@
-[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+[Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
 A nlxx file with more than one XX must be introduced with the instruction "Behaviour: <Short description or behaviour ID>". After this introducing behaviour instruction you may give a description of the system's behaviour or add any kind of meta-information about the behaviour. You may use an arbitrary number of free text lines for this purpose. The first XXID line indicate the end of meta information lines. A well structured nlxx with more than XX looks that way:
 
@@ -24,7 +24,5 @@ For each XX definition some meta-information is required. For example, a unique 
 
 For further information about writing nlxx files see [[Managing XXIDs and execution tags]].
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F)
-
-[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-formulate-natural-language-instructions%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/What-is-a-nlxx-file%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-formulate-natural-language-instructions%3F)
 
