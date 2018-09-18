@@ -33,13 +33,13 @@ These three A variants do the same: they all call an instruction that executes t
 
     XXID: Create order
     
-    Execute script "Create order" with "StandardOrderData" .
+    Execute script "Create order" with "StandardOrderData".
 
 **B2)**
 
     XXID: Create order
     
-    "Create order" with "CustomizedOrderData" .
+    "Create order" with "CustomizedOrderData".
 
 **B3)**
 
