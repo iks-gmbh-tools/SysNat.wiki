@@ -40,12 +40,12 @@ TODO: add Excel documatation
 
 * * *
 
-To import data from dat or Excel files use the stage instruction "TestData", e.g. 
+To address import data (option c and d) use the stage instruction "TestData", e.g. 
 
     XXID: Create new Order
     TestData: OrderData
 
-To address a non-hardcoded test data value you have to use a value reference.  If there is only one test dataset loaded the reference looks very simple:
+To address a non-hardcoded test data value (option b,c and d) you have to use a value reference.  If there is only one test dataset loaded the reference looks very simple:
 
     XXID: Example1
     TestData:
