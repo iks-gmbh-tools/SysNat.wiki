@@ -1,4 +1,4 @@
-[Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+[Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
 A natural language (NL) script is represented by a sequence of natural language instructions that are stored in a nls-file. When writing NL scripts, you should avoid using hardcoded test data - use value references to load datasets instead. The content of NL scripts looks like a nlxx file but lacks an header. Imagine you have written and NL script called "Create order.nls". Now you can reuse this script any time with different data. For this purpose different alternatives exist:
 
@@ -53,7 +53,5 @@ These three A variants do the same: they all call an instruction that executes t
 In the last B variant, two values of the imported StandardOrderData are overwritten in order to create a special context.
 
 * * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-define-test-data%3F)
-
-[Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-parametrized-tests%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-define-test-data%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-parametrized-tests%3F)
 
