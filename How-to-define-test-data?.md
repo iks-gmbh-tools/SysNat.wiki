@@ -40,7 +40,7 @@ TODO: add Excel documatation
 
 * * *
 
-To import data  from data or Excel files use the stage instruction "TestData", e.g. 
+To import data from dat or Excel files use the stage instruction "TestData", e.g. 
 
     XXID: Create new Order
     TestData: OrderData
