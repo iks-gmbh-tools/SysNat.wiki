@@ -1,4 +1,4 @@
-[Back](https://github.com/iks-github/SysNatTesting/wiki)
+[Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
 
 Please have in mind that SysNat promotes DDD and that is why no technical skills are needed to apply it. A developer in your cross functional team is supposed to provide a functioning SysNat installation (see [[How to set it up (Developer Guide)]]).
@@ -25,4 +25,4 @@ Following aspects you have to know to apply SysNat:
 [[How to archive test results?]]
 
 * * *
-[Back](https://github.com/iks-github/SysNatTesting/wiki)
+[Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
