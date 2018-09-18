@@ -1,5 +1,3 @@
-[Back](https://github.com/iks-github/SysNatTesting/wiki)
-* * *
 Writing instructions in natural language that operate your system under test is a bit like programming without technical skills. All you need is knowledge about the system's domain and common sense. Both prerequisites will guide you to build a Domain Specific Language (DSL) that enables you to "program" what the application under test is supposed to do and to formulate expectations that prove whether the business rules have being applied correctly or not.
 
 Unlike programming, before the first natural language instruction exists, you have no commands and syntax rules to follow. These will come into existence time by time when the DSL is growing. However, in the very beginning the degree of freedom is so high, that you may feel trouble how to start. To avoid this typical initial problem _SysNat_ provides some guidance: 
@@ -8,4 +6,4 @@ Unlike programming, before the first natural language instruction exists, you ha
 2. Follow the given Best Practices (see [[Scalability in natural language testing]]).
 3. By default, SysNat has example applications under test. Have a look into their [language template libraries](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/help).
 * * *
-[Back](https://github.com/iks-github/SysNatTesting/wiki)
+[Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
