@@ -42,7 +42,7 @@ Supported JVMs: 1.8
 
 [[How to set it up (Developer Guide)]]
 
-[[How it is designed (Architectural guide)]]
+[[How it is designed (Architectural Guide)]]
 
 [[How to write and maintain natural language instructions?]]
  
