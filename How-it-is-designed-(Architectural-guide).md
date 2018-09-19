@@ -14,7 +14,9 @@ Internally SysNat is divided into the following components:
 For a closer look into the architecture follow the following links:
 
 [[Module natural.language.executable.examples]]
+
 [[Module testcase.generation]]
+
 [[Module test.runtime.environment]]
 
 * * *
