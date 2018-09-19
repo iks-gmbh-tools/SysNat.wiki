@@ -11,6 +11,11 @@ Internally SysNat is divided into the following components:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/ModulesOverview.JPG)
 
+For a closer look into the architecture follow the following links:
+
+[[Module natural.language.executable.examples]]
+[[Module testcase.generation]]
+[[Module test.runtime.environment]]
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
