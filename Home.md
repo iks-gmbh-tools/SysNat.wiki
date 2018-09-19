@@ -18,6 +18,8 @@ SysNatTesting (or in short: SysNat or SNT) is a ATDD/BDD testing tool with the f
 
 **It** supports Domain Driven Design by applying an ubiquitous language.
 
+**It** is applicable in English and German.
+
 Have a look on a [simple example](https://github.com/iks-github/SysNatTesting/wiki/Hello%20World%20Simple%20Example).
 
 ***
