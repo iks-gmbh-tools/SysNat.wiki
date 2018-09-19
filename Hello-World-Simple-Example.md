@@ -2,7 +2,7 @@
 
 * * *
 
-Applying SysNat gives you the feeling of "programming" in natural language:
+Applying SysNat gives you the feeling of executing in natural language:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/SimpleExample.JPG)
 
