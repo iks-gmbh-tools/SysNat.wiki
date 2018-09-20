@@ -1,4 +1,4 @@
-# Test software SYStems by NATural language instructions
+# Test software SYStems in NATural language
 ***
 SysNat (SysNatTesting or SNT) is a ATDD/BDD testing tool with the following features:
 
