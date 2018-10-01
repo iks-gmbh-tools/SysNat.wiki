@@ -19,7 +19,7 @@
 
 `}`
 
-7. Restart SysNatTesting end of the test execution. If natural language instruction from the nlxx-file and the new java method match, then the test execution will be successful and the test result will contain one more line of details.
+7. Restart the test execution. If the natural language instruction from the nlxx-file and the new java method match, then the test execution will be successful and the test result will contain one more line of details.
 
 * * *
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
