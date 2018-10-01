@@ -12,8 +12,8 @@
 - Placeholders stands for data values or data items used in the natural language instructions of nlxx files.
 - There are three kinds of placeholders: ^^, <> and ''
 - The ^^ placeholder stands for a simple data value (e.g. name or number).
-- The <> placeholder stands for a data object that is stored during the test case's runtime (kind of return value).
-- The '' placeholder refers to a data object previously defined by an <> placeholder.
+- The <> placeholder defines a dynamic data object that is stored during the test case's runtime (kind of return value).
+- The '' placeholder refers to a dynamic data object previously defined by an <> placeholder.
 * * *
 ### Where is a language templates to implement?
 - Language templates are implemented in the language template container of an test application.
