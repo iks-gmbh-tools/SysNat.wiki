@@ -1,7 +1,7 @@
 [Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
 
-Dynamic test objects are values, files or business objects like orders that created during test execution and stored during the runtime of the current XX. Best practices is to do this with a declaring instruction formulated in a passive statement:
+Dynamic test objects are values, files or business objects like orders that are created during test execution and stored during the runtime of the current XX. Best practices is to do this with a declaring instruction formulated in a passive statement:
 
     The number of entries in the order table is stored as <order number>.
     The printed PDF is stored as <Order>.
