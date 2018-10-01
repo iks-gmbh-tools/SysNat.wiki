@@ -16,8 +16,9 @@
 - The '' placeholder refers to a dynamic data object previously defined by an <> placeholder.
 * * *
 ### Where is a language templates to implement?
-- Language templates are implemented in the language template container of an test application.
-- There may be more than one language template container of a single test application - the language template will be found in any of them (provided the language template container is located within the test application's package).
+- Language templates are implemented in the language template container of the corresponding test application.
+- There may exist more than one language template container for a single test application
+- A language template will be found in any container that is located within the test application's container package.
 
 * * *
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
