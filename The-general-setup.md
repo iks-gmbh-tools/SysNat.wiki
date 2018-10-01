@@ -7,8 +7,8 @@
 If you setup SysNat for you team, you have to make the initial decision whether your non-technical colleagues work with an IDE or with a "simple" text editor (e.g. Notepad++). In the last case SysNat is started by a batch file, in the first case by a launch configuration of the IDE (e.g. Eclipse or IntelliJ).
 
 ### Setup with IDE
-1. Clone or download the [workspace sources](https://github.com/iks-github/SysNatTesting/tree/master/workspace).
-2. Import the projects is maven projects into IDE (Eclipse or IntelliJ).
+1. Clone or download the content of this GitHub repository.
+2. Import all projects of the [workspace](https://github.com/iks-github/SysNatTesting/tree/master/workspace) as maven projects into IDE (Eclipse or IntelliJ).
 3. Make sure that all class level, module level and system level tests run successful.
 4. Create a launch configuration for the main class _SysNatTestingExecutor_ and run it.
 5. Use the ConfigSettingsDialog to select one of the predefined test applications, start the test execution and view the test result that is launched automatically after test execution.
