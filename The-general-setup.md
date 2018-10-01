@@ -8,6 +8,7 @@ If you setup SysNat for you team, you have to make the initial decision whether 
 
 ### Setup with IDE
 1. Clone or download the content of this GitHub repository.
+2. For Eclipse, read the _readme.txt_ file in the [eclipse subfolder](https://github.com/iks-github/SysNatTesting/tree/master/eclipse). For IntelliJ, read the _readme.txt_ file in the [IntelliJ subfolder](https://github.com/iks-github/SysNatTesting/tree/master/IntelliJ).
 2. Import all projects of the [workspace subfolder](https://github.com/iks-github/SysNatTesting/tree/master/workspace) as maven projects into IDE (Eclipse or IntelliJ).
 3. Make sure that all class level, module level and system level tests run successful (See test executors in [quality assurance project](https://github.com/iks-github/SysNat/tree/master/workspace/sysnat.quality.assurance/src/test/java/com/iksgmbh/sysnat/test)).
 4. Create a launch configuration for the main class [SysNatTestingExecutor](https://github.com/iks-github/SysNat/tree/master/workspace/sysnat.natural.language.executable.examples/src/main/java/com/iksgmbh/sysnat) and run it.
