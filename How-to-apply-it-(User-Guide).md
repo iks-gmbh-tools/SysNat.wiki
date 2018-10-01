@@ -22,7 +22,7 @@ Following aspects you have to know to apply SysNat:
 
 [[How to write parametrized tests?]]
 
-[[How to use Dynamic test objects?]]
+[[How to use Dynamic Test Objects?]]
 
 [[How to archive test results?]]
 
