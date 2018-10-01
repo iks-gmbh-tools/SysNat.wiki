@@ -17,7 +17,7 @@
 
 `XXID: <filename>`
 
-`Comment: This is a first test.`
+`Comment: This is a smoke test.`
 
 2. Start SysNatTesting, in the ConfigSettingsDialog select _MyTestApp_, select an environment that is defined in the _MyTestApp.properties_, start the test execution and view the test result. The test report is launched automatically containing the information of one successfully executed test and the test execution details (which is currently only one line of comment for the smoke test).
 
