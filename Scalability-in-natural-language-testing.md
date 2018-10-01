@@ -11,9 +11,9 @@ For scalability and maintainability reasons the following best practices are imp
 
 **1a)** Use imperative statements only to operate the system under test. For applications with a graphical user interface this means manipulating the current view or page.
 
-**1b)** Use questions to prove an expected outcome. The expected outcome is supposed to have business value and is typically defined by a domain expert.
+**1b)** Use questions to prove an expected outcome that are answered with either 'Yes' or 'No'. The expected outcome is supposed to have business value and is typically defined by a domain expert. Ideally, formulate your question in such a way that for a successfully executed behaviour the answer is 'Yes'!
 
-**1c)** Use passive statements to store test data for further references during the current XX. _SysNat_ allows to "persist" any value or data object (e.g. file) that is created during test execution. For that purpose the instruction must contain a reference that can be used in later instructions to refer to this value data object.
+**1c)** Use passive statements to store test data for further references during the current XX. _SysNat_ allows to "persist" any value or data object (e.g. file) that is created during test execution. Those dynamic data objects are not stored permanently. They are available during runtime until the current XX has terminated. To make that work, the passive statement must contain a reference indicated by '<' and '>'. Those references can be used in later instructions to refer to this value data object.
 
 **2)** Don't repeat yourself (DRY) and avoid to build synonym instructions. Use the same expression for the same action, e.g. always use "Enter in field "Name" value "Bob".". Do not invent arbitrary variants like "Into field "Name" put value "Bob"." or "For "Name" set "Bob".".
 
