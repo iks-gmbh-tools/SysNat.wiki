@@ -3,7 +3,7 @@
 ### How to introduce a new language pattern?
 
 1. Add a single new line into a existing executable example file (e.g. _FirstTest.nlxx_).
-2. Restart SysNatTesting and the test execution.
+2. Restart the test execution.
 3. The execution fails and an error message suggests to add a new method to language template container (e.g. _MyTestAppBasics.java_).
 4. Copy the lines of code from the error message's suggestion into the language container.
 5. Rename of the method so that the name explains what is executed when other method is called.
