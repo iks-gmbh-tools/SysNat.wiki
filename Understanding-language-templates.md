@@ -2,7 +2,7 @@
 * * *
 ### What is a language template?
 
-- A language template represents a wording pattern which can be used in nlxx-files to control the test application.
+- A language template represents a wording pattern which can be used in [nlxx-files](https://github.com/iks-github/SysNat/wiki/What-is-a-nlxx-file%3F) to control the test application.
 - A language template is implemented by a Java method and a LanguageTemplate annotation.
 - To make a language template work, its annotation text must match exactly to a natural language instruction in a nlxx-file.
 * * *
