@@ -12,7 +12,7 @@
 - Placeholders stands for data values or data items used in the natural language instructions of nlxx files.
 - There are three kinds of placeholders: ^^, <> and ''
 - The ^^ placeholder stands for a simple data value (e.g. name or number).
-- The <> placeholder defines a dynamic data object that is stored during the test case's runtime (kind of return value).
+- The <> placeholder defines a [Dynamic Data Object](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) that is stored during the test case's runtime (kind of return value).
 - The '' placeholder refers to a dynamic data object previously defined by an <> placeholder.
 * * *
 ### Where is a language templates to implement?
