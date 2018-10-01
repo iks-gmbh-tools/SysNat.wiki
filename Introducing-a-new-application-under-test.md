@@ -19,7 +19,7 @@
 
 `Comment: This is a first test.`
 
-2. Start SysNatTesting, in the ConfigSettingsDialog select _MyTestApp_, select an environment that is defined in the _MyTestApp.properties_ and start the test execution and view the test result. The test report is launched automatically containing the information of one successfully executed test and the test execution details (which is currently only one line of comment for the smoke test).
+2. Start SysNatTesting, in the ConfigSettingsDialog select _MyTestApp_, select an environment that is defined in the _MyTestApp.properties_, start the test execution and view the test result. The test report is launched automatically containing the information of one successfully executed test and the test execution details (which is currently only one line of comment for the smoke test).
 
 * * *
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
