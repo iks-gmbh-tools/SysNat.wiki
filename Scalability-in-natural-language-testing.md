@@ -4,7 +4,7 @@ For scalability and maintainability reasons the following best practices are imp
 
 **1)** Consciously distinguish between the following types of natural language instructions:
 
-- Stage instructions (for meta information only)
+- Stage instructions (for meta information only, e.g. "Test-Phase: Arrange, they always contain a ':')
 - Imperative statements (e.g. "Enter in field...")
 - Questions (e.g. "Is the number of table entries \"3"?")
 - Passive statements ("The number of table entries is being stored as \<Order Number\>.")
