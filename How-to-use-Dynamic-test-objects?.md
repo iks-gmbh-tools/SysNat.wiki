@@ -16,7 +16,7 @@ These characters within the angel brackets represent references onto the corresp
 The characters between the apostrophes represent references to a dynamic test object defined in an earlier instruction.
 
 
-This mechanism only works if of the declaring and calling statement are used in the same natural language file (nlxx or nls file). However, if there is the need to declare a dynamic test object in one natural language file and to use  a calling instruction in another one, you can do the following for the calling instruction:
+This mechanism only works if the declaring and calling statement are used in the same natural language file (nlxx or nls file). However, if there is the need to declare a dynamic test object in one natural language file and to use  a calling instruction in another one, you can do the following for the calling instruction:
 
     Search for all orders of "Customer".
 
