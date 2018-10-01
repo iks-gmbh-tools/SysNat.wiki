@@ -21,12 +21,19 @@ If you setup SysNat for you team, you have to make the initial decision whether 
 
 ### Setup with Notepad++
 A) Setup an IDE but ignore the final step 10.
+
 B) Make sure that the IDE has compiled and build all projects (see step 6).
+
 C) Close your IDE and start batch file _StartSysNatTesting.bat_ in the repository's root directory.
+
 D) Make sure that SysNat starts correctly.
+
 E) Start Notpad++ (v6.9 or higher), open menu View and select "Folder as workspace". 
+
 F) Select [workspace/sysnat.natural.language.executable.examples](https://github.com/iks-github/SysNat/tree/master/workspace/sysnat.natural.language.executable.examples) as workspace dir.
+
 G) Open menu Language and select "Define your language...".
+
 H) Import file TODO.
 
 Now a user without technical skills can start working on natural language instruction files with Notepad++. For executing SysNat the  batch file _StartSysNatTesting.bat_ is to be used.
