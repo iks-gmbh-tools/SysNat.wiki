@@ -7,7 +7,7 @@ Dynamic test objects are values, files or business objects like orders that are 
     The printed PDF is stored as <Order>.
     The first entry for the customer table is stored as <Customer>.
 
-The characters within the angel brackets represent references in to the corresponding test object. This references can be used to refer to the corresponding test object in a later calling instruction:
+The characters within the angel brackets represent references onto the corresponding test object. This references can be used to refer to the corresponding test object in a later calling instruction:
 
     Is the actual 'order number' increased by one?
     Does the document 'Order' contain "4" pages?
