@@ -7,7 +7,7 @@
 - All values and references must be indicated by corresponding symbols.
 - All characters within two quotation marks are regarded as a data value (e.g. This is a "A data value") or as reference on a data value (e.g. This is a "ExampleData:CustomerName").
 - All characters within the < and > symbol are regarded as a specification of an data object (e.g. An < order > is created).
-- All characters within two apostrophies are regarded as a reference on a data object (e.g. The 'order' contains the order number "123").
+- All characters within two apostrophies are regarded as a reference on a [Dynamic Data Object](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) (e.g. The 'order' contains the order number "123").
 * * *
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
 
