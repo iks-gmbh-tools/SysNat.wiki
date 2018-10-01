@@ -23,6 +23,7 @@ This mechanism only works if the declaring and the calling statement are used in
 In this case, the developer has to care to make this running by mapping the string "Customer" onto the customer object, which has been stored previously by the declaring statement.
 
 Technical notes for developers:
+
 All dynamic test objects are stored in the HashMap _ExecutableExamples.testObjects_. The method _ExecutableExamples.storeTestObject_ puts the test object into this HashMap. For each declaring statement _SysNat_ generates the call of system method automatically. To retrieve the stored test objects use the method to _ExecutableExamples.getTestObject(objectName)_ in the method that annotates the calling instruction.
 
 * * *
