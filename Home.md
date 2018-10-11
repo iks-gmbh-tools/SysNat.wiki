@@ -20,7 +20,7 @@ _SysNat_ (SysNatTesting or SNT) is a ATDD/BDD testing tool with the following fe
 
 **It** is applicable in English and German.
 
-Do you know already other BDD-tools? Have a look on what _SysNat_ can do more for your team in [[comparison with Cucumber]]. Please have a look on a [simple example](https://github.com/iks-github/SysNatTesting/wiki/Hello%20World%20Simple%20Example) or see the principal [[how SysNat works]].
+Do you know already other BDD-tools? Come to know what _SysNat_ can do more for your team in [[comparison with Cucumber]], have a look on a [simple example](https://github.com/iks-github/SysNatTesting/wiki/Hello%20World%20Simple%20Example) and learn the principals [[how SysNat works]].
 
 ***
 
