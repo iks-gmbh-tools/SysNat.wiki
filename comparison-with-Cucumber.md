@@ -1,3 +1,6 @@
+[Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
+* * *
+
 |**Cucumber**|**SysNat**|
 |------------|----------|
 |Setup by installing plugins in your IDE|Setup by copying a prepared IDE that contains a Maven based workspace of sources required|
@@ -9,5 +12,8 @@
 |No integrated communication layer|Communication layer for handling web applicatons via Selenium integrated|
 |No support to archive test results|An archive layer is integrated|
 |Test reports simply repeats natural language instructions|Test reports contains detailed information about test execution|
-|No support for Dynamic Test Objects|Dynamic Test Objects supported|
+|No support for Dynamic Test Objects|[Dynamic Test Objects](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) supported|
 |Only Background supported as Feature Level Step|Supports four kinds of Behaviour Level Instructions|
+
+* * *
+[Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
