@@ -27,4 +27,4 @@ Technical notes for developers:
 All dynamic test objects are stored in the HashMap _ExecutableExamples.testObjects_. The method _ExecutableExamples.storeTestObject_ puts a new test object into this HashMap. For each declaring statement _SysNat_ generates a call of this method automatically. To retrieve the stored test objects in the method that implements the calling instruction, use the method _ExecutableExamples.getTestObject(objectName)_.
 
 * * *
-[Previous](https://github.com/iks-github/SysNat/wiki/How-to-write-parametrized-tests%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-archive-test-results%3F)
+[Previous](https://github.com/iks-github/SysNat/wiki/How-to-write-parametrized-tests%3F) | [Next](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)
