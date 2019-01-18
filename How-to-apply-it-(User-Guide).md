@@ -24,7 +24,7 @@ Following aspects you have to know to apply SysNat:
 
 [[How to use Dynamic Test Objects?]]
 
-[[Behaviour Level Instructions]]
+[[How to use Behaviour Level Instructions]]
 
 [[How to archive test results?]]
 
