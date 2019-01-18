@@ -3,8 +3,8 @@
 
 Behaviour Level Instructions are instructions that do belong either to no single XX or to all XX of a Behaviour. Instead they are adressed to the Behaviour itself. There are four different types:
 
-|**Name**|Meaning|JUnit analog|
-|--------|-------|------------|
+|Name|Meaning|JUnit Analog|
+|----|-------|------------|
 |OneTimePrecondition|executed once before the first XX is started|@BeforeClass|
 |Precondition|executed before each XX|@Before|
 |Cleanup|executed after each XX|@After|
