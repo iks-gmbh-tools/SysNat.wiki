@@ -2,11 +2,15 @@
 
 * * *
 
-Applying SysNat gives you the feeling of executing in natural language:
+When started SysNat reads each natural language input file and collects all the instructions used therein. Each instruction is mapped on Java methods that developers have made available for SysNat. The mapping is done via the method's annotations: 
 
-![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/SimpleExample.JPG)
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/TranslationOfInstructionsIntoCommands.jpg)
 
-A SysNat user writes natural language instructions. SysNat translates these instructions into Java code and executes this code as JUnit tests. To make this working, a developer must provide for each instruction a corresponding language template. SysNats maps instruction onto templates and feeds the Java code with data embedded in the instruction. This technical process (light grey boxes) is hidden for the user. The user works on natural language only, both on the instructions side and the report side (dark grey boxes).
+If all instructions can be mapped the instructions are translated into java code. For this purpose a JUnit Java class is generated that contains for each instruction the corresponding method call. To make this working the instruction code and the Java method call must be merged so that the data values from the instructions become part of the generated source code:
+
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/TranslationOfDataValues.jpg)
+
+The generated JUnit class is executed either by Maven or by the IDE used. In addition to the JUnit view, SysNat provides a non-technical test report which is also written in natural language.
 
 * * *
 
