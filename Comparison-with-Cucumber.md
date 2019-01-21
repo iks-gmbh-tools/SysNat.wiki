@@ -14,7 +14,7 @@
 |Test reports simply repeats natural language instructions|Test reports contains detailed information about test execution|
 |No support for Dynamic Test Objects|[Dynamic Test Objects](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) supported|
 |Only Background supported as Feature Level Step|Supports four kinds of [Behaviour Level Instructions](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)|
-|Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files which contain a behaviour with its [executable examples](Only Background supported as Feature Level Step|Supports four kinds of [Behaviour Level Instructions](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)|
+|Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files which contain a behaviour with its [executable examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F)|
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
