@@ -1,7 +1,7 @@
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
 
-**Practical Differences**
+**Differences for the users applying SysNat**
 
 |**Cucumber**|**SysNat**|
 |------------|----------|
@@ -17,15 +17,15 @@
 |Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files which contain a behaviour with its [executable examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F)|
 
 
-**Technical Differences**
+**Differences from the developer's point of view**
 
 |**Cucumber**|**SysNat**|
 |------------|----------|
+|Setup by installing plugins in your IDE|Setup by copying a prepared IDE that contains a Maven based workspace of sources required|
+|No integrated communication layer (to be implemented in total by developers)|Communication layer for handling web applicatons via Selenium integrated (can be modified by developers if needed)|
 |Developers implement step definition Java files to make natural language executable|Developers implement Java files called LanguageTemplateContainer to make natural language executable|
 |Implementation of step definitions allow only one annotation per method|Implementation of language templates allow more than one annotations per method|
-|Setup by installing plugins in your IDE|Setup by copying a prepared IDE that contains a Maven based workspace of sources required|
 |Call of Step methods via reflection|Code generation of JUnit Java class|
-|No integrated communication layer (to be implemented in total by developers)|Communication layer for handling web applicatons via Selenium integrated (can be modified by developers if needed)|
 
 
 * * *
