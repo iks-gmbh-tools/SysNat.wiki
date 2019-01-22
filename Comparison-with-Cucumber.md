@@ -15,6 +15,9 @@
 |No support for Dynamic Test Objects|[Dynamic Test Objects](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) supported|
 |Only Background supported as Feature Level Step|Supports four kinds of [Behaviour Level Instructions](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)|
 |Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files which contain a behaviour with its [executable examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F)|
+|Developers implement step definition Java files to make natural language executable|Developers implement Java files called LanguageTemplateContainer to make natural language executable|
+|Implementation of step definitions allow only one annotation per method|Implementation of language templates allow more than one annotations per method|
+
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
