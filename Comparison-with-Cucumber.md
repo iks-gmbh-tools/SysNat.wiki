@@ -5,9 +5,9 @@
 
 |**Cucumber**|**SysNat**|
 |------------|----------|
-|Based on features which contain Scenarios|Based on executable examples (effectively scenarios) combined to behaviours|
+|Based on features which contain scenarios|Based on executable examples (correspond to scenarios) combined to behaviours (correspond to features)|
 |Use of Gerkhin (BDD-Keyword-colletion) is a must|Use of BDD-Keywords is optional|
-|Optimized for Declarative Formulation Style|Optimized for using Declarative and Imperative style and the combination of both|
+|Optimized for Declarative Formulation Style|Optimized for using Declarative and Imperative style or the combination of both|
 |No support for natural language scripts|Reuse of a list of natural language instruction by natural language scripts|
 |No support for import of test data from external sources|Supports import from text and excel files|
 |No support to archive test results|An archive layer is integrated|
