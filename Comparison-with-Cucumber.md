@@ -5,11 +5,11 @@
 
 |**Cucumber**|**SysNat**|
 |------------|----------|
+|Based on features which contain Scenarios|Based on executable examples (effectively scenarios) combined to behaviours|
 |Use of Gerkhin (BDD-Keyword-colletion) is a must|Use of BDD-Keywords is optional|
 |Optimized for Declarative Formulation Style|Optimized for using Declarative and Imperative style and the combination of both|
 |No support for natural language scripts|Reuse of a list of natural language instruction by natural language scripts|
 |No support for import of test data from external sources|Supports import from text and excel files|
-|No integrated communication layer|Communication layer for handling web applicatons via Selenium integrated|
 |No support to archive test results|An archive layer is integrated|
 |Test reports simply repeats natural language instructions|Test reports contains detailed information about test execution|
 |No support for Dynamic Test Objects|[Dynamic Test Objects](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) supported|
@@ -25,6 +25,7 @@
 |Implementation of step definitions allow only one annotation per method|Implementation of language templates allow more than one annotations per method|
 |Setup by installing plugins in your IDE|Setup by copying a prepared IDE that contains a Maven based workspace of sources required|
 |Call of Step methods via reflection|Code generation of JUnit Java class|
+|No integrated communication layer (to be implemented in total by developers)|Communication layer for handling web applicatons via Selenium integrated (can be modified by developers if needed)|
 
 
 * * *
