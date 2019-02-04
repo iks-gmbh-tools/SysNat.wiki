@@ -1,6 +1,8 @@
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
 
+The most principal difference is that the Cucumber core functionality is translating sentences of natural language in calls of programm code whereas SysNat provide additional means that are essential to run UI tests (e.g. data import, the communication with the application under test or an detailed test report, see [[SysNat Layers]]). All functionality provided by Cucumber should be available in SysNat, too. If not, give us a note... 
+
 **Differences for the users applying SysNat**
 
 |**Cucumber**|**SysNat**|
