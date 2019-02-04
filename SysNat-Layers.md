@@ -15,7 +15,7 @@ Whereas most BDD tools (e.g. Cucumber) only cover aspect two and three, SysNat c
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/SysNatLayers.jpg)
 
-The illustration above shows that the communication with the application under test is not necessarily restricted to UI test, so that backend tests and service tests and even database tests are possible. However, those deeper level communication must be implemented in the communication layer. Currently, only for the high level UI communication a predefined implementation exists in SysNat.
+The illustration above shows that the communication with the application under test is not necessarily restricted to UI test, so that backend tests and service tests and even database tests are possible. However, those deeper level communication must be implemented in the communication layer. Currently, only for the high level UI communication a predefined implementation for web applications exists in SysNat. However, introducing a second implementation of the GuiController interface (next to existing SeleniumGuiControl) is not a big deal if you know how to contol you application under test. The same is true for backend communication e.g. REST calls of services or database connections.
 
 ***
 
