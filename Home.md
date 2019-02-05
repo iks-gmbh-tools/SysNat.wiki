@@ -2,17 +2,19 @@
 ***
 _SysNat_ (SysNatTesting or SNT) is a ATDD/BDD testing tool with the following features:
 
-**It** let you formulate system behaviour in a natural language DSL that is executable.
+**It** let you describe system behaviour in a natural language DSL which is executable.
 
-**It** gives you a report completely written in natural language.
+**It** enables you to formulate tests in a compact declarative way but let you simultaneously specify details in imperative [[Natural Language Scripts]].
 
-**It** needs a developer to set up SNT but only domain and business skills to apply it.
+**It** gives you a [[Detailed Test Report]] completely written in natural language.
 
 **It** allows to import data in several ways (e.g. from Excel).
 
-**It** comes with full Selenium webdriver support and is therefore ideal for testing web applications.
-
 **It** provides means to archive test results.
+
+**It** needs a developer to set up SNT but only domain and business skills to apply it.
+
+**It** comes with full Selenium webdriver support and is therefore ideal for testing web applications.
 
 **It** is made for cross functional teams and promotes tight collaboration between technical and domain experts.
 
