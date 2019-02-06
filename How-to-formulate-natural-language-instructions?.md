@@ -2,7 +2,8 @@
 * * *
 There are two very different kinds of styles how tests can be formulated in natural language. Although those two kinds clearly differ, they can be mixed and combined, so that a discrimination may become difficult. Those two kinds are called the **Imperative Style** and the **Declarative Style**. Both styles have advantages and disadvantages as shown in the following table.
 
-TODO: ADD table
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/DeclarativeVsImperative.jpg)
+
 
 Some BDD-Testing tools such as _JBehave_ and _Cucumber_ favour the declarative style. To promote this style Gherkin has been put into existence, a tiny DSL that allows to structure test cases and make this structure very readable. Have a look on an example:
 
