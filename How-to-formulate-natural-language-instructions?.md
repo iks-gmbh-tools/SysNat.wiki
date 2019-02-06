@@ -8,9 +8,9 @@ There are two very different kinds of styles how tests can be formulated in natu
 Some BDD-Testing tools such as _JBehave_ and _Cucumber_ favour the declarative style. To promote this style Gherkin has been put into existence, a tiny DSL that allows to structure test cases and make this structure very readable. Have a look on an example:
 
 ***
-**Feature**: Create a new order
+**Feature**: Managing orders
 
-The order management view allows to create new orders in several ways.
+The order management view allows to create new orders and to modify or cancel them.
 
 Requirement 1.2.3
 
@@ -26,34 +26,50 @@ User story: As a customer, I wish to create an order in order to start a busines
 
 ***
 
-With _SysNat_ you would achieve the same with
+With _SysNat_ you can formulate the same without using the BDD-Keywords. However, a few stage instructions (such as Behaviour and XXID) are still necessary:
 
-    Behaviour: Create a new order
-    The order management view allows to create new orders in several ways.
-    Requirement 1.2.3
-    User story: As a customer, I wish to create an order in order to start a business process.
+***
+**Behaviour:** Order Management
     
-    XX-ID: Create new order
-    The order overview is visible.
-    A new  order is created.
-    The overview table contains one more entry.
+The order management view allows to create new orders and to modify or cancel them.
+
+Requirement 1.2.3
+
+User story: As a customer, I wish to create an order in order to start a business process.
+    
+**XX-ID:** Create new order
+    
+The order overview is visible.
+
+A new  order is created.
+
+The overview table contains one more entry.
+
 
 These two examples for the declarative style illustrate that there are no details provided about what is actually executed. With the imperative style this is very different:
 
-    XXID: Create new order
+**XXID:** Modify existing order
     
-    Test-Phase: Arrange
-    Click main menu "Order Management"
-    The number of entries in the order overview table is stored as <OrderNumber>.
-    Press "New" button.
+**Test-Phase:** Arrange
 
-    Test-Phase: Act
-    Enter in field "Customer Name" the value "James Bond".
-    ...
-    Press "Save" button.
+Click main menu "Order Management"
 
-    Test-Phase: Assert
-    Is the number of entries in the order overview table 'OrderNumber' increased by "1"?
+The value of "Due Date" in the most recently created or modified order is stored as <OldDueDate>.
+
+Press "New" button.
+
+**Test-Phase:** Act
+
+Select in field "Due Date" a value of "7" days in the future.
+
+Press "Save" button.
+
+**Test-Phase:** Assert
+
+The value of "Due Date" in the most recently created or modified order is stored as <NewDueDate>.
+
+Do the date values of 'NewDueDate' and 'NewDueDate' differ by "7" days?
+***
 
 With _SysNat_ you may combine declarative and imperative style without mixing them. You can have the benefits from both styles by working with natural language scripts (see [How to write and use natural language scripts?](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)). Before you use the imperative style, please carefully consider the best practice [[Scalability in natural language testing]].
 
