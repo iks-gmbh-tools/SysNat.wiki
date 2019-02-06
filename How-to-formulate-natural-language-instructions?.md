@@ -9,14 +9,21 @@ Some BDD-Testing tools such as _JBehave_ and _Cucumber_ favour the declarative s
 
 ***
 **Feature**: Create a new order
+
 The order management view allows to create new orders in several ways.
+
 Requirement 1.2.3
+
 User story: As a customer, I wish to create an order in order to start a business process.
     
 **Scenario:** Create new order
+
 **Given** the order overview is visible.
+
 **When** a new  order is created
+
 **Then** the overview table contains one more entry.
+
 ***
 
 With _SysNat_ you would achieve the same with
