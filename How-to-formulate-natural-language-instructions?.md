@@ -7,15 +7,15 @@ There are two very different kinds of styles how tests can be formulated in natu
 
 Some BDD-Testing tools such as _JBehave_ and _Cucumber_ favour the declarative style. To promote this style Gherkin has been put into existence, a tiny DSL that allows to structure test cases and make this structure very readable. Have a look on an example:
 
-    **Feature:** Create a new order
-    The order management view allows to create new orders in several ways.
-    Requirement 1.2.3
-    User story: As a customer, I wish to create an order in order to start a business process.
+`**Feature**: Create a new order`
+`The order management view allows to create new orders in several ways.`
+`Requirement 1.2.3`
+`User story: As a customer, I wish to create an order in order to start a business process.`
     
-    Scenario: Create new order
-    Given the order overview is visible.
-    When a new  order is created
-    Then the overview table contains one more entry.
+`**Scenario:** Create new order`
+`**Given** the order overview is visible.`
+`**When** a new  order is created`
+`**Then** the overview table contains one more entry.`
 
 
 With _SysNat_ you would achieve the same with
