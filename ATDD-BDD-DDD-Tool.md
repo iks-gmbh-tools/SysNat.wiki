@@ -16,7 +16,7 @@ A new functionality firstly exists as an idea which eventually becomes specified
 
 The XX can now be used repeatedly to assure that the requirement is going to be implemented in the specified way. Anytime later, when the implementation of the new requirement is in production and the next requirement is being implemented, the XX serves both as regression test and as software description simultaneously.
 
-When the modification of an current system behaviour is necessary. This procedure starts again. The XX represents and remains the single point of truth during the applications life time.
+When the modification of an current system behaviour is necessary. This procedure starts again by modifying the existing XX. The XX represents the central point of reference and remains remains the single point of truth during the application's life time.
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
