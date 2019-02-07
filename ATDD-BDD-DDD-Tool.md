@@ -4,6 +4,7 @@
 The central concept of _SysNat_ is the Executable Example (XX). An XX has two basic properties that both change over time so that alltogether four purposes exist for working with XXs:
 
 |Property|Early Stages|Later Stages|
+|--------|------------|------------|
 |Explain business logic|Requirement Specification|System Description|
 |Executable|Assure requirement is completed|Assure system behaviour is still the same|
 
