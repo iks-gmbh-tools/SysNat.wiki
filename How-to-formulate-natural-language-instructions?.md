@@ -13,7 +13,7 @@ In _SysNat_ you can formulate declarative tests with and without these BDD keywo
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/BehaviourOrderManagement.jpg)
 
-In the last example, the test case is called _Executable Example_ and the stage instruction _Scenario_ is replaced by _XXID_ (short for executable example identifier). The test case structure is provided here by the stage instruction _Test-Phase_ not by the BDD keywords Given, When and Then as in the first example.
+In the last example, the test case is called _Executable Example_ and the stage instruction _Scenario_ is replaced by _XXID_ (short for executable example identifier). The test case structure is provided here the stage instructions _Test-Phase_ instead of the BDD keywords Given, When and Then as in the first example.
  
 It is not a good idea to mix these styles within one file. Decide consciously to formulate clearly in one style. However, you can use the advantages of both styles (see table above) by using [[Natural Language Scripts]].
 
