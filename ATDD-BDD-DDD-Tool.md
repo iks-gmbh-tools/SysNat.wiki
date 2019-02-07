@@ -12,9 +12,11 @@ In the field of sofware development three movements exist that suggest at least 
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/BDD_ATDD_DDD_XX.jpg)
 
-A new functionality firstly exists as an idea which is at some time specified by a requirement. If a ubiquetous language (DSL) exist to describe system behaviour and business logic, it can be used to specify new requirements. At best this DSL allows to formulate examples in natural language because this is most intuitive and understandable. Ideally, the examples written for a new requirement contain the expected outcomes of the system behaviour described. In this case, a tool can be used that translates the steps to perform or to apply the business logic into programm code. By this, the example becomes executable. The XX can now be used repeatedly to assure that the requirement is going to be implemented in the specified way. Anytime later, when the implementation of the new requirement is in production and the next requirement is being implemented, the XX serves both as regression test and as software description simultaneously.
+A new functionality firstly exists as an idea which eventually becomes specified by a requirement. If an ubiquitous language exist to describe system behaviour and business logic (i.e. a DSL), it can be used to specify the new requirement. At best, this DSL allows to formulate examples in natural language because this is most intuitive and understandable. Ideally, the example written for the new requirement does not only describe how to trigger the system behaviour but also provides its expected outcome. In this case, a tool can be used that translates the steps to perform or to apply the business logic into programm code. By this, the example becomes executable. The execution can also assert the expectations, so that an automated acceptance tests becomes into existence - even before the new functionality is implemented. 
 
-When the modification of an current system behaviour is necessary. This procedure starts again. The XX represents and remains the single point of truth.
+The XX can now be used repeatedly to assure that the requirement is going to be implemented in the specified way. Anytime later, when the implementation of the new requirement is in production and the next requirement is being implemented, the XX serves both as regression test and as software description simultaneously.
+
+When the modification of an current system behaviour is necessary. This procedure starts again. The XX represents and remains the single point of truth during the applications life time.
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
