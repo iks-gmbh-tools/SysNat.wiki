@@ -6,7 +6,7 @@ The central concept of _SysNat_ is the Executable Example (XX). An XX has two ba
 |Property|Early Stages|Later Stages|
 |--------|------------|------------|
 |Explain business logic|Requirement Specification|System Description|
-|Executable|Assure requirement is completed|Assure system behaviour is still the same|
+|Executable|Assure requirement is completely implemented|Assure system behaviour is still the same|
 
 In the field of sofware development three movements exist that suggest at least one of these purposes: **Acceptance Test Driven Development** (ATDD), **Behaviour Driven Development** (BDD) and **Domain Driven Development** (DDD). The combined advantages of the best practises these movements teach can be achieved by working with XXs:
 
