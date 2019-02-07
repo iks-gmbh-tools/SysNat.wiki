@@ -5,11 +5,11 @@ There are two very different kinds of styles how tests can be formulated in natu
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/DeclarativeVsImperative.jpg)
 
 
-Some BDD-Testing tools such as _JBehave_ and _Cucumber_ favour the declarative style. To promote this style Gherkin has been put into existence, a tiny DSL that allows to structure test cases and make this structure very readable. Have a look on an example and note that the keywords highlighted in bold:
+Some BDD-Testing tools such as _JBehave_ and _Cucumber_ favour the declarative style. To promote this style Gherkin has been put into existence, a tiny DSL that allows to structure test cases and make this structure very readable. Have a look on an example and note that the keywords are highlighted in bold:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/FeatureManagingOrders.jpg)
 
-With _SysNat_ you can formulate the same without using the BDD-Keywords. However, a few stage instructions (again highlighted in bold) are still necessary:
+In _SysNat_ you can formulate declarative tests with and without these BDD keywords. If you do not like them you can use the formulation in the example above with _Given_, _When_, _Then_ and _And_ or you just omit them. However, _Feature_ and _Scenario_ are still needed as so-called _Stage Instructions_. Alternatively, you can use with _SysNat the imperative style and formulate in this way:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/BehaviourOrderManagement.jpg)
 
