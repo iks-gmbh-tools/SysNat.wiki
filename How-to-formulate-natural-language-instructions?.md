@@ -9,7 +9,7 @@ Some BDD-Testing tools such as _JBehave_ and _Cucumber_ favour the declarative s
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/FeatureManagingOrders.jpg)
 
-In _SysNat_ you can formulate declarative tests with and without these BDD keywords. If you do not like them you can use the formulation in the example above with _Given_, _When_, _Then_ and _And_ or you just omit them. However, _Feature_ and _Scenario_ are still needed as so-called _Stage Instructions_. Alternatively, you can use with _SysNat the imperative style and formulate in this way:
+In _SysNat_ you can formulate declarative tests with and without these BDD keywords. If you do not like them you can just remove the _Given_, _When_, _Then_ and _And_ from the example above. However, _Feature_ and _Scenario_ are still needed as so-called _Stage Instructions_. Alternatively in _SysNat_, you can use the imperative style and formulate in this way:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/BehaviourOrderManagement.jpg)
 
