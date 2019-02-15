@@ -1,0 +1,14 @@
+[Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
+* * *
+
+Test reports generated from most testing tools either lack low level information about the test execution (i.e. which UI component was clicked and which value was entered in which field) or they contain many technical information which overload the report from the domain point of view. 
+
+Important for domain users is to understand retrospectively what exactly happened during test execution. This is true both for successful and failed executions. In the later cases it is important to understand where exactly a problem occurred during execution and to gain information about the problem (ideally the plain reason). Many problems (but ofcourse not all) can be foreseen and the task for developers is to provide available information in the test report in a way that the information is understandable for domain user without technical skills.
+
+The _SysNat_ test reports try to reach this goal. They allow a transparant overview of all non-technical details during execution. In case of a failure, _SysNat_ differentiates between technical failures and failed assertions. The later represent an unexpectated outcome of a system behaviour, the former tell that the execution was terminated due to other reasons. Typical for those other reason is, that the graphical user interface was modified (e.g. an optional field has become mandatory or a completely new UI element has been introduced). Those problems lead to technical execptions and _SysNat_ tries to translate these kind of problems in a non-technical error message so that a domain user is able to understand the problem. In such cases (when a technical problem reflects a non-match between actual system behaviour and Executable Example) domain users may solve the problem without help from developers by adapting the test data or the natural language scripts. Prerequiste is that natural language scripts are used for the low level description of the system behaviour. If the low level behaviour is implemented in programm code (and not in natural language scripts) then developer help is needed.
+
+
+
+
+* * *
+[Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
