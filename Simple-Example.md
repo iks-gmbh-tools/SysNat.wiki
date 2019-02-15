@@ -2,7 +2,7 @@
 
 * * *
 
-Applying SysNat from the domain user's point of view means to execute a text file. This gives the user the feeling of executing natural language or to instruct the computer in human language:
+Applying SysNat from the domain user's point of view means to execute a text file that contains an [Executable Example](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F) written down in natural human language. This gives the user the feeling of executing natural language or to instruct the computer in human language:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/SimpleExample1.jpg)
 
