@@ -6,7 +6,7 @@ What should and can a ATDD/BDD/DDD test tool be able of? The experience of SysNa
 
 1. Import of test data from data files (sometimes provided by a different department or team and changing frequently)
 2. Formulation of test execution in natural language with a minimum of restrictions
-3. Translation of natural language into programm code and its executionin during test runs
+3. Translation of natural language into programm code and its execution during test runs
 4. Communication with the application under tests (thereby collecting information about it)
 5. Generation of a detailed test report (which is much more than repeating the formulation of the test execution)
 6. Means to backup or archive the test results
