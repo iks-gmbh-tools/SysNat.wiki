@@ -2,7 +2,7 @@
 
 ***
 
-What should/can a BDD/ATDD test tool be able of? The experience of SysNat's author is based on three long term projects that revealed the same findings. There are six important aspects which a good tool (such as SysNat hopefully is) supports:
+What should and can a ATDD/BDD/DDD test tool be able of? The experience of SysNat's author is based on three long term projects that revealed the same findings. There are six important aspects which a good tool (such as SysNat hopefully is) supports:
 
 1. Import of test data from data files (sometimes provided by a different department or team and changing frequently)
 2. Formulation of test execution in natural language with a minimum of restrictions
