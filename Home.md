@@ -8,19 +8,19 @@ _SysNat_ (SysNatTesting or SNT) is an [[ATDD/BDD/DDD-Tool]] with the following f
 
 **It** gives you a [[Detailed Test Report]] completely written in natural language.
 
-**It** allows to import data in several ways (e.g. from Excel).
+**It** allows to import data from Excel and plain text files.
 
 **It** provides means to archive test results.
 
-**It** needs a developer to set up SNT but only domain and business skills to apply it.
+**It** needs a developer to set it up but only domain and business skills to apply it.
 
-**It** comes with full Selenium webdriver support and is therefore ideal for testing web applications.
+**It** comes with full Selenium webdriver support and is therefore ideal for testing web applications (support of other frontend technologies prepared).
 
 **It** is made for cross functional teams and promotes tight collaboration between technical and domain experts.
 
 **It** supports Domain Driven Design by applying an ubiquitous language.
 
-**It** is applicable in English and German.
+**It** is by default applicable in English and German (support of other language is prepared).
 
 Do you know already other BDD-tools? Come to know what _SysNat_ can do more for your team in [[comparison with Cucumber]], have a look on a [simple example](https://github.com/iks-github/SysNatTesting/wiki/Simple%20Example) and learn the principals ([[How does SysNat work?]]). Are you curious to see a bit more [[advanced example]]?
 
