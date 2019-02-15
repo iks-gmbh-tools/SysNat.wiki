@@ -7,7 +7,7 @@ The most principal difference is that the Cucumber core functionality is transla
 
 |**Cucumber**|**SysNat**|
 |------------|----------|
-|Based on features which contain scenarios|Based on executable examples (correspond to scenarios) combined to behaviours (correspond to features)|
+|Based on features which contain scenarios|Based on [Executable Examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F) (correspond to scenarios) combined to behaviours (correspond to features)|
 |Use of Gerkhin (BDD-Keyword-colletion) is a must|Use of BDD-Keywords is optional|
 |Optimized for Declarative Formulation Style|Optimized for using Declarative and Imperative style or the combination of both|
 |No support for natural language scripts|Reuse of a list of natural language instruction by natural language scripts|
