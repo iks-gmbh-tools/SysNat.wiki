@@ -13,7 +13,7 @@ In _SysNat_ you can formulate declarative tests with and without these BDD keywo
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/BehaviourOrderManagement.jpg)
 
-In the last example, the Gherkin _Feature_ is called _Behaviour_ and the Gherkin _Scenario_ is called called _XXID_ (short for eXecutable eXample IDentifier). The test case structure is provided here not by Gherkin _Given-When-Then_ but by the _Test-Phase_ stage instructions _Arrange-Act-Assert_.
+In the last example, the Gherkin _Feature_ is called _Behaviour_ and the Gherkin _Scenario_ is called _XXID_ (short for eXecutable eXample IDentifier). The test case structure is provided here not by Gherkin _Given-When-Then_ but by the _Test-Phase_ stage instructions _Arrange-Act-Assert_.
  
 It is not a good idea to mix these styles within one file. Decide consciously to formulate clearly in one style. However, you can use the advantages of both styles (see table above) by using [[Natural Language Scripts]].
 
