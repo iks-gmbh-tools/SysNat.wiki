@@ -8,6 +8,7 @@ The most principal difference is that the Cucumber core functionality is transla
 |**Cucumber**|**SysNat**|
 |------------|----------|
 |Based on features which contain scenarios|Based on [Executable Examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F) (correspond to scenarios) combined to behaviours (correspond to features)|
+|Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files ([nlxx](https://github.com/iks-github/SysNat/wiki/What-is-a-nlxx-file%3F)) which contain a behaviour with its [Executable Examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F)|
 |Use of Gerkhin (BDD-Keyword-colletion) is a must|Use of BDD-Keywords is optional|
 |Optimized for Declarative Formulation Style|Optimized for using Declarative and Imperative style or the combination of both|
 |No support for natural language scripts|Reuse of a list of natural language instruction by [[Natural Language Scripts]]|
@@ -16,7 +17,6 @@ The most principal difference is that the Cucumber core functionality is transla
 |Test reports simply repeats natural language instructions|Generation of a [[Domain User Valuable Test Report]]|
 |No support for Dynamic Test Objects|[Dynamic Test Objects](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) supported|
 |Only Background supported as Feature Level Step|Supports four kinds of [Behaviour Level Instructions](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)|
-|Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files which contain a behaviour with its [Executable Examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F)|
 
 
 **Differences from the developer's point of view**
