@@ -2,7 +2,7 @@
 
 * * *
 
-When started SysNat reads each natural language input file and collects all the instructions used therein. Each instruction is mapped on Java methods that developers have made available for SysNat in so-called LanguageTemplateContainer classes. The mapping is done via the method's annotations: 
+When started, _SysNat_ reads each natural language input file and collects all the instructions used therein. Each instruction is mapped on Java methods that developers have made available for _SysNat_ in so-called LanguageTemplateContainer classes. The mapping is done via the method's annotations: 
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/TranslationOfInstructionsIntoCommands.jpg)
 
@@ -10,7 +10,7 @@ If all instructions can be mapped the instructions are translated into java code
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/TranslationOfDataValues.jpg)
 
-The generated JUnit class is executed either by Maven or by the IDE used. SysNat provides a non-technical test report which is also written in natural language and launched automatically after execution.
+The generated JUnit class is executed either by Maven or by the IDE used. _SysNat_ provides a non-technical test report which is also written in natural language and launched automatically after execution.
 
 * * *
 
