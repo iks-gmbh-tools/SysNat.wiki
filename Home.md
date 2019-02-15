@@ -6,7 +6,7 @@ _SysNat_ (SysNatTesting or SNT) is an [[ATDD/BDD/DDD-Tool]] with the following f
 
 **It enables** you to formulate tests in a compact declarative way but let you simultaneously specify details in imperative [[Natural Language Scripts]].
 
-**It gives** you a [[Domain User readable Test Report]].
+**It gives** you a [[Domain User Valuable Test Report]].
 
 **It allows** to import data from Excel and plain text files.
 
