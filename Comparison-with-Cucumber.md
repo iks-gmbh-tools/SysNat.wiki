@@ -16,7 +16,7 @@ The most principal difference is that the Cucumber core functionality is transla
 |Test reports simply repeats natural language instructions|Test reports contains detailed information about test execution|
 |No support for Dynamic Test Objects|[Dynamic Test Objects](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) supported|
 |Only Background supported as Feature Level Step|Supports four kinds of [Behaviour Level Instructions](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)|
-|Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files which contain a behaviour with its [executable examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F)|
+|Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files which contain a behaviour with its [Executable Examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F)|
 
 
 **Differences from the developer's point of view**
