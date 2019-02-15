@@ -1,7 +1,7 @@
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
 
-The most principal difference is that the Cucumber core functionality is translating sentences of natural language in calls of program code whereas SysNat provides additional means that are essential to run UI tests (e.g. data import, the communication with the application under test or a [[Domain User Valuable Test Report]], see [[SysNat Layers]]). All functionality provided by Cucumber should be available in SysNat, too. If not, give us a note... 
+The most principal difference is that the Cucumber core functionality is translating sentences of natural language in calls of program code whereas SysNat provides additional means that are essential to run UI tests (e.g. data import, the communication with the application under test or a valuable test report, see [[SysNat Layers]]). All functionality provided by Cucumber should be available in SysNat, too. If not, give us a note... 
 
 **Differences for the users applying SysNat**
 
@@ -13,7 +13,7 @@ The most principal difference is that the Cucumber core functionality is transla
 |No support for natural language scripts|Reuse of a list of natural language instruction by [[Natural Language Scripts]]|
 |No support for import of test data from external sources|Supports import from text and excel files|
 |No support to archive test results|An archive layer is integrated|
-|Test reports simply repeats natural language instructions|Test reports contains detailed information about test execution|
+|Test reports simply repeats natural language instructions|Generation of a [[Domain User Valuable Test Report]]|
 |No support for Dynamic Test Objects|[Dynamic Test Objects](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) supported|
 |Only Background supported as Feature Level Step|Supports four kinds of [Behaviour Level Instructions](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)|
 |Input are feature files which contain a feature with its scenarios|Input are natural language executable examples files which contain a behaviour with its [Executable Examples](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F)|
