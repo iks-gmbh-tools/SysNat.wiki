@@ -10,7 +10,7 @@ If all instructions can be mapped the instructions are translated into java code
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/TranslationOfDataValues.jpg)
 
-The generated JUnit class is executed either by Maven or by the IDE used. _SysNat_ provides a non-technical test report which is also written in natural language and launched automatically after execution.
+The generated JUnit class is executed either by Maven or by the IDE used. _SysNat_ provides a non-technical test report which is also written in natural language (see [[Domain User Valuable Test Report]]) and launched automatically after execution.
 
 * * *
 
