@@ -18,7 +18,7 @@ The XX can now be used repeatedly to assure that the requirement is going to be 
 
 When the modification of an current system behaviour is necessary. This procedure starts again by modifying the existing XX. The XX represents the central point of reference and remains remains the single point of truth during the application's life time.
 
-_SysNat_ is a tool that is going to support this procedure and therefore tries to supports ATDD, BDD and DDD simultanously.
+_SysNat_ is a tool that is going to support this procedure and therefore tries to supports ATDD, BDD and DDD simultanously. Furthermore, it tries to combine their positive effects.
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
