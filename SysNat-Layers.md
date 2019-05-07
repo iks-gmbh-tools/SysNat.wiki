@@ -4,7 +4,7 @@
 
 What should and can a [[ATDD/BDD/DDD-Tool]] be able of? The experience of SysNat's author is based on three long term projects that revealed the same findings. There are six important aspects which a good tool (such as _SysNat_ hopefully is) supports:
 
-1. Import of test data from data files (sometimes provided by a different department or team and changing frequently)
+1. Import of test data from data files (sometimes provided by a different department or team and sometimes changing frequently)
 2. Formulation of test execution in natural language with a minimum of restrictions
 3. Translation of natural language into programm code and its execution during test runs
 4. Communication with the application under tests (thereby collecting information about it)
