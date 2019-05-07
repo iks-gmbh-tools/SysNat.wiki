@@ -9,11 +9,11 @@
 5. Rename the method so that the new name explains what is going to be executed when called.
 6. Implement the body of the new java method (Use the guicontroller functions to manipulate the gui and do not forget to create a report message for each gui action!). For instance:
 
-  @LanguageTemplate("Click main item ^^.");
-  public void clickMainMenuItem(String item); {
-    executableExample.clickMainMenuItem(item);
-    executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked.");`
-  }
+    @LanguageTemplate("Click main item ^^.");
+    public void clickMainMenuItem(String item); {
+      executableExample.clickMainMenuItem(item);
+      executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked.");`
+    }
 
 7. Restart the test execution. If the natural language instruction from the nlxx-file and the new java method match, then the test execution will be successful and the test result will contain one more line of details.
 
