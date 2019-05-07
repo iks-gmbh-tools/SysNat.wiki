@@ -1,6 +1,6 @@
 # Test software SYStems in NATural language
 ***
-_SysNat_ (SysNatTesting or SNT) is an [[ATDD/BDD/DDD-Tool]] with the following features:
+_SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 **It let** you describe system behaviour in a natural language DSL which is executable.
 
