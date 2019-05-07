@@ -1,7 +1,7 @@
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
 
-Please have in mind that SysNat promotes DDD and that is why no technical skills are needed to apply it. A developer in your cross functional team is supposed to provide a functioning SysNat installation (see [[How to set it up (Developer Guide)]]).
+Please have in mind that _SysNat_ promotes DDD and that is why no technical skills are needed to apply it. A developer in your cross functional team is supposed to provide a functioning SysNat installation (see [[How to set it up (Developer Guide)]]).
 To apply SysNat you only have to care for the business point of view although a bit insight into development may be helpful.
 
 Following aspects you have to know to apply SysNat:
