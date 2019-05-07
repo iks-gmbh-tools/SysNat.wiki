@@ -2,12 +2,12 @@
 * * *
 ### How to introduce a new language pattern?
 
-1. Add a single new line into a existing executable example file (e.g. _FirstTest.nlxx_).
+1. Add a single new line into an existing executable example file (e.g. _FirstTest.nlxx_).
 2. Restart the test execution.
 3. The execution fails and an error message suggests to add a new method to a language template container (i.e. _MyTestAppBasics.java_).
 4. Copy the lines of code from the error message's suggestion into the language container.
-5. Rename of the method so that the name explains what is executed when other method is called.
-6. Implement the body of the new java method (Use the guicontroller functions to manipulate the gui and do not forget to create a report message for each gui action). For instance:
+5. Rename the method so that the new name explains what is going to be executed when called.
+6. Implement the body of the new java method (Use the guicontroller functions to manipulate the gui and do not forget to create a report message for each gui action!). For instance:
 
 `@LanguageTemplate("Click main item ^^.");`
 
