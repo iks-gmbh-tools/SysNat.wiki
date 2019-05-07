@@ -2,7 +2,7 @@
 
 * * *
 
-Central element of SysNat is the [Executable Example](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F) (in short: XX). SysNat allows you to combine several XXs in one Natural Language eXecutable eXample file ([[nlxx]] file). You should do this to describe an individual behaviour of your system under test. This could look like that
+Central element of SysNat is the [Executable Example](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F) (in short: XX). SysNat allows you to combine several XXs in one Natural Language eXecutable eXample file ([nlxx](https://github.com/iks-github/SysNat/wiki/What-is-a-nlxx-file%3F) file). You should do this to describe an individual behaviour of your system under test. This could look like that
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/AdvancedExample.jpg)
 
