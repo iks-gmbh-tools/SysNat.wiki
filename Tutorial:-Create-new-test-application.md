@@ -27,7 +27,7 @@
     import com.iksgmbh.sysnat.common.utils.SysNatFileUtil;
     import com.iksgmbh.sysnat.common.utils.SysNatConstants.WebLoginParameter;
     import com.iksgmbh.sysnat.language_templates.LanguageTemplates;
-    
+               
     /** 
      * Contains the basic language templates for IKS-Online tests. 
      * 
