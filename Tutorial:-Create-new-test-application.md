@@ -2,31 +2,31 @@
 
 2. Give the new properties file the following content:
 
-     isWebApplication=true 
-     withLogin=false 
-     StartParameter=starturl          
+      isWebApplication=true 
+      withLogin=false 
+      StartParameter=starturl          
 
-     googlesearch.production.starturl=https://www.iks-gmbh.com/ 
+      googlesearch.production.starturl=https://www.iks-gmbh.com/ 
 
 3. Create java file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/homepageiks/LanguageTemplatesGoogleSearch.java*.
 
 4. Give the new java file the following content:
 
-     package com.iksgmbh.sysnat.language_templates.googlesearch;
+      package com.iksgmbh.sysnat.language_templates.googlesearch;
 
-     import static com.iksgmbh.sysnat.common.utils.SysNatConstants.QUESTION_IDENTIFIER;
+      import static com.iksgmbh.sysnat.common.utils.SysNatConstants.QUESTION_IDENTIFIER;
 
-     import java.io.File;
-     import java.util.HashMap;
-     import java.util.List;
+      import java.io.File;
+      import java.util.HashMap;
+      import java.util.List;
 
-     import com.iksgmbh.sysnat.ExecutionRuntimeInfo;
-     import com.iksgmbh.sysnat.ExecutableExample;
-     import com.iksgmbh.sysnat.annotation.LanguageTemplate;
-     import com.iksgmbh.sysnat.annotation.LanguageTemplateContainer;
-     import com.iksgmbh.sysnat.common.utils.SysNatFileUtil;
-     import com.iksgmbh.sysnat.common.utils.SysNatConstants.WebLoginParameter;
-     import com.iksgmbh.sysnat.language_templates.LanguageTemplates;
+      import com.iksgmbh.sysnat.ExecutionRuntimeInfo;
+      import com.iksgmbh.sysnat.ExecutableExample;
+      import com.iksgmbh.sysnat.annotation.LanguageTemplate;
+      import com.iksgmbh.sysnat.annotation.LanguageTemplateContainer;
+      import com.iksgmbh.sysnat.common.utils.SysNatFileUtil;
+      import com.iksgmbh.sysnat.common.utils.SysNatConstants.WebLoginParameter;
+      import com.iksgmbh.sysnat.language_templates.LanguageTemplates;
                
            /** 
             * Contains the basic language templates for IKS-Online tests. 
@@ -85,7 +85,7 @@
                //##########################################################################################
                
                // TODO: add methods that represent natural language instructions
-     }
+      }
 
 5. Open file *./sysnat.natural.language.executable.examples/settings.config*.
 
