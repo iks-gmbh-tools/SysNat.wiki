@@ -1,3 +1,6 @@
+[Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
+* * *
+
 1. Create file *./sysnat.test.runtime.environment/src/main/resources/execution_properties/**GoogleSearch.properties***.
 
 2. Give the new properties file the following content:
