@@ -8,13 +8,13 @@ This tutorial let you create the test application "Google-Search" together with 
 
 
 ### Doing:
-a) Create new test application.
+a) [[Tutorial: Create new test application]]
 
-b) Create new executable example.
+b) [[Tutorial: Create new executable example]]
 
-c) Apply executable example with imported test data.
+c) [[Tutorial: Import test data]]
 
-d) Apply executable example with mass data.
+d) [[Tutorial: Use mass test data]]
 
 
 Lessons to learn:
