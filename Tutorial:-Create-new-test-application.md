@@ -6,7 +6,7 @@
        withLogin=false 
        StartParameter=starturl          
 
-       googlesearch.production.starturl=https://www.iks-gmbh.com/ 
+       googlesearch.production.starturl=https://www.google.com/ 
 
 3. Create java file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/homepageiks/LanguageTemplatesGoogleSearch.java*.
 
@@ -76,7 +76,7 @@
              @Override
              public void gotoStartPage() {
                  if ( ! isStartPageVisible() ) {
-                 reload...
+                     getGuiController().reloadCurrentPage();
                  }
              }
                
