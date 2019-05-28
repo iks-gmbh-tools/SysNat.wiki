@@ -42,9 +42,9 @@
 
 12. Give the new method the name checkGoogleSearchResult and the following body:
 
-       boolean ok = executableExample.isTextCurrentlyDisplayed(possibleMatch); 
-       String question = "Is text <b>" + searchText + "</b> " + QUESTION_IDENTIFIER; 
-       executableExample.answerQuestion(question, ok); 
+        boolean ok = executableExample.isTextCurrentlyDisplayed(possibleMatch); 
+        String question = "Is text <b>" + searchText + "</b> " + QUESTION_IDENTIFIER; 
+        executableExample.answerQuestion(question, ok); 
 
 13. Start SysNat. It should run without problems.
 
