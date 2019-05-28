@@ -24,8 +24,6 @@ Lessons to learn:
   In early phases of developing the test infrastructure this is frequently done.
   After the test infrastructure is established and a large library of language templates exists, this is done rather infrequently.
 - *How to handle test data.*
-  In most cases it is not a good idea to "hard code" test data values within the natural language instructions of the executable examples (written into the nlxx files). Instead it is helpful to create bundles of test data values that describe a test object and write such bundles into separate test data files.
-  To use test data values from test data files you have to write natural language instructions that contain placeholders instead of concrete values.
-  If a dataset is assigned to the executable example, the concrete values are imported from a dataset defined in separate test data file.
+  In most cases it is not a good idea to "hard code" test data values within the natural language instructions of the executable examples (content of the nlxx files). Instead it is helpful to create bundles of test data values that describe a test object and write such bundles into separate test data files. Here you learn how to use test data files.
 - *How to handle mass data.*
   In some cases the same executable example has to be executed for a large number of datasets. Instead of doublicating this executable example for each data set, it is much more efficient to use parametrized tests and to store the test data in Excel files.
