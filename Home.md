@@ -47,6 +47,8 @@ Supported JVMs: 1.8
 [[How it is designed (Architectural Guide)]]
 
 [[How to write and maintain natural language instructions?]]
+
+[[Google-Search Tutorial]]
  
 ***
 
