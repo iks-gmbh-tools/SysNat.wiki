@@ -1,4 +1,4 @@
-1. Create file *./sysnat.test.runtime.environment/src/main/resources/execution_properties/_GoogleSearch.properties_*.
+1. Create file *./sysnat.test.runtime.environment/src/main/resources/execution_properties/**GoogleSearch.properties***.
 
 2. Give the new properties file the following content:
 
