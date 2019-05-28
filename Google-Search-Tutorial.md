@@ -19,10 +19,10 @@ d) Apply executable example with mass data.
 
 Lessons to learn:
 - *How to introduce a new SysNat test application.*
-  This is not frequently done, but the prerequisite do run executable examples.
+  This is not frequently done, but the prerequisite to run executable examples.
 - *How to introduce a new executable example.*
   In early phases of developing the test infrastructure this is frequently done.
-  After the test infrastructure is established and a large library of language templates exists, this done rather infrequently.
+  After the test infrastructure is established and a large library of language templates exists, this is done rather infrequently.
 - *How to handle test data.*
   In most cases it is not a good idea to "hard code" test data values within the natural language instructions of the executable examples (written into the nlxx files). Instead it is helpful to create bundles of test data values that describe a test object and write such bundles into separate test data files.
   To use test data values from test data files you have to write natural language instructions that contain placeholders instead of concrete values.
