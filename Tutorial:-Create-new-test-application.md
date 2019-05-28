@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
+[Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
 * * *
 
 1. Create file *./sysnat.test.runtime.environment/src/main/resources/execution_properties/**GoogleSearch.properties***.
@@ -98,5 +98,5 @@
 8. Check the test report. No problems should be mentioned, but no executable example has been found.
 
 * * *
-[Back to Home](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
+[Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
 
