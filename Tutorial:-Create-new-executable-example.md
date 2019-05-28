@@ -1,3 +1,6 @@
+[Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
+* * *
+
 1. Create new text file *"./sysnat.natural.language.executable.examples/ExecutableExamples/**GoogleSearch/WebPageCheck.nlxx***".
 
 2. Give this nlxx-file the following content:
@@ -39,10 +42,13 @@
 
 12. Give the new method the name checkGoogleSearchResult and the following body:
 
-       boolean ok = executableExample.isTextCurrentlyDisplayed(possibleMatch);
-       String question = "Is text <b>" + searchText + "</b> " + QUESTION_IDENTIFIER;
-       executableExample.answerQuestion(question, ok);
+       boolean ok = executableExample.isTextCurrentlyDisplayed(possibleMatch); 
+       String question = "Is text <b>" + searchText + "</b> " + QUESTION_IDENTIFIER; 
+       executableExample.answerQuestion(question, ok); 
 
 13. Start SysNat. It should run without problems.
 
 14. Check the test report. It should contain the executed steps.
+
+* * *
+[Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
