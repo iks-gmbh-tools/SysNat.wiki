@@ -8,7 +8,7 @@
 
        googlesearch.production.starturl=https://www.google.com/ 
 
-3. Create java file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/homepageiks/**LanguageTemplatesGoogleSearch.java***.
+3. Create java class *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/homepageiks/**LanguageTemplatesGoogleSearch.java***.
 
 4. Give the new java file the following content:
 
