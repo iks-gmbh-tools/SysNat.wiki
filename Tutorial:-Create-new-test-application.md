@@ -2,11 +2,11 @@
 
 2. Give the new properties file the following content:
 
-      isWebApplication=true 
-      withLogin=false 
-      StartParameter=starturl          
+       isWebApplication=true 
+       withLogin=false 
+       StartParameter=starturl          
 
-      googlesearch.production.starturl=https://www.iks-gmbh.com/ 
+       googlesearch.production.starturl=https://www.iks-gmbh.com/ 
 
 3. Create java file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/homepageiks/LanguageTemplatesGoogleSearch.java*.
 
@@ -85,7 +85,7 @@
                //##########################################################################################
                
                // TODO: add methods that represent natural language instructions
-      }
+       }
 
 5. Open file *./sysnat.natural.language.executable.examples/settings.config*.
 
