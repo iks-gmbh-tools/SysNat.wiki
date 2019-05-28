@@ -2,13 +2,11 @@
 
 2. Give the new properties file the following content:
 
-    isWebApplication=true
-
-    withLogin=false
-
+    isWebApplication=true 
+    withLogin=false 
     StartParameter=starturl
-
-    googlesearch.production.starturl=https://www.iks-gmbh.com/
+     
+    googlesearch.production.starturl=https://www.iks-gmbh.com/ 
 
 3. Create java file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/homepageiks/LanguageTemplatesGoogleSearch.java*.
 
@@ -30,16 +28,16 @@
     import com.iksgmbh.sysnat.common.utils.SysNatConstants.WebLoginParameter;
     import com.iksgmbh.sysnat.language_templates.LanguageTemplates;
     
-    /**
-     * Contains the basic language templates for IKS-Online tests.
+    /** 
+     * Contains the basic language templates for IKS-Online tests. 
      * 
-     * @author Reik Oberrath
-     */
-    @LanguageTemplateContainer
-    public class LanguageTemplatesGoogleSearch implements LanguageTemplates
-    {             
-               private ExecutableExample executableExample;
-               private ExecutionRuntimeInfo executionInfo;
+     * @author Reik Oberrath 
+     */ 
+    @LanguageTemplateContainer 
+    public class LanguageTemplatesGoogleSearch implements LanguageTemplates 
+    { 
+               private ExecutableExample executableExample; 
+               private ExecutionRuntimeInfo executionInfo; 
                
                public LanguageTemplatesGoogleSearch(ExecutableExample aExecutableExample) 
                {
