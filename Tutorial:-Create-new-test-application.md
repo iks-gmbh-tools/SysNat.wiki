@@ -29,9 +29,8 @@
        import com.iksgmbh.sysnat.language_templates.LanguageTemplates;
                
        /** 
-        * Contains the basic language templates for IKS-Online tests. 
-        * 
-        * @author Reik Oberrath 
+        * Contains the basic language templates for applicable 
+        * for the Google Search test application. 
         */ 
         @LanguageTemplateContainer 
         public class LanguageTemplatesGoogleSearch implements LanguageTemplates 
