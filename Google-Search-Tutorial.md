@@ -1,3 +1,7 @@
+[Back](https://github.com/iks-github/SysNatTesting/wiki)
+
+* * *
+
 ### The Task:
 This tutorial let you create the test application "Google-Search" together with an executable example which allows to automatically check whether a given web page is found by Google and listed in the search results. 
 
@@ -27,3 +31,8 @@ Lessons to learn:
   In most cases it is not a good idea to "hard code" test data values within the natural language instructions of the executable examples (content of the nlxx files). Instead it is helpful to create bundles of test data values that describe a test object and write such bundles into separate test data files. Here you learn how to use test data files.
 - *How to handle mass data.*
   In some cases the same executable example has to be executed for a large number of datasets. Instead of doublicating this executable example for each data set, it is much more efficient to use parametrized tests and to store the test data in Excel files.
+
+
+* * *
+
+[Back](https://github.com/iks-github/SysNatTesting/wiki)
