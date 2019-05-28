@@ -8,7 +8,7 @@
 
        googlesearch.production.starturl=https://www.google.com/ 
 
-3. Create java file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/homepageiks/LanguageTemplatesGoogleSearch.java*.
+3. Create java file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/homepageiks/**LanguageTemplatesGoogleSearch.java***.
 
 4. Give the new java file the following content:
 
@@ -86,7 +86,7 @@
              // TODO: add methods that represent natural language instructions
        }
 
-5. Open file *./sysnat.natural.language.executable.examples/settings.config*.
+5. Open file *./sysnat.natural.language.executable.examples/**settings.config***.
 
 6. Line 4 contains the comma separated list of available test applications. Add GoogleSearch to this list.
 
