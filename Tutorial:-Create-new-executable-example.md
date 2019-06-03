@@ -9,9 +9,17 @@
 
        Enter search text "SysNat".
 
-3. Start SysNat.
+3. Start SysNat and read the message in the error report. As non-developer you now need help.
 
-4. The execution fails, but the error message contain information how the problem can be solved by creating a new java method. Copy the suggestion for the new method.
+4. As developer, have a look into the console output. The message there contains information how the problem can be solved by creating a new java method. A suggestion what the new method is supposed to like like is already available in the console. Copy the suggestion for the new method and paste it into the Language Template Method Block of java file **LanguageTemplatesGoogleSearch**. Rename the method to something meaningful.
+
+       @LanguageTemplate(value = "Enter search text ^^.")
+       public void replaceByAnExpressiveMethodName(String SysNat)
+       {
+           // Implement here code that corresponds to the Language Template's promise.
+           // And don't forget to create a report message entry!
+       }
+
 
 5. Paste the suggestion into the file "*./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/googlesearch/**LanguageTemplatesGoogleSearchBasics.java***".
 
