@@ -40,8 +40,12 @@
 
 10. Give the first new method the name **startSearch** and the following body:
 
-        getGuiController().pressEnter();
+        executableExample.getGuiController().pressEnter();
         executableExample.addReportMessage("Search started.");
+
+11. Enter the following import instruction:
+
+       import static com.iksgmbh.sysnat.common.utils.SysNatConstants.QUESTION_IDENTIFIER;
 
 11. Give the second new method the name **checkSearchResult** and the following body:
 
@@ -49,7 +53,7 @@
         String question = "Is text <b>" + searchText + "</b> " + QUESTION_IDENTIFIER; 
         executableExample.answerQuestion(question, ok); 
 
-13. Rebuild the code and restart SysNat. Watch the test execution. It should run without problems.
+13. Make the code compile, rebuild the code and restart SysNat. Watch the test execution. It should run without problems.
 
 14. Check the test report. It should contain the executed steps.
 
