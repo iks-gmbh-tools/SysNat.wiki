@@ -51,7 +51,7 @@
 
 11. Give the second new method the name **checkSearchResult** and the following body:
 
-        executableExample.sleep(500);  // give browser time to finish loading the result
+        executableExample.sleep(1000);  // give browser time to finish loading the result
         boolean ok = executableExample.isTextCurrentlyDisplayed(possibleMatch); 
         String question = "Is text <b>" + searchText + "</b> displayed" + QUESTION_IDENTIFIER; 
         executableExample.answerQuestion(question, ok); 
