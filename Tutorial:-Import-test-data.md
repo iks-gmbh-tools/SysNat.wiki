@@ -1,6 +1,8 @@
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
 * * *
 
+**Note:** Any test data file referenced in a nlxx file is supposed to be located anywhere in the *testdata/<testapplication>* folder. It need not be located in the root and is found in any subfolder as long as the file name is unique.
+
 1. Open file "*./sysnat.natural.language.executable.examples/ExecutableExamples/GoogleSearch/**WebPageCheck.nlxx***".
 
 2. Replace line '*Enter search text "SysNat".*' by the new line '*Enter search text "::SearchText".*'
