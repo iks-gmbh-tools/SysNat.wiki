@@ -1,6 +1,8 @@
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
 * * *
 
+**Note:** Running SysNat means starting two separate JVM one after another. The first creates Java code and the second compiles and executes this code by calling Maven. If you change code executed by the second JVM (i.e. the LanguageTemplateContainer) you must rebuild your code base by maven (clean+install) to have the jar files in your local Maven repository updated. Otherwise your changed code will not execute. If the following instructions say *Rebuild*, it means a clean and install by Maven (best dpne on the parent project).
+
 1. Create new text file *"./sysnat.natural.language.executable.examples/ExecutableExamples/**GoogleSearch/WebPageCheck.nlxx***".
 
 2. Give this nlxx-file the following content:
