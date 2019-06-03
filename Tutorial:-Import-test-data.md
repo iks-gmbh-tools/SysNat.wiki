@@ -19,13 +19,21 @@
         ExpectedSearchResultText1=https://github.com/iks-github/SysNat
         ExpectedSearchResultText2=Operate your software system
 
-8. Start SysNat and check the test report.
+8. Finally, the placeholders must be mapped onto the values loded from the test data file. Add as first line in method **LanguageTemplatesGoogleSearchBasics.checkSearchResult**:
 
-9. In the nlxx file write a second scenario with the same instructions but a different test data file.
+        possibleMatch = executableExample.getTestDataValue(possibleMatch);
+**LanguageTemplatesGoogleSearchBasics.checkSearchResult**
 
-10. Create the test data file defined in the second scenario with any data of your choice.
+And add as first line in method **LanguageTemplatesGoogleSearchBasics.enterSearchText**:
 
-11. Start SysNat and check the test report.
+         searchString = executableExample.getTestDataValue(searchString);
+9. Rebuild the code, start SysNat and check the test report.
+
+10. In the nlxx file write a second scenario with the same instructions but a different test data file.
+
+12. Create the test data file defined in the second scenario with any data of your choice.
+
+12. Start SysNat and check the test report.
 
 
 * * *
