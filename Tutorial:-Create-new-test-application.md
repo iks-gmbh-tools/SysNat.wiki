@@ -17,17 +17,11 @@
 
        package com.iksgmbh.sysnat.language_templates.googlesearch;
 
-       import static com.iksgmbh.sysnat.common.utils.SysNatConstants.QUESTION_IDENTIFIER;
-
-       import java.io.File;
        import java.util.HashMap;
-       import java.util.List;
 
-       import com.iksgmbh.sysnat.ExecutionRuntimeInfo;
        import com.iksgmbh.sysnat.ExecutableExample;
-       import com.iksgmbh.sysnat.annotation.LanguageTemplate;
+       import com.iksgmbh.sysnat.ExecutionRuntimeInfo;
        import com.iksgmbh.sysnat.annotation.LanguageTemplateContainer;
-       import com.iksgmbh.sysnat.common.utils.SysNatFileUtil;
        import com.iksgmbh.sysnat.common.utils.SysNatConstants.WebLoginParameter;
        import com.iksgmbh.sysnat.language_templates.LanguageTemplates;
                
@@ -78,13 +72,13 @@
              @Override
              public void gotoStartPage() {
                  if ( ! isStartPageVisible() ) {
-                     getGuiController().reloadCurrentPage();
+                     executableExample.getGuiController().reloadCurrentPage();
                  }
              }
                
-             //##########################################################################################
-             //                   L A N G U A G E   T E M P L A T E    M E T H O D S
-             //##########################################################################################
+             //#############################################################################
+             //              L A N G U A G E   T E M P L A T E    M E T H O D S
+             //#############################################################################
                
              // TODO: add methods that represent natural language instructions
        }
