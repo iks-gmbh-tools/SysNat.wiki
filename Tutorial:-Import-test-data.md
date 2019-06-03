@@ -31,11 +31,13 @@ b) Add as first line in method **LanguageTemplatesGoogleSearchBasics.enterSearch
 
 9. Rebuild the code, start SysNat and check the test report.
 
-10. In the nlxx file write a second scenario with the same instructions but a different test data file.
+10. In the nlxx file write a second executable example with the same instructions but a different test data file.
 
-12. Create the test data file defined in the second scenario with any data of your choice.
+12. Create the test data file for the second executable example with any data of your choice.
 
-12. Start SysNat and check the test report.
+13. Start SysNat and read the error message. Introduce a behaviour declaration.
+
+14. Restart and check that the test is successful.
 
 
 * * *
