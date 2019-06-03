@@ -21,7 +21,7 @@
        }
 
 
-5. Paste the suggestion into the file "*./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/googlesearch/**LanguageTemplatesGoogleSearchBasics.java***". Restart the test execution und check the test report. It is successful but shows no details, because the single step defined does nothing.
+5. Paste the suggestion into the file "*./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/googlesearch/**LanguageTemplatesGoogleSearchBasics.java***". Rebuild the code, restart the test execution and check the test report. It is successful but shows no details, because the step defined does nothing.
 
 6. Give the new method the name **enterSearchText** and the following body:
 
