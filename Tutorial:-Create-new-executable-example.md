@@ -49,7 +49,7 @@
         String question = "Is text <b>" + searchText + "</b> " + QUESTION_IDENTIFIER; 
         executableExample.answerQuestion(question, ok); 
 
-13. Rebuild the code and restart SysNat. It should run without problems.
+13. Rebuild the code and restart SysNat. Watch the test execution. It should run without problems.
 
 14. Check the test report. It should contain the executed steps.
 
