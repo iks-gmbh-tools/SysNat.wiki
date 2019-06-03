@@ -85,7 +85,7 @@
 
 5. Open file *./sysnat.natural.language.executable.examples/**settings.config***.
 
-6. Line 4 contains the comma separated list of available test applications. Add GoogleSearch to this list.
+6. Line 4 contains the comma separated list of available test applications. Add **GoogleSearch** to this list.
 
 7. Start SysNat with SystemConfigDialog, select the new test application and start test execution.
 
