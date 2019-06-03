@@ -47,12 +47,13 @@
 
 11. Enter the following import instruction:
 
-       import static com.iksgmbh.sysnat.common.utils.SysNatConstants.QUESTION_IDENTIFIER;
+        import static com.iksgmbh.sysnat.common.utils.SysNatConstants.QUESTION_IDENTIFIER;
 
 11. Give the second new method the name **checkSearchResult** and the following body:
 
+        executableExample.sleep(500);  // give browser time to finish loading the result
         boolean ok = executableExample.isTextCurrentlyDisplayed(possibleMatch); 
-        String question = "Is text <b>" + searchText + "</b> " + QUESTION_IDENTIFIER; 
+        String question = "Is text <b>" + searchText + "</b> displayed" + QUESTION_IDENTIFIER; 
         executableExample.answerQuestion(question, ok); 
 
 13. Make the code compile, rebuild the code and restart SysNat. Watch the test execution. It should run without problems.
