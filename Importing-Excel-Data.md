@@ -4,13 +4,10 @@ The matrix is defined by its upper left cell (the "root cell") - per default the
 
 For example:
 
- |A                    |B         |C                                   |D                               |
-
-1|Datasets in rows     |SearchText|FirstExpectedSearchResultText       |SecondExpectedSearchResultText  |
-
-2|GoogleSearchDataset_1|SysNat    |https://github.com/iks-github/SysNat|Operate your software system    |
-
-3|GoogleSearchDataset_2|IKS GmbH  |https://www.iks-gmbh.com            |Individuelle Softwareentwicklung|
+         |A                    |B         |C                                   |D                               |
+        1|Datasets in rows     |SearchText|FirstExpectedSearchResultText       |SecondExpectedSearchResultText  |
+        2|GoogleSearchDataset_1|SysNat    |https://github.com/iks-github/SysNat|Operate your software system    |
+        3|GoogleSearchDataset_2|IKS GmbH  |https://www.iks-gmbh.com            |Individuelle Softwareentwicklung|
 
 
 
