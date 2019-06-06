@@ -4,9 +4,12 @@ The matrix is defined by its upper left cell (the "root cell") - per default the
 
 For example:
 
-|A                    |B         |C                                   |D                               |
+ |A                    |B         |C                                   |D                               |
+
 1|Datasets in rows     |SearchText|FirstExpectedSearchResultText       |SecondExpectedSearchResultText  |
+
 2|GoogleSearchDataset_1|SysNat    |https://github.com/iks-github/SysNat|Operate your software system    |
+
 3|GoogleSearchDataset_2|IKS GmbH  |https://www.iks-gmbh.com            |Individuelle Softwareentwicklung|
 
 
@@ -15,8 +18,8 @@ Per default, datasets are organized in rows. That means, dataset names are suppo
 
 For example:
 
-|A                             |B                                   |C                               |
-1|Datasets in columns           |GoogleSearchDataset_1               |GoogleSearchDataset_2           |
-2|SearchText                    |SysNat                              |IKS GmbH                        |
-3|FirstExpectedSearchResultText |https://github.com/iks-github/SysNat|https://www.iks-gmbh.com        |
-4|SecondExpectedSearchResultText|Operate your software system        |Individuelle Softwareentwicklung|
+  |A                             |B                                   |C                               |
+ 1|Datasets in columns           |GoogleSearchDataset_1               |GoogleSearchDataset_2           |
+ 2|SearchText                    |SysNat                              |IKS GmbH                        |
+ 3|FirstExpectedSearchResultText |https://github.com/iks-github/SysNat|https://www.iks-gmbh.com        |
+ 4|SecondExpectedSearchResultText|Operate your software system        |Individuelle Softwareentwicklung|
