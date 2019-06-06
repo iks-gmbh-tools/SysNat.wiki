@@ -4,12 +4,10 @@ The matrix is defined by its upper left cell (the "root cell") - per default the
 
 For example:
 
-      |A                    |B         |C                                   |D                               |
-     1|Datasets in rows     |SearchText|FirstExpectedSearchResultText       |SecondExpectedSearchResultText  |
-     2|GoogleSearchDataset_1|SysNat    |https://github.com/iks-github/SysNat|Operate your software system    |
-     3|GoogleSearchDataset_2|IKS GmbH  |https://www.iks-gmbh.com            |Individuelle Softwareentwicklung|
-
-
+     |A                    |B         |C                                   |D                               |
+    1|Datasets in rows     |SearchText|FirstExpectedSearchResultText       |SecondExpectedSearchResultText  |
+    2|GoogleSearchDataset_1|SysNat    |https://github.com/iks-github/SysNat|Operate your software system    |
+    3|GoogleSearchDataset_2|IKS GmbH  |https://www.iks-gmbh.com            |Individuelle Softwareentwicklung|
 
 Per default, datasets are organized in rows. That means, dataset names are supposed to be represented by the first column. The content of the root cells allows to indicate the opposite, i.e. datasets are organized in columns and the dataset names are read from the first row. To use the later organisation form write 'rotate' or 'datasets in columns' into the root cell.
 
