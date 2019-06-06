@@ -15,8 +15,8 @@ Per default, datasets are organized in rows. That means, dataset names are suppo
 
 For example:
 
-  |A                             |B                                   |C                               |
- 1|Datasets in columns           |GoogleSearchDataset_1               |GoogleSearchDataset_2           |
- 2|SearchText                    |SysNat                              |IKS GmbH                        |
- 3|FirstExpectedSearchResultText |https://github.com/iks-github/SysNat|https://www.iks-gmbh.com        |
- 4|SecondExpectedSearchResultText|Operate your software system        |Individuelle Softwareentwicklung|
+    |A                             |B                                   |C                               |
+   1|Datasets in columns           |GoogleSearchDataset_1               |GoogleSearchDataset_2           |
+   2|SearchText                    |SysNat                              |IKS GmbH                        |
+   3|FirstExpectedSearchResultText |https://github.com/iks-github/SysNat|https://www.iks-gmbh.com        |
+   4|SecondExpectedSearchResultText|Operate your software system        |Individuelle Softwareentwicklung|
