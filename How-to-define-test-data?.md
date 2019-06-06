@@ -34,9 +34,7 @@ Datasets are separated by a "-" line.
 
 #### d) Imported test data from Excel-files
 
-Excel- files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.xlsx". These files contain test data as a table in option b). To read  test data from an excel file...
-
-TODO: add Excel documatation
+Excel- files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.xlsx". These files contain test data as a table like in option b). Read more details about [[Importing Excel Data]].
 
 * * *
 
