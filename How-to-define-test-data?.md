@@ -15,8 +15,8 @@ With the stage instruction "Example Data" or "TestData" in the XX definition's h
 
     TestData:
     |name|age|gender|
-    |Lisa|20|female|
-    |Bob|19|male|
+    |Lisa|20 |female|
+    |Bob |19 |male|
 
 #### c) Imported test data from dat-files.
 
