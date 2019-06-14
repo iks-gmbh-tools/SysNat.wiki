@@ -1,7 +1,7 @@
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
 * * *
 
-1. In your IDE open java file **TestApplicationGenerator** and define in the constants of this class the properties of the test application you wish to create. 
+1. In your IDE open java file **TestApplicationGenerator** and make sure that the constants of this class match your eypectations of the GoogleSearch test application. 
 
 2. Execute the *TestApplicationGenerator* and assure that the following two files have been generated:
 
