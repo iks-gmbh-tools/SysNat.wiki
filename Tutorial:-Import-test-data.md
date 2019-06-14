@@ -37,7 +37,7 @@ b) Add as first line in method **LanguageTemplatesGoogleSearchBasics.enterSearch
 
 12. Create the test data file for the second executable example with any data of your choice.
 
-13. Start SysNat and read the error message. Introduce a behaviour declaration.
+13. Start SysNat and read the error message. Introduce a [behaviour declaration](https://github.com/iks-github/SysNat/wiki/What-is-a-nlxx-file%3F).
 
 14. Restart and check that the test is successful.
 
