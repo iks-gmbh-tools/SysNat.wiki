@@ -1,64 +1,14 @@
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
 * * *
 
-1. Create file *./sysnat.test.runtime.environment/src/main/resources/execution_properties/**GoogleSearch.properties***.
+1. In your IDE open java file **TestApplicationGenerator** and define in the constants of this class the properties of the test application you wish to create. 
 
-2. Give the new properties file the following content:
+2. Execute the **TestApplicationGenerator** and assure that the following two files have been generated:
 
-       isWebApplication=true 
-       withLogin=false 
-       StartParameter=starturl          
+- file *./sysnat.test.runtime.environment/src/main/resources/execution_properties/**GoogleSearch.properties***
+- file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/googlesearch/**LanguageTemplatesBasics_GoogleSearch.java***.
 
-       googlesearch.production.starturl=https://www.google.com/ 
-
-3. Create java class *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/googlesearch/**LanguageTemplatesGoogleSearchBasics.java***.
-
-4. Give the new java file the following content:
-
-       package com.iksgmbh.sysnat.language_templates.googlesearch;
-
-       import java.util.HashMap;
-
-       import com.iksgmbh.sysnat.ExecutableExample;
-       import com.iksgmbh.sysnat.ExecutionRuntimeInfo;
-       import com.iksgmbh.sysnat.annotation.LanguageTemplateContainer;
-       import com.iksgmbh.sysnat.common.utils.SysNatConstants.WebLoginParameter;
-       import com.iksgmbh.sysnat.language_templates.LanguageTemplates;
-               
-       /** 
-        * Contains the basic language templates for applicable 
-        * for the Google Search test application. 
-        */ 
-        @LanguageTemplateContainer 
-        public class LanguageTemplatesGoogleSearchBasics implements LanguageTemplates 
-        { 
-             private ExecutableExample executableExample; 
-             private ExecutionRuntimeInfo executionInfo; 
-               
-             public LanguageTemplatesGoogleSearchBasics(ExecutableExample aExecutableExample) 
-             {
-                 this.executableExample = aExecutableExample;
-                 this.executionInfo = ExecutionRuntimeInfo.getInstance();
-             }
-               
-             //#############################################################################
-             //                     I N T E R F A C E    M E T H O D S
-             //#############################################################################
-               
-             @Override
-             public void doLogin(final HashMap<WebLoginParameter,String> startParameter) {
-                 // no login/logout for Ithis test application
-             }
-
-             @Override
-             public void doLogout() {
-                 // no login/logout for this test application
-             }
-    
-             @Override
-             public boolean isLoginPageVisible() {
-                 return false; // no login for this test application
-             }
+4. Make sure that the following two methods are implemented like this:
 
              @Override
              public boolean isStartPageVisible() {
@@ -76,12 +26,6 @@
                  }
              }
                
-             //#############################################################################
-             //              L A N G U A G E   T E M P L A T E    M E T H O D S
-             //#############################################################################
-               
-             // TODO: add methods that represent natural language instructions
-       }
 
 5. Open file *./sysnat.natural.language.executable.examples/**settings.config***.
 
