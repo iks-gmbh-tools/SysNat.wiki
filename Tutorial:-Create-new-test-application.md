@@ -25,15 +25,10 @@
                      executableExample.getGuiController().reloadCurrentPage();
                  }
              }
-               
 
-5. Open file *./sysnat.natural.language.executable.examples/**settings.config***.
+5. Start SysNat with its SystemConfigDialog, make sure that the test application **GoogleSearch** and target environment **Production** is selected and start test execution.
 
-6. Line 4 contains the comma separated list of available test applications. Add **GoogleSearch** to this list.
-
-7. Start the SysNat with its SystemConfigDialog, select test application **GoogleSearch** and target environment **Production**, finally start test execution.
-
-8. Check the launched error report. It tells that no executable example has been found. That is what we are going to do in the next part of the tutorial...
+6. Check the launched error report. It tells that no executable example has been found. That is what we are going to do in the next part of the tutorial...
 
 * * *
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
