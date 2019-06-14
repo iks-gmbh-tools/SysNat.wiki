@@ -8,7 +8,7 @@
 - file *./sysnat.test.runtime.environment/src/main/resources/execution_properties/**GoogleSearch.properties***
 - file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/googlesearch/**LanguageTemplatesBasics_GoogleSearch.java***.
 
-4. Make sure that the following two methods in *LanguageTemplatesBasics_GoogleSearch.java* are implemented like this:
+3. Make sure that the following two methods in *LanguageTemplatesBasics_GoogleSearch.java* are implemented like this:
 
              @Override
              public boolean isStartPageVisible() {
@@ -26,7 +26,7 @@
                  }
              }
 
-5. Start SysNat with its SystemConfigDialog, make sure that the test application **GoogleSearch** and target environment **Production** is selected and start test execution.
+4. Start SysNat with its SystemConfigDialog, make sure that the test application **GoogleSearch** and target environment **Production** is selected and start test execution.
 
 6. Check the launched error report. It tells that no executable example has been found. That is what we are going to do in the next part of the tutorial...
 
