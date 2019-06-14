@@ -3,12 +3,12 @@
 
 1. In your IDE open java file **TestApplicationGenerator** and define in the constants of this class the properties of the test application you wish to create. 
 
-2. Execute the **TestApplicationGenerator** and assure that the following two files have been generated:
+2. Execute the *TestApplicationGenerator* and assure that the following two files have been generated:
 
 - file *./sysnat.test.runtime.environment/src/main/resources/execution_properties/**GoogleSearch.properties***
 - file *./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/googlesearch/**LanguageTemplatesBasics_GoogleSearch.java***.
 
-4. Make sure that the following two methods are implemented like this:
+4. Make sure that the following two methods in *LanguageTemplatesBasics_GoogleSearch.java* are implemented like this:
 
              @Override
              public boolean isStartPageVisible() {
