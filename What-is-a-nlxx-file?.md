@@ -6,6 +6,10 @@ A Natural Language eXecutable eXample (nlxx) file is a collection of executable 
          Behaviour: Feature1
          
          XX: Scenario1
+         ...
+
+         XX: Scenario2
+         ...
 
 You are not forced to write behaviour files. Alternatively, you formulate each XX separately in its own nlxx file without a header.
 
