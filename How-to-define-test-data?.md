@@ -37,28 +37,5 @@ Datasets are separated by a "-" line.
 Excel- files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.xlsx". These files contain test data as a table like in option b). Read more details about [[Importing Excel Data]].
 
 * * *
-
-To address import data (option c and d) use the stage instruction "TestData", e.g. 
-
-    XXID: Create new Order
-    TestData: OrderData
-
-To address a non-hardcoded test data value (option b,c and d) you have to use a value reference.  If there is only one test dataset loaded the reference looks very simple:
-
-    XXID: Example1
-    TestData:
-    |name|age|gender|
-    |Lisa|20|female|
-
-    Enter in field "Name" the value "::name".
-
-If there are two or more datasets loaded the reference must contain the dataset's name. The name of the dataset is represented by the file name plus the order number of the dataset within the file.
-
-    XXID: Example2
-    TestData: OrderData
-
-    Enter in field "Name" the value "OrderData_1::name".
-
-* * *
-[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-and-use-natural-language-scripts%3F)
+[Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F) | [Next](https://github.com/iks-github/SysNat/wiki/How-to-reference-test-data%3F)
 
