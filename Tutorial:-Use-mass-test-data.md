@@ -11,9 +11,10 @@
 
 5. Open excel file and enter at an arbritrary position the following data:
 
-        |root cell            |SearchText|ExpectedSearchResultText1           |ExpectedSearchResultText2|
-        |GoogleSearchMassData1|SysNat    |https://github.com/iks-github/SysNat|Operate your software system|
-        |GoogleSearchMassData2|IKS GmbH  |https://www.iks-gmbh.com            |IKS GmbH: Individuelle Softwareentwicklung und IT-Beratung|
+        |root cell            |SearchText         |ExpectedSearchResultText1           |ExpectedSearchResultText2|
+        |GoogleSearchMassData1|SysNat             |https://github.com/iks-github/SysNat|Operate your software system|
+        |GoogleSearchMassData2|IKS GmbH           |https://www.iks-gmbh.com            |IKS GmbH: Individuelle Softwareentwicklung und IT-Beratung|
+        |GoogleSearchMassData3|Clean Coding Cosmos|clean-coding-cosmos.de/             |Clean Coding Cosmos | mit Jörg Vollmer und Dr. Reik Oberrath|
 
 6. Start SysNat and check test report.
 
