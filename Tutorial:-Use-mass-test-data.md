@@ -17,6 +17,23 @@
 
 6. Start SysNat and check test report.
 
+7. Delete Excel file and create Create new Excel file "*./sysnat.natural.language.executable.examples/testdata/GoogleSearch/**GoogleSearchMassData.dat***" with following content:
+
+
+        SearchText=SysNat
+        ExpectedSearchResultText1=https://github.com/iks-github/SysNat
+        ExpectedSearchResultText2=Operate your software system
+        -
+        SearchText=IKS GmbH
+        ExpectedSearchResultText1=https://www.iks-gmbh.com/unternehmen/
+        ExpectedSearchResultText2=Unternehmen | IKS GmbH - Hilden
+        -
+        SearchText=Clean Coding Cosmos
+        ExpectedSearchResultText1=clean-coding-cosmos.de/
+        ExpectedSearchResultText2=Clean Coding Cosmos | mit Jörg Vollmer und Dr. Reik Oberrath
+
+8. Start SysNat and check test report for the same results.
+
 
 * * *
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
