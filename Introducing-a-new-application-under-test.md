@@ -2,7 +2,7 @@
 * * *
 ### How to set up a new test application?
 
-1. In your local workspace go to dirctory [sysnat.natural.language.executable.examples](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples), open the text file _settings.config_ and add a new test application name to the list of allowed values already present (let us assume that the new application name is e.g. _MyTestApp_).
+1. In your local workspace go to directory [sysnat.natural.language.executable.examples](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples), open the text file _settings.config_ and add a new test application name to the list of allowed values already present (let us assume that the new application name is e.g. _MyTestApp_).
 
 2. Create a new properties file _MyTestApp.properties_ in [the execution properties directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.test.runtime.environment/src/main/resources/execution_properties) (you may copy an existing properties file and adapt the property value).
 
@@ -10,6 +10,7 @@
 
 4. Create a new folder with a new empty executable example file which is going to contain the natural language instructions that control the test application. Name it _MyTestApp/FirstTest.nlxx_ and located in [the executable example directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/ExecutableExamples).
 
+**Note:** This is done automatically by using the class *TestApplicationGenerator* (see this [tutorial](https://github.com/iks-github/SysNat/wiki/Tutorial%3A-Create-new-test-application)).
 
 ### Smoke test of the new test application setup
 
