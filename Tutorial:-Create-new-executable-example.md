@@ -13,7 +13,7 @@
 
 3. Start SysNat and read the message in the error report. As non-developer you now need help.
 
-4. As developer, have a look into the console output. The message there contains information how the problem can be solved by creating a new java method. A suggestion what the new method is supposed to like like is already available in the console. Copy the suggestion for the new method which should look like that: 
+4. As developer, have a look into the console output. The messages there contain information how the problem can be solved by creating a new java method. A suggestion what the new method is supposed to look like is available. Copy the suggestion for the new method from the console into the clipboard. It should look like that: 
 
        @LanguageTemplate(value = "Enter search text ^^.")
        public void replaceByAnExpressiveMethodName(String SysNat)
