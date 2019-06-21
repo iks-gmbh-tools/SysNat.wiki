@@ -16,9 +16,9 @@ A new functionality firstly exists as an idea which eventually becomes specified
 
 The XX can now be used repeatedly to assure that the requirement is going to be implemented in the specified way. Anytime later, when the implementation of the new requirement is in production and the next requirement is being implemented, the XX serves both as regression test and as software description simultaneously.
 
-When the modification of an current system behaviour is necessary. This procedure starts again by modifying the existing XX. The XX represents the central point of reference and remains remains the single point of truth during the application's life time.
+When a modification of an existung system behaviour is necessary, this procedure starts again by modifying the existing XX. The XX represents the central point of reference and remains the single point of truth during the application's life time.
 
-_SysNat_ is a tool that is going to support this procedure and therefore tries to supports ATDD, BDD and DDD simultanously. Furthermore, it tries to combine their positive effects.
+_SysNat_ is a tool that is going to support this procedure and therefore tries to supports ATDD, BDD, DDD and their combined effect.
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
