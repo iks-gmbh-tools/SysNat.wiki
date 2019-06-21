@@ -1,6 +1,6 @@
 [Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
-*SysNat* uses double colons (**::**) to identify value references (i.e. placeholder for actual values). Any sequence of characters within a natural language instruction that do not contain a double colon is regarded as hard coded value and not as a value references. To reference a single value in an natural language instruction, use the double colon followed by its key. If there is only one set of test data the value reference looks very simple:
+*SysNat* uses double colons (**::**) to identify value references (i.e. placeholder for actual values). Any sequence of characters within a natural language instruction that does not contain a double colon is regarded as hard coded value and not as a value references. To reference a single value in an natural language instruction, use the double colon followed by its key. If there is only one set of test data the value reference looks very simple:
 
     XXID: Example1 
     "Member.Name"="Bob"
