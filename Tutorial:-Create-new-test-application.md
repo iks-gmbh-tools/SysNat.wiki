@@ -26,9 +26,9 @@
                  }
              }
 
-4. Start SysNat with its SystemConfigDialog, make sure that the test application **GoogleSearch** and target environment **Production** is selected and start test execution.
+4. Start SysNat with its SystemConfigDialog, make sure that test application **GoogleSearch** and target environment **Production** is selected and start test execution.
 
-6. Check the launched error report. It tells that no executable example has been found. That is what we are going to do in the next part of the tutorial...
+6. Check the launched error report. It tells that no executable example has been found.
 
 * * *
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
