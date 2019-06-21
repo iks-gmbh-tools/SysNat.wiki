@@ -38,6 +38,7 @@ B) **Defining test data with script call.**
 **B2)**
 
     XXID: Create order
+    TestData: name=Donald, age=49
     
     "Create order" with "CustomizedOrderData".
 
@@ -50,7 +51,7 @@ B) **Defining test data with script call.**
        age=49
     .
 
-In the last B variant, two values of the imported StandardOrderData are overwritten in order to create a special context.
+In the last two B variants two values of the imported StandardOrderData are overwritten in order to create a special test conditions.
 
 * * *
 [Previous](https://github.com/iks-github/SysNat/wiki/How-to-reference-test-data%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-parametrized-tests%3F)
