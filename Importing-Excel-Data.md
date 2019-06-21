@@ -18,3 +18,6 @@ For example:
     2|SearchText                    |SysNat                              |IKS GmbH                        |
     3|FirstExpectedSearchResultText |https://github.com/iks-github/SysNat|https://www.iks-gmbh.com        |
     4|SecondExpectedSearchResultText|Operate your software system        |Individuelle Softwareentwicklung|
+
+* * *
+[Back to User Guide](https://github.com/iks-github/SysNat/wiki/How-to-define-test-data%3F)
