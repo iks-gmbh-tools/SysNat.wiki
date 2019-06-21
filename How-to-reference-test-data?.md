@@ -9,7 +9,7 @@
 
 In the example above, the value reference will be replaced by "Bob". 
 
-For value references to data read from a external file, you must first define the data file using the stage instruction **TestData**. 
+For value references to data values read from an external file, you must first define the data file using the stage instruction **TestData**. 
 
     XXID: Example1 
     TestData: OrderData
