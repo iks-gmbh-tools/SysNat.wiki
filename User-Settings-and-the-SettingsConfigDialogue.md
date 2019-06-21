@@ -12,4 +12,5 @@ The last of these settings (Start_With_SettingsConfigDialog) defines whether the
 
 ***
 [Back to tutorial main page](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
+
 [Back to User Guide](https://github.com/iks-github/SysNat/wiki/How-to-run-executable-examples%3F)
