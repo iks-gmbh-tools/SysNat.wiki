@@ -12,4 +12,4 @@ The same is true for nlxx files that describe a system behaviour and contains mo
     Filter: <filename>
     ...
 * * *
-[Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
+[Back to User Guide](https://github.com/iks-github/SysNat/wiki/How-to-run-executable-examples%3F)
