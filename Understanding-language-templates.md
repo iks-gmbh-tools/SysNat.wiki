@@ -18,6 +18,7 @@
 ### Where is a language templates to implement?
 - Language templates are implemented in the language template container of the corresponding test application.
 - There may exist more than one language template container for a single test application
+- Exactly one of these must extend the class *LanguageTemplateBasics* and implements some test application specific functionalities, e.g. the login. 
 - A language template will be found in any container that is located within the test application's container package.
 
 * * *
