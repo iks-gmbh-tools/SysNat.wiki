@@ -1,4 +1,4 @@
-Imagine there are hundreds of language patterns defined and hundreds of nlxx and nls files written. Will this amount of natural language instructions be maintainable?
+Imagine there are hundreds of language templates defined in the LanguageTemplateContainer and hundreds of nlxx and nls files written. Will this amount of instructions defined and used be maintainable?
 
 For scalability and maintainability reasons the following best practices are important to follow:
 
