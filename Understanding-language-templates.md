@@ -7,7 +7,7 @@
 - To make a language template work, its annotation text must match exactly to a natural language instruction in a nlxx-file.
 * * *
 ### What does an annotation text look like?
-- An annotation text maybe represented by any sequence of characters.
+- An annotation text is represented by any sequence of characters.
 - The annotation text may contain any number of placeholders.
 - Placeholders stands for data values or data items used in the natural language instructions of nlxx files.
 - There are three kinds of placeholders: ^^, <> and ''
