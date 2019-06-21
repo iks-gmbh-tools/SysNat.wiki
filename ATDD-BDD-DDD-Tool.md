@@ -8,7 +8,7 @@ The central concept of _SysNat_ is the [Executable Example](https://github.com/i
 |Explains the domain|Requirement Specification|System Description|
 |Executable|Assure that requirement is completely implemented|Assure that system behaviour is still the same|
 
-In the field of sofware development three movements exist that suggest at least one of these purposes: **Acceptance Test Driven Development** (ATDD), **Behaviour Driven Development** (BDD) and **Domain Driven Development** (DDD). The combined advantages of the best practises these movements teach can be achieved by working with XXs:
+In the field of sofware development three movements exist that each suggest at least one of these purposes: **Acceptance Test Driven Development** (ATDD), **Behaviour Driven Development** (BDD) and **Domain Driven Development** (DDD). The combined advantages of the best practises these movements teach can be achieved by working with XXs:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/BDD_ATDD_DDD_XX.jpg)
 
