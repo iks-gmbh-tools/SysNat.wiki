@@ -16,7 +16,7 @@ For value references to data values read from an external file, you must first d
     
     Enter in field "Name" the value "::Member.Name".
 
-If more than data files are imported, dataset names may be distinguished. If a data file contains only one dataset, its dataset has the same name as the file. To reference a value in it, use the dataset name followed by a double colon followed by the value's key, e.g. 
+If more than one data files are imported, dataset names may be distinguished. If a data file contains only one dataset, its dataset has the same name as the file. To reference a value in it, use the dataset name followed by a double colon followed by the value's key, e.g. 
 
     XXID: Create new Order
     TestData: OrderData1, OrderData2
