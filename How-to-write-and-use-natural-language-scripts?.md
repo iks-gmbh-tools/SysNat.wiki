@@ -51,7 +51,7 @@ B) **Defining test data with script call.**
        age=49
     .
 
-In the last two B variants two values of the imported StandardOrderData are overwritten in order to create a special test conditions.
+In the last two B variants two values of the imported StandardOrderData are overwritten in order to create a special test condition.
 
 * * *
 [Previous](https://github.com/iks-github/SysNat/wiki/How-to-reference-test-data%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-write-parametrized-tests%3F)
