@@ -12,7 +12,8 @@
         @LanguageTemplate("Click main item ^^."); 
         public void clickMainMenuItem(String item); { 
             executableExample.clickMainMenuItem(item); 
-            executableExample.addReportMessage("Main menu item <b>" + xy + "</b> was clicked."); 
+            executableExample.addReportMessage(
+                             "Main menu item <b>" + item + "</b> was clicked."); 
         }
 
 
