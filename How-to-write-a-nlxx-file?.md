@@ -18,7 +18,7 @@ A nlxx file with more than one XX must be introduced with the stage instruction 
     XXID: Close order
     ...
 
-For each XX definition some meta-information is required. For example, a unique XXID must be defined. Optionally, a XX may be marked by one or more tags. Meta-information is provided by so-called stage instructions. Stage instructions consist of a keyword followed by colon followed by a value. A group of stage instructions in the beginning of a XX definition is called subheader. For readability reasons, the meta-information-header and the instructions should be separated by one or two empty lines. 
+For each XX definition some meta-information is required. For example, a unique XXID must be defined. Optionally, a XX may be marked by one or more tags. Meta-information is provided by so-called stage instructions. Stage instructions consist of a keyword followed by colon followed by a value. A group of stage instructions in the beginning of a XX definition is called subheader or XX header. For readability reasons, the meta-information-header and the instructions should be separated by one or two empty lines. 
 
 Within each XX the different test phases should be made visible by using the stage instruction 'Test-Phase:'. A well structured XX looks that way:
 
