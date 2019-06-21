@@ -26,7 +26,7 @@ With the instruction stage instruction "TestData" it is also possible define sin
     TestData: age=20
 
 
-#### d) Imported test data from dat-files.
+#### d) Imported test data from dat-files
 
 Test data that *SysNat* has to read from external dat-files must be defines by the stage instruction **TestData**. This can be done in one or more declaration(s): 
 
@@ -47,7 +47,7 @@ Datasets are separated by a "-" line.
 
 #### e) Imported test data from Excel-files
 
-Excel- files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.xlsx". These files contain test data as a table like in option b). Read more details about [[Importing Excel Data]].
+The import of Excel data works basically the same as for dat-files. However, some additional information exist about [[Importing Excel Data]].
 
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-run-executable-examples%3F) | [Next](https://github.com/iks-github/SysNat/wiki/How-to-reference-test-data%3F)
