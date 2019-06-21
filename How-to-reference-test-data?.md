@@ -26,7 +26,12 @@ If more than one data files are imported, dataset names may be distinguished. If
 
 The datafiles are loaded in the order they are defined in the stage instruction *TestData*. The latest added test data file has the highest priority, this means, if the value key "name" is found in both OrderData1 and OrderData2, the value of OrderData2 is taken because the later added file has higher priority. To get a value from a lower priority file, its dataset name must be set before the double colon.
 
-If a single text data file contains two or more datasets, the name of the dataset is represented by the file name plus the order number of the dataset within the file (Exception: in Excel files each dataset has an explicit name - for more information see this [tutorial](https://github.com/iks-github/SysNat/wiki/Tutorial%3A-Use-mass-test-data)).
+If a single text data file contains two or more datasets, the name of the dataset is represented by the file name folowed by an underscore followed by the order number of the dataset within the file (Exception: in Excel files each dataset has an explicit name - for more information see this [tutorial](https://github.com/iks-github/SysNat/wiki/Tutorial%3A-Use-mass-test-data)).
+
+    XXID: Create new Order
+    TestData: OrderData1
+
+    Enter in field "Name" the value "OrderData1_1::name".
 
 * * *
 [Previous](https://github.com/iks-github/SysNat/wiki/How-to-define-test-data%3F) | [Next](https://github.com/iks-github/SysNat/wiki/How-to-write-and-use-natural-language-scripts%3F)
