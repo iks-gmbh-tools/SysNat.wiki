@@ -23,11 +23,11 @@
 
 8. Finally, the placeholders must be mapped onto the values loaded from the test data file. 
 
-8a) Add as first line in method **LanguageTemplatesGoogleSearchBasics.checkSearchResult**:
+  a) Add as first line in method **LanguageTemplatesGoogleSearchBasics.checkSearchResult**:
 
         possibleMatch = executableExample.getTestDataValue(possibleMatch);
 
-8b) Add as first line in method **LanguageTemplatesGoogleSearchBasics.enterSearchText**:
+  b) Add as first line in method **LanguageTemplatesGoogleSearchBasics.enterSearchText**:
 
          searchString = executableExample.getTestDataValue(searchString);
 
