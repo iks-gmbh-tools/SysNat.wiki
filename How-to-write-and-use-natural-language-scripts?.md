@@ -4,8 +4,6 @@ A natural language (NL) script is represented by a sequence of natural language 
 
 A) **Using stage instruction "TestData"**
 
-B) **Defining test data with script call.**
-
 **A1)**
 
     XXID: Create order
@@ -28,6 +26,8 @@ B) **Defining test data with script call.**
     Create order.
 
 These three A variants do the same: they all call an instruction that executes the named script.
+
+B) **Defining test data with script call.**
 
 **B1)**
 
