@@ -22,13 +22,18 @@ With the stage instruction "TestData" in the XX definition's header you may defi
 
 With the instruction stage instruction "TestData" it is also possible define single test data values. If the key of such an single value definition has been previously defined and therefore is already known, the second declaration overwrites the first one. If not, *SysNat* adds this value to its automatically created default dataset. 
 
-    TestData:name=Lisa
-    TestData:age=20
+    TestData: name=Lisa
+    TestData: age=20
 
 
 #### d) Imported test data from dat-files.
 
-Dat-files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.dat". These files contain test data as keyvalue pairs, e.g.
+Test data that *SysNat* has to read from external dat-files must be defines by the stage instruction **TestData**. This can be done in one or more declaration(s): 
+
+    TestData: OrderData1, StandardMember 
+    TestData: Address2 and StandardBankAccount
+
+Each value defined in the *TestData* declarations is supposed to represent a file located in the folder *sysnat.natural.language.executable.examples/testdata/<Test Application> or one of its subdirectories. Data files with the extension *.dat' are supposed to represent plain text and to contain data as key/value pairs, e.g.
 
     name=Lisa
     age=20
