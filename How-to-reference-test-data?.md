@@ -24,7 +24,7 @@ If more than one data files are imported, dataset names may be distinguished. If
     Enter in field "Name" the value "OrderData1::name".
     Enter in field "Name" the value "::name".
 
-The datafiles are loaded in the order they are defined in the stage instruction *TestData*. The latest added test data file has the highest priority, this means, if a value is found in OrderData1 and OrderData2, the value of OrderData2 is taken because the later added file hasthe higher priority. To get a value from a lower priority file, its dataset name must be set before the double colon.
+The datafiles are loaded in the order they are defined in the stage instruction *TestData*. The latest added test data file has the highest priority, this means, if the value key "name" is found in OrderData1 and OrderData2, the value of OrderData2 is taken because the later added file hasthe higher priority. To get a value from a lower priority file, its dataset name must be set before the double colon.
 
 If a single text data file contains two or more datasets, the name of the dataset is represented by the file name plus the order number of the dataset within the file (Exception: in Excel files each dataset has an explicit name - for more information see this [tutorial](https://github.com/iks-github/SysNat/wiki/Tutorial%3A-Use-mass-test-data)).
 
