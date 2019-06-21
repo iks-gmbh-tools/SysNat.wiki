@@ -7,11 +7,12 @@ _SysNat_ always searches for all existing executable examples (XX) available for
 The developer colleague who setup _SysNat_ for your team will show you where to find the _config.settings_ file and which Button you have to press to start the user settings dialogue. Following settings you are able to change:
 
     Application_Under_Test
-    Execution_Tags
+    ExecutionFilter
     Browser
     Speed_of_Test_Execution
     Report_Name
     Archive_Directory
+    Start_With_SettingsConfigDialog
 
 * * *
 [Previous](https://github.com/iks-github/SysNatTesting/wiki/How-to-formulate-natural-language-instructions%3F) | [Next](https://github.com/iks-github/SysNatTesting/wiki/How-to-define-test-data%3F)
