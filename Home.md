@@ -8,7 +8,7 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 **It gives** you a [[Domain User Valuable Test Report]].
 
-**It allows** to import data from Excel and plain text files.
+**It allows** to import data from Excel and text files.
 
 **It provides** means to archive test results.
 
