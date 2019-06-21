@@ -9,16 +9,24 @@ Hardcoded means that data values are embedded in the instruction line, e.g.
 
 To hardcode field names is a good thing to do, but to hardcode the actual test data does not allow to execute the current XX with different test data. 
 
-#### b) In-file-embedded test data
+#### b) In-file-embedded test datasets
 
-With the stage instruction "Example Data" or "TestData" in the XX definition's header you may define any number of datasets within the nlxx file. This is done by providing a data table in the following format:
+With the stage instruction "TestData" in the XX definition's header you may define any number of datasets within the nlxx file. This is done by providing a data table in the following format:
 
     TestData:
     |name|age|gender|
     |Lisa|20 |female|
     |Bob |19 |male|
 
-#### c) Imported test data from dat-files.
+#### c) In-file-embedded single data values
+
+With the instruction stage instruction "TestData" it is also possible define single test data values. If the key of such an single value definition has been previously defined and therefore is already known, the second declaration overwrites the first one. If not, *SysNat* adds this value to its automatically created default dataset. 
+
+    TestData:name=Lisa
+    TestData:age=20
+
+
+#### d) Imported test data from dat-files.
 
 Dat-files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.dat". These files contain test data as keyvalue pairs, e.g.
 
@@ -32,7 +40,7 @@ Dat-files must be located in the directory "./testdata/<test application>" or on
 
 Datasets are separated by a "-" line.
 
-#### d) Imported test data from Excel-files
+#### e) Imported test data from Excel-files
 
 Excel- files must be located in the directory "./testdata/<test application>" or one of its subdirectories, e.g. "./testdata/TestApp/OrderCreation/OrderData.xlsx". These files contain test data as a table like in option b). Read more details about [[Importing Excel Data]].
 
