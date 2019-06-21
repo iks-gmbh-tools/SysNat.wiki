@@ -8,7 +8,7 @@ This tutorial let you create the test application "Google-Search" together with 
 
 ### Preconditions:
 - A SysNat-workspace is set up.
-- You know how to start SysNat.
+- You know how to start SysNat via the SettingsConfigDialog.
 
 
 ### Doing:
