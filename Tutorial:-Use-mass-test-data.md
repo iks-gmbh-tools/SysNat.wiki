@@ -18,8 +18,7 @@
 
 6. Start SysNat and check test report.
 
-7. Delete Excel file and create Create new Excel file "*./sysnat.natural.language.executable.examples/testdata/GoogleSearch/**GoogleSearchMassData.dat***" with following content:
-
+7. Delete Excel file and create new the new file "*./sysnat.natural.language.executable.examples/testdata/GoogleSearch/**GoogleSearchMassData.dat***" with following content:
 
         SearchText=SysNat
         ExpectedSearchResultText1=https://github.com/iks-github/SysNat
