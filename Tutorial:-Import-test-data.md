@@ -21,13 +21,13 @@
         ExpectedSearchResultText1=https://github.com/iks-github/SysNat
         ExpectedSearchResultText2=Operate your software system
 
-8. Finally, the placeholders must be mapped onto the values loded from the test data file. 
+8. Finally, the placeholders must be mapped onto the values loaded from the test data file. 
 
-a) Add as first line in method **LanguageTemplatesGoogleSearchBasics.checkSearchResult**:
+8a) Add as first line in method **LanguageTemplatesGoogleSearchBasics.checkSearchResult**:
 
         possibleMatch = executableExample.getTestDataValue(possibleMatch);
 
-b) Add as first line in method **LanguageTemplatesGoogleSearchBasics.enterSearchText**:
+8b) Add as first line in method **LanguageTemplatesGoogleSearchBasics.enterSearchText**:
 
          searchString = executableExample.getTestDataValue(searchString);
 
