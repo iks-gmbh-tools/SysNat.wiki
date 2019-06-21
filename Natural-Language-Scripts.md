@@ -8,7 +8,7 @@ SysNat let you formulate natural language tests in a [declarative or imperative 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/NaturalLanguageScript1.jpg)
 
 
-If you generally prefer the imperative style or you wish to formulate tests without the classic BDD keywords you can do so with SysNat. The separation of high level instructions in the executable example and the low level instructions in scripts works the same way:
+If you generally prefer the imperative style or you wish to formulate tests without the classic BDD keywords you can do so with SysNat. The separation of high level instructions in executable examples and the low level instructions in scripts works the same way:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/NaturalLanguageScript2.jpg)
 
