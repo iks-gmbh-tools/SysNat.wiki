@@ -1,7 +1,7 @@
 [Back to User Guide Main Page](https://github.com/iks-github/SysNatTesting/wiki/How-to-apply-it-(User-Guide))
 * * *
 
-To reference one or more import data file, use the stage instruction "TestData". If there is only one test dataset loaded the reference looks very simple:
+To reference test data use the stage instruction "TestData". If there is only one test dataset the reference looks very simple:
 
     XXID: Example1
     TestData:
