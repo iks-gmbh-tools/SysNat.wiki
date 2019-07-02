@@ -24,7 +24,7 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 Please have a look on
 
-[the principals how *SysNat* works](How does SysNat work?)
+[the principals how it works](How does SysNat work?)
 
 [a simple example](https://github.com/iks-github/SysNatTesting/wiki/Simple%20Example)
 
