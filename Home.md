@@ -22,8 +22,12 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 **It is applicable** by default in English and German (support of other language is prepared).
 
-Do you know already other BDD-tools? Come to know what _SysNat_ can do more for your team in [[comparison with Cucumber]], have a look on a [simple example](https://github.com/iks-github/SysNatTesting/wiki/Simple%20Example) and learn the principals ([[How does SysNat work?]]). Are you curious to see a bit more [advanced example](https://github.com/iks-github/SysNat/wiki/An-advanced-example)?
+Please have a look on
+[the principals how *SysNat* works](How does SysNat work?)
+[a simple example](https://github.com/iks-github/SysNatTesting/wiki/Simple%20Example)
+[an advanced example](https://github.com/iks-github/SysNat/wiki/An-advanced-example)
 
+Do you know already other BDD-tools? Come to know what _SysNat_ can do more for your team in [[comparison with Cucumber]].
 ***
 
 Current version: **1.0.0**
@@ -45,8 +49,6 @@ Supported JVMs: 1.8
 [[How to set it up (Developer Guide)]]
 
 [[How it is designed (Architectural Guide)]]
-
-[[How to write and maintain natural language instructions?]]
 
 [[Google-Search Tutorial]]
  
