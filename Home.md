@@ -16,11 +16,11 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 **It comes** with an extensive Selenium webdriver support and is therefore ideal for testing web applications (support of other frontend technologies is prepared).
 
-**It is made** for cross functional teams and promotes tight collaboration between technical and domain experts.
-
-**It supports** Domain Driven Design by applying an ubiquitous language.
+**It supports** archiving of test results.
 
 **It is applicable** by default in English and German (support of other language is prepared).
+
+**It is made** for cross functional teams and promotes tight collaboration between technical and domain experts.
 
 ***
 
