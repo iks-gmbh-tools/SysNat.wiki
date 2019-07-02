@@ -10,32 +10,32 @@ A simple login mask with two text fields and one button may look like this
 
        public class LoginPageObject extends PageObject
        {	
-	   public LoginPageObject(LanguageTemplateBasics aLanguageTemplateBasics) 
-	   {
-		this.languageTemplateBasics = aLanguageTemplateBasics;
-		this.idMappingCollection = new HashMap<GuiType, HashMap<String, List<String>>>();
+	      public LoginPageObject(LanguageTemplateBasics aLanguageTemplateBasics) 
+	      {
+		   this.languageTemplateBasics = aLanguageTemplateBasics;
+		   this.idMappingCollection = new HashMap<GuiType, HashMap<String, List<String>>>();
 		
-		HashMap<String, List<String>> idMappings = new HashMap<String, List<String>>();
-		idMappings.put("Username", createList("username", "loginID));
-		idMappings.put("Password", createList("password"));
-		idMappingCollection.put(GuiType.TextField, idMappings);		
+		   HashMap<String, List<String>> idMappings = new HashMap<String, List<String>>();
+		   idMappings.put("Username", createList("username", "loginID));
+		   idMappings.put("Password", createList("password"));
+		   idMappingCollection.put(GuiType.TextField, idMappings);		
 
-		idMappings = new HashMap<String, List<String>>();
-		idMappings.put("Log in", createList("login_button"));
-		idMappingCollection.put(GuiType.Button, idMappings);		
-	   }
+		   idMappings = new HashMap<String, List<String>>();
+		   idMappings.put("Log in", createList("login_button"));
+		   idMappingCollection.put(GuiType.Button, idMappings);		
+	      }
           
-	   @Override
-	   public String getPageName() {
-		return getClass().getSimpleName().replaceAll("Object", "");
-	   }
+	      @Override
+	      public String getPageName() {
+		   return getClass().getSimpleName().replaceAll("Object", "");
+	      }
         
-	   @Override
-	   public boolean isCurrentlyDisplayed() {
-		return languageTemplateBasics.getExecutableExample().isElementAvailable("login_button");
-	   }
+	      @Override
+	      public boolean isCurrentlyDisplayed() {
+		   return languageTemplateBasics.getExecutableExample().isElementAvailable("login_button");
+   	      }
        }
 
 
 
-So typically, all you have to do as a developer to provide a new page object is creating a new page object class, implementing a few simple abstract methods and defining a collection of field mappings
+So typically, all you have to do as a developer to provide a new page object is creating a new page object class, implementing two simple methods and defining a collection of field mappings.
