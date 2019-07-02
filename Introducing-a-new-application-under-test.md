@@ -10,7 +10,7 @@
 
 4. Create a new folder with a new empty executable example file which is going to contain the natural language instructions that control the test application. Name it _MyTestApp/FirstTest.nlxx_ and located in [the executable example directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/ExecutableExamples).
 
-**Note:** This is done automatically by using the class *TestApplicationGenerator* (see this [tutorial](https://github.com/iks-github/SysNat/wiki/Tutorial%3A-Create-new-test-application)).
+**Note:** The first three steps can be done automatically by using the class *TestApplicationGenerator* (see this [tutorial](https://github.com/iks-github/SysNat/wiki/Tutorial%3A-Create-new-test-application)).
 
 ### Smoke test of the new test application setup
 
