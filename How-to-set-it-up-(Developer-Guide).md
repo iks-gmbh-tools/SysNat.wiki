@@ -1,9 +1,11 @@
 The basic task of a developer working with _SysNat_ is to shield non-technical users from technical details.
 This abstract task has several concrete facets which are explained in the following procedures:
 
-[[The general setup]]
+[[Setting up a SysNat workbench]]
 
 [[Introducing a new application under test]]
+
+[[Introducing a new page object]]
 
 [[Introducing a new language pattern]]
 
