@@ -17,6 +17,8 @@ The last of these procedures will belong to the everyday work (at least until a 
 
 [[Understanding the match of template and instruction]]
 
+[[How to write and maintain natural language instructions?]]
+
 * * *
 
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
