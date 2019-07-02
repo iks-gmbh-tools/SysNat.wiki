@@ -33,7 +33,7 @@ A simple login mask with two text fields and one button may look like this
 	      @Override
 	      public boolean isCurrentlyDisplayed() {
 		   return languageTemplateBasics.getExecutableExample()
-                                                .isElementAvailable("login_button");
+                                            .isElementAvailable("login_button");
    	      }
        }
 
