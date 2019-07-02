@@ -22,6 +22,8 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 **It is applicable** by default in English and German (support of other language is prepared).
 
+***
+
 Please have a look on
 
 [the principals how it works](https://github.com/iks-github/SysNat/wiki/How-does-SysNat-work?)
