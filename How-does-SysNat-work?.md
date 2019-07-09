@@ -2,7 +2,7 @@
 
 * * *
 
-_SysNat_ is a stand alone application that executes in two steps or phases. Firstly _SysNat_ generates program code for the test execution, secondly _SysNat_ calls a tool to get the code executed:
+_SysNat_ is a stand alone application that executes in two phases. Firstly _SysNat_ generates program code for the test execution, secondly _SysNat_ calls a tool to get the code executed:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowDoesItwork1.jpg)
 
