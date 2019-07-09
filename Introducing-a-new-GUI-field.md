@@ -9,10 +9,11 @@ Specifically this means that a domain user is supposed to add a new data value a
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowToImplement1.jpg)
 
-The interplay of these four _SysNat_ resource locations are explained in more details in the following figure:
+The interplay of these _SysNat_ resource locations are explained in more details in the following figure:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowToImplement2.jpg)
 
+Make sure that the resource locations surrounded by a red ellipse and connected by a red line match exactly. Knowing this resource locations combined with some experience with _SysNat_ execution, it is easy to quickly introduce a new GUI element.
 
 * * *
 
