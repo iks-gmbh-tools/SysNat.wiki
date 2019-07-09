@@ -5,7 +5,7 @@ From time to time it occurrs that a new GUI field has to be introduced into a pa
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowDoesItwork3.jpg)
 
-Specifically this means that a domain user is supposed to add a new data value and a new low level instruction that uses this new data value. In addition, a developer is supposed to add a new mapping in the corresponding page object. If the type of GUI element is new, the developer may has to add a new language template in a language template container of the test application:
+Specifically this means that a domain user is supposed to add a new data value and a new (low level) natural language instruction that uses this new data value (see [Natural Language Scripts](https://github.com/iks-github/SysNat/wiki/Natural-Language-Scripts)). In addition, a developer is supposed to add a new mapping in the corresponding page object. If the type of GUI element is new, the developer may has to add a new language template in a language template container of the test application:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowToImplement1.jpg)
 
