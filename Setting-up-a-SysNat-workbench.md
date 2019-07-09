@@ -26,7 +26,7 @@ F) Make sure that the following Run configurations are available:
 - _Delete test reports_
 - _Delete PDF files in Download directory_
 
-Now a user without technical skills can start working on natural language instruction files with Notepad++. For executing SysNat the Run configuration *Run SysNatTesting" is available in the Run menu. This configurations starts the batch file "./SysNat/Notepade++/StartSysNatTesting".
+Now a user without technical skills can start working on natural language instruction files with Notepad++. For executing _SysNat_ the Run configuration "Run SysNatTesting" is available in the Run menu. This configurations starts the batch file "./SysNat/Notepad++/StartSysNatTesting.bat".
 
 
 * * *
