@@ -15,11 +15,16 @@ A) Setup an IDE but ignore the view configurations.
 
 B) Make sure that the IDE has compiled and build all projects.
 
-C) Close your IDE and start Notepad++ by the batch file *SysNat_Notepad++.bat* in the repository's root directory. It starts a Portable Notepad++ with several SysNat settings predefined.
+C) Close your IDE and start Notepad++ by the batch file *SysNat_Notepad++.bat* in the repository's root directory. It starts a Portable Notepad++ with several _SysNat settings_ predefined.
 
-D) Make sure that *.nlxx and *.nls files have syntax highlighting and that the following run configurations are available. Otherwise you can import the customized language from file "./SysNat/Notepad++/SysNatSyntaxHighlightingNotepadPP.xml" and associate this SysNat language with nlxx- and nls-files.
+D) Make sure that _Notepad++_ shows in a view on the left the _SysNat_ directory, its subfolders and files.
 
-E) Make sure Run configurations exist to clean the report and the download folder.
+E) Make sure that *.nlxx and *.nls files have syntax highlighting. Otherwise you can import the customized language from file "./SysNat/Notepad++/SysNatSyntaxHighlightingNotepadPP.xml" and associate this SysNat language with nlxx- and nls-files.
+
+F) Make sure that the following Run configurations are available:
+- _Run SysNatTesting_
+- _Delete test reports_
+- _Delete PDF files in Download directory_
 
 Now a user without technical skills can start working on natural language instruction files with Notepad++. For executing SysNat the Run configuration *Run SysNatTesting" is available in the Run menu. This configurations starts the batch file "./SysNat/Notepade++/StartSysNatTesting".
 
