@@ -24,11 +24,11 @@ The _SysNat_ sources contain nine maven modules because there is also a parent m
 
 For a closer look into the architecture follow the following links:
 
-[[Module natural.language.executable.examples]]
+[[Module sysnat.natural.language.executable.examples]]
 
-[[Module testcase.generation]]
+[[Module sysnat.testcase.generation]]
 
-[[Module test.runtime.environment]]
+[[Module sysnat.test.runtime.environment]]
 
 [[Module sysnat.quality.assurance]]
 
