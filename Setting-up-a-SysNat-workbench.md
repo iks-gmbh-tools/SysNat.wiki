@@ -4,7 +4,7 @@
 
 ## How to set up SysNat initially?
 
-If you setup _SysNat_ for you team, you have to make the initial decision whether your non-technical colleagues work with an IDE or with a "simple" text editor (e.g. _Notepad++_). In the last case SysNat is started by as a Java application from a batch file, in the first case by a launch configuration of your IDE (e.g. _Eclipse_ or _IntelliJ_).
+If you setup _SysNat_ for you team, you have to make the initial decision whether your non-technical colleagues will work with an IDE or with a "simple" text editor (e.g. _Notepad++_). In the last case _SysNat_ is started by as a _Java_application from a batch file, in the first case by a launch configuration of your IDE (e.g. _Eclipse_ or _IntelliJ_).
 
 ### Setup with IDE
 For Eclipse, follow the instructions of [readme.md](https://github.com/iks-github/SysNatTesting/tree/master/Eclipse/readme.md). For IntelliJ, follow this [readme.md](https://github.com/iks-github/SysNatTesting/tree/master/IntelliJ/readme.md). If you wish to setup your own workspace with Eclipse or your own project in IntelliJ then make sure that define all settings and launch configurations mentioned in the readme files. Escecially take care to configure the view of your IDE for an easy use for non-technical team members. This is done by hiding development tools in the toolbar and of the pop down menus of the project editor. Useful non-development tools in the toolbar that are valuable for non-technicians are for instance "Save", "Save All", "Run", "Search", "Last edit location", "Back", "Forward". Non-useful tools are typical for development such as "Debug", "New Java Class", "New Java Package".
