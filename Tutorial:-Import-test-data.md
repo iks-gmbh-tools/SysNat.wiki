@@ -1,6 +1,8 @@
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
 * * *
 
+In most cases it is not a good idea to "hard code" test data values within the natural language instructions of the executable examples (content of the nlxx files). Instead it is helpful to create bundles of test data values that describe a test object and write such bundles into separate test data files. Here you learn how to use test data files.
+
 **Note:** Any test data file referenced in a nlxx file is supposed to be located anywhere in the *testdata/&lt;test application&gt;* folder. It need not to be located in this root and is also found in any subfolder as long as the file name is unique.
 
 1. Open file "*./sysnat.natural.language.executable.examples/ExecutableExamples/GoogleSearch/**WebPageCheck.nlxx***".
