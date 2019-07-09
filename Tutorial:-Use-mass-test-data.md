@@ -9,7 +9,7 @@
 
 4. Create new Excel file "*./sysnat.natural.language.executable.examples/testdata/GoogleSearch/**GoogleSearchMassData.xlsx***".
 
-5. Open excel file and enter at an arbritrary position the following data:
+5. Open excel file and enter the following data with the root cell at postition A1:
 
         |root cell            |SearchText         |ExpectedSearchResultText1           |ExpectedSearchResultText2                                   |
         |GoogleSearchMassData1|SysNat             |https://github.com/iks-github/SysNat|Operate your software system                                |
