@@ -32,6 +32,8 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 [an advanced example](https://github.com/iks-github/SysNat/wiki/An-advanced-example)
 
+[[How to write and maintain natural language instructions?]]
+
 Do you know already other BDD-tools? Come to know what _SysNat_ can do more for your team in [[comparison with Cucumber]].
 ***
 
