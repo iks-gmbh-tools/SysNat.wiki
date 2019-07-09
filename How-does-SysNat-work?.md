@@ -2,6 +2,10 @@
 
 * * *
 
+_SysNat_ is a stand alone application that executes in two steps or phases. Firstly _SysNat_ generates program code for the test execution, secondly _SysNat_ calls a tool (_Maven_) to let the code executing:
+
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowDoesItwork1.jpg)
+
 When started, _SysNat_ reads each natural language input file and collects all the instructions used therein. Each instruction is mapped on Java methods that developers have made available for _SysNat_ in so-called LanguageTemplateContainer classes. The mapping is done via the method's annotations: 
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/examples/TranslationOfInstructionsIntoCommands.jpg)
