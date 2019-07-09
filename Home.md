@@ -24,7 +24,7 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 ***
 
-Please have a look on
+**Please have a short look on**
 
 [the principals how it works](https://github.com/iks-github/SysNat/wiki/How-does-SysNat-work?)
 
@@ -35,7 +35,7 @@ Please have a look on
 Do you know already other BDD-tools? Come to know what _SysNat_ can do more for your team in [[comparison with Cucumber]].
 ***
 
-**Further information**
+**Find detailed information here:**
 
 [[How to apply it (User Guide)]]
 
