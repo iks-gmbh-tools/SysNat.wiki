@@ -30,7 +30,7 @@
        executableExample.getGuiController().insertText(searchString, "q");
        executableExample.addReportMessage("Search text <b>" + searchString + "</b> entered.");
 
-7. Make the code compile, restart the test execution und check the test report. It tells that the first step has been executed.
+7. Make the code compile, rebuild, restart the test execution und check the test report. It tells that the first step has been executed.
 
 8. Add the following lines to the nlxx-file:
 
