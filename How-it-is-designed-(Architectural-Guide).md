@@ -16,17 +16,21 @@ The input required b< _SysNat_ and the output created by _SysNat_ is shown by th
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/ContextDiagramm.JPG)
 
-Internally SysNat is divided into the following components:
+Internally _SysNat_ is divided into the following eight modules represented each by a maven module:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/ModulesOverview.JPG)
 
+The _SysNat_ sources contain nine maven modules because there is also a parent module that contains the eight modules shown above.
+
 For a closer look into the architecture follow the following links:
 
-[[Module natural.language.executable.examples]]
+[[Module sysnat.natural.language.executable.examples]]
 
-[[Module testcase.generation]]
+[[Module sysnat.testcase.generation]]
 
-[[Module test.runtime.environment]]
+[[Module sysnat.test.runtime.environment]]
+
+[[Module sysnat.quality.assurance]]
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
