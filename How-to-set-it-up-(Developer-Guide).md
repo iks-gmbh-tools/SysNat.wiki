@@ -19,6 +19,8 @@ The last three of these procedures will belong to the everyday work (at least un
 
 [[Understanding the match of template and instruction]]
 
+[[Understanding Page Objects]]
+
 [[How to write and maintain natural language instructions?]]
 
 * * *
