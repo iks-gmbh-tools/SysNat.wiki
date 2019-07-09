@@ -1,7 +1,7 @@
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
 * * *
 
-From time to time new data masks, screens or pages are added to an existing application due to new requirements. To make this extension of functionality easy, *SysNat* uses the [Page Object Patten](https://www.martinfowler.com/bliki/PageObject.html). This means that a developer of the development team has to provide a new page object that supports all actions that can be performed on the new page. 
+From time to time new data masks, screens or pages are added to an existing application due to new requirements. To make this extension of functionality easy, *SysNat* uses the [Page Object Pattern](https://www.martinfowler.com/bliki/PageObject.html). This means that a developer of the development team has to provide a new page object that supports all actions that can be performed on the new page. 
 
 Given the test application *MyTestApp* there must be within the module *sysnat.test.runtime.environment* the java package *com.iksgmbh.sysnat.language_templates.mytestapp.pageobject*. Here you have to add a new page object class that implements the abstract class **PageObject**. This parent of all page objects implements a standard set of GUI actions which should work in most contexts. If you feel the need to overwrite these standard implementations in your newly created page object class or you have the need to add new  methods for completely new GUI actions that are a not yet supported then feel free to do so.
 
