@@ -7,7 +7,7 @@ Given the test application *MyTestApp* there must be within the module *sysnat.t
 
 The core task of any page object based on the *PageObject* parent is mapping the business name of a given GUI field (i.e. the term a domain user sees when looking at it on the page) onto the technical ID used by the driver to identify the graphical element within the page. For that purpose the *PageObject* parent contains the instant field **idMappingCollection**. This collection of mappings contains for each type of GUI element a separate list of mappings. Element types known to *SysNat* are listed in the enum **SysNatConstants.GuiType**.  
 
-For each type of GUI element the collection contains a list mapping in which the keys represent the business name and object a list of technical IDS. Since the technical ID may change during development (and therefore may differ between environments) *SysNat* allows to map one business name onto a list of technical IDs. These mappings are used in the standard implementations of the GUI actions in the *PageObject* parent.
+For each type of GUI element the collection contains a list of key-value pairs in which each key represent the business name of a GUI element and each object a list of technical IDS. Since the technical ID may change during development (and therefore may differ between environments) *SysNat* allows to map one business name onto a list of technical IDs. These mappings are used in the standard implementations of the GUI actions in the *PageObject* parent.
 
 A simple login mask with two text fields and one button may look like this
 
