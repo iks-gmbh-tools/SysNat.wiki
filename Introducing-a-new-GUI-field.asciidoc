@@ -1,4 +1,5 @@
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
+
 * * *
 
 From time to time it occurrs that a new GUI field has to be introduced due to a new requirement. To adapt the test execution to this modification, some changes must be performed in the _SysNat_ resources. Those changes must match in specific way so that the test executions runs correctly. To understand the interplay between those changes keep in mind how _SysNat_ works:
@@ -11,4 +12,5 @@ Specifically this means that a domain user is supposed to add a new data value a
 
 
 * * *
+
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
