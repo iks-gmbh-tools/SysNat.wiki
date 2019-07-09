@@ -1,6 +1,8 @@
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
 * * *
 
+Adding a new test application is not frequently done, but the prerequisite to run executable examples. _SysNat_ provides a tool for the developer who is going to do this:
+
 1. In your IDE open java file **TestApplicationGenerator** and make sure that the constants of this class match your eypectations of the GoogleSearch test application. 
 
 2. Execute the *TestApplicationGenerator* and assure that the following two files have been generated:
