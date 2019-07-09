@@ -14,7 +14,7 @@
 
 3. Create a new source code package with a new Java file which represents a language template container. Name it _MyTestApp/LanguageTemplatesBasics_MyTestApp.java_ and locate it in [the language template package](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates). You may copy an existing language container Java file and delete all existing methods in it.
 
-4. Create a new folder with a new empty executable example file which is going to contain the natural language instructions that control the test application. Name it _MyTestApp/FirstTest.nlxx_ and located in [the executable example directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/ExecutableExamples).
+4. Create a new folder with a new empty executable example file which is going to contain the natural language instructions that control the test application. Name it _MyTestApp/FirstTest.nlxx_ and put it in [the executable example directory](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/ExecutableExamples).
 
 ### Smoke test of the new test application setup
 
