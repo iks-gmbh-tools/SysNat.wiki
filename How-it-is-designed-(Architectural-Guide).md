@@ -1,5 +1,9 @@
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
+_SysNat_ is a stand alone application that executes in two steps or phases. Firstly, _SysNat_ generates program code for the test execution, secondly, _SysNat_ calls a tool (Maven) to let the code executing:
+
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowDoesItwork2.jpg)
+
 
 Main goal during development was and is to create a maintainable code base. This can be achieved by applying [Clean Code](http://clean-coding-cosmos.de/) principles, such as building [modular software](https://leanpub.com/applied-modularity).
 
