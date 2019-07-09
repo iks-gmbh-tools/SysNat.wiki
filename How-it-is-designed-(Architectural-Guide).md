@@ -10,6 +10,12 @@ _SysNat_ is a stand alone application depending on Java, JUnit and Maven and exe
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowDoesItwork2.jpg)
 
+_SysNat_ is based on the concept **Executable Example** (XX). An XX is a description of functionality in the test application in natural language which becomes executable by _SysNat_. To make this work, the following four components must play together:
+
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowDoesItwork3.jpg)
+
+***
+
 Main goal during development was and is to create a maintainable code base. This can be achieved by applying [Clean Code](http://clean-coding-cosmos.de/) principles, such as building [modular software](https://leanpub.com/applied-modularity).
 
 The input required b< _SysNat_ and the output created by _SysNat_ is shown by the following context diagram:
