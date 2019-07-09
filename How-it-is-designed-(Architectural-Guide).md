@@ -1,13 +1,18 @@
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
-_SysNat_ is a stand alone application that executes in two steps or phases. Firstly, _SysNat_ generates program code for the test execution, secondly, _SysNat_ calls a tool (Maven) to let the code executing:
+_SysNat_ is a stand alone application depending on Java, JUnit and Maven and executes in two phases with two steps in each phase:
+
+1.1 _SysNat_ reads its configuration (optionally modificable usind the SettingsConfigDialogue).
+1.2 _SysNat_ generates _Java_ code (_JUnit_ classes) for the test execution.
+
+2.1 _SysNat_ calls Maven to compile the _Java code_ and to execute it via _JUnit_.
+2.2 The data collected during test execution is written into the test report which is finally launched.
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/HowDoesItwork2.jpg)
 
-
 Main goal during development was and is to create a maintainable code base. This can be achieved by applying [Clean Code](http://clean-coding-cosmos.de/) principles, such as building [modular software](https://leanpub.com/applied-modularity).
 
-SysNat itself is a Stand-Alone-application technically depending on Java, JUnit and Maven:
+The input required b< _SysNat_ and the output created by _SysNat_ is shown by the following context diagram:
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/ContextDiagramm.JPG)
 
