@@ -7,7 +7,7 @@ This tutorial let you create the test application "Google-Search" together with 
 
 
 ### Preconditions:
-- A SysNat-workspace is set up.
+- A [SysNat-workbench is set up](https://github.com/iks-github/SysNat/wiki/Setting-up-a-SysNat-workbench).
 - You know how to start SysNat via the [[User Settings and the SettingsConfigDialogue]].
 
 
