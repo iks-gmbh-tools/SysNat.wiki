@@ -12,7 +12,7 @@ The module level represents tests located in the *sysnat.quality.assurance* modu
 
 The system test level represent tests located in the *sysnat.quality.assurance* module and tests in the interaction of all modules (end-to-end-tests). That is why the names of these JUnit test classes end with *SystemLevelTest*. 
 
-![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/ModulesQualityAssurance.jpg)
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/ModulesQualityAssurance.JPG)
 
 * * *
 [Back to Architectural Guide](https://github.com/iks-github/SysNatTesting/wiki/How-it-is-designed-%28Architectural-guide%29)
