@@ -36,6 +36,8 @@ For a closer look into the architecture follow the following links:
 
 [[Module sysnat.quality.assurance]]
 
+[[Module sysnat.test.execution]]
+
 ***
 
 Main goal during development was (and still is) to create a maintainable code base. This can be achieved by applying [Clean Code](http://clean-coding-cosmos.de/) principles, such as building [modular software](https://leanpub.com/applied-modularity) and using [automated tests](Module sysnat.quality.assurance) .
