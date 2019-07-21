@@ -2,7 +2,7 @@
 * * *
 _SysNat_ is a stand alone application depending on Java, JUnit and Maven and executes in two phases with two steps in each phase:
 
-1.1 _SysNat_ reads its configuration (optionally modificable usind the SettingsConfigDialogue).
+1.1 _SysNat_ reads its configuration (optionally modificable using the SettingsConfigDialogue).
 1.2 _SysNat_ generates _Java_ code (_JUnit_ classes) for the test execution.
 
 2.1 _SysNat_ calls Maven to compile the _Java code_ and to execute it via _JUnit_.
