@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
-_SysNat_ is a stand alone application depending on Java, JUnit and Maven and executes in two phases with two steps in each phase:
+_SysNat_ is a stand alone application depending on *Java*, *JUnit* and *Maven* and executes in two phases with two steps in each phase:
 
 1.1 _SysNat_ reads its configuration (optionally modificable using the SettingsConfigDialogue).
 
@@ -26,7 +26,7 @@ Internally _SysNat_ is divided into the following eight modules represented each
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/ModulesOverview.JPG)
 
-The _SysNat_ sources contain nine maven modules because there is also a parent module that contains the eight modules shown above.
+The _SysNat_ sources contain nine *Maven* modules because there is also a parent module that contains the eight modules shown above.
 
 For a closer look into the architecture follow the following links:
 
