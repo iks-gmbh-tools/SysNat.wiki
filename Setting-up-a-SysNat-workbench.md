@@ -9,13 +9,13 @@ If you setup _SysNat_ for you team, you have to make the initial decision whethe
 ### Setup with IDE
 For Eclipse, follow the instructions of [readme.md](https://github.com/iks-github/SysNatTesting/tree/master/Eclipse/readme.md). For IntelliJ, follow this [readme.md](https://github.com/iks-github/SysNatTesting/tree/master/IntelliJ/readme.md). If you wish to setup your own workspace with Eclipse or your own project in IntelliJ then make sure to define all settings and launch configurations mentioned in the readme files. Escecially take care to configure the Domain User View which provides an easy use for non-technical team members. This is done by hiding all modules except *sysnat.natural.language.executable.examples*. In this module, the domain user only needs the directories _ExecutableExample_, _reports_, _help_, _TestData_ as well as the file _settings.config_. Furthermore, it is helpful to hide development tools in the toolbar and of the pop down menus of the project editor. Useful non-development tools in the toolbar that are valuable for non-technicians are for instance "Save", "Save All", "Run", "Search", "Last edit location", "Back", "Forward". Non-useful tools are typical for development such as "Debug", "New Java Class", "New Java Package". 
 
-If you provide the SysNat workbench to your non-technical collegues (which will likely refuse to work with a developer IDE) make sure to minimize the technical look of the IDE. Hide toolbar buttons only used by developers and activate the **SysNat user view** which only presents files a domain user needs to apply SysNat.  In Eclipse, you can use a different perspective (e.g. the Debug perspective) to keep a technical look used only by deverlopers.
-
-If your IDE is closed and the _SysNat_ directory zipped, you have a portable _SysNat_ workbench fully configurated that you may ship to your non-technical colleges who apply _SysNat_ as non-technical user. The zip may be around 2 GB large, but it really contains all needed to execute _SysNat_ and its Executable Examples. Since many paths are defined relatively, you only have to adapt few paths (if any) for a new location of the portable SysNat workbench at the system of your collegues.
-
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/SysNatUserView.jpg)
 
 This lets your IDE look like a simple text editor and increases the motivation for non-developers to use it.
+
+If you provide the SysNat workbench to your non-technical collegues (which will likely refuse to work with a developer IDE) make sure to minimize the technical look of the IDE. Hide toolbar buttons only used by developers and activate the **SysNat user view** which only presents files a domain user needs to apply SysNat.  In Eclipse, you can use a different perspective (e.g. the Debug perspective) to keep a technical look used only by deverlopers.
+
+If your IDE is closed and the _SysNat_ directory zipped, you have a portable _SysNat_ workbench fully configurated that you may ship to your non-technical colleges who apply _SysNat_ as non-technical user. The zip may be around 2 GB large, but it really contains all needed to execute _SysNat_ and its Executable Examples. Since many paths are defined relatively, you only have to adapt few paths (if any) for a new location of the portable SysNat workbench at the system of your collegues.
  
 ### Setup with Notepad++
 A) Setup an IDE but ignore the *SysNat User View*.
