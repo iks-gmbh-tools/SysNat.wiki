@@ -42,7 +42,7 @@ For a closer look into the architecture follow the following links:
 
 ***
 
-Main goal during development was (and still is) to create a maintainable code base. This can be achieved by applying [Clean Code](http://clean-coding-cosmos.de/) principles, such as building [modular software](https://leanpub.com/applied-modularity) and using [automated tests](Module sysnat.quality.assurance) .
+Main goal during development was (and still is) a maintainable code base. This can be achieved by applying [Clean Code](http://clean-coding-cosmos.de/) principles, such as building [modular software](https://leanpub.com/applied-modularity) and using [automated tests](https://github.com/iks-github/SysNat/wiki/Module-sysnat.quality.assurance) .
 
 
 * * *
