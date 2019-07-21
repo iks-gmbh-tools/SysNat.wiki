@@ -13,7 +13,7 @@ Especially take care to configure the *Domain User View* which provides an easy 
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/SysNatUserView.jpg)
 
-Furthermore, it is helpful to hide development tools in the toolbar and of the pop down menus of the project editor. Useful non-development tools in the toolbar that are valuable for non-technicians are for instance "Save", "Save All", "Run", "Search", "Last edit location", "Back", "Forward". Non-useful tools are typical for development such as "Debug", "New Java Class", "New Java Package". Having technical tools hidden, your IDE looks like a simple text editor and this increases the motivation for non-developers to use it.
+Furthermore, it is helpful to hide development tools in the toolbar and the pop down menus of the project editor. Useful non-development tools in the toolbar that are valuable for non-technicians are for instance "Save", "Save All", "Run", "Search", "Last edit location", "Back", "Forward". Non-useful tools are typical for development such as "Debug", "New Java Class", "New Java Package". Having technical tools hidden, your IDE looks like a simple text editor and this increases the motivation for non-developers to use it.
 
 If you provide the SysNat workbench to your non-technical collegues (which will likely refuse to work with a developer IDE) make sure to minimize the technical look of the IDE. Hide toolbar buttons only used by developers and activate the **SysNat user view** which only presents files a domain user needs to apply SysNat.  In Eclipse, you can use a different perspective (e.g. the Debug perspective) to keep a technical look used only by deverlopers.
 
