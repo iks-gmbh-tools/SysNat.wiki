@@ -9,7 +9,7 @@ If you setup _SysNat_ for you team, you have to make the initial decision whethe
 ### Setup with IDE
 For Eclipse, follow the instructions of [readme.md](https://github.com/iks-github/SysNatTesting/tree/master/Eclipse/readme.md). For IntelliJ, follow this [readme.md](https://github.com/iks-github/SysNatTesting/tree/master/IntelliJ/readme.md). If you wish to setup your own workspace with Eclipse or your own project in IntelliJ then make sure to define all settings and launch configurations mentioned in the *readme* files. 
 
-Especially take care to configure the Domain User View which provides an easy use for non-technical team members. This is done by hiding all modules except *sysnat.natural.language.executable.examples*. In this module, the domain user only needs the directories _ExecutableExample_, _reports_, _help_, _TestData_ as well as the file _settings.config_. This lets your IDE look like a simple text editor and increases the motivation for non-developers to use it.
+Especially take care to configure the *Domain User View* which provides an easy use for non-technical team members. This is done by hiding all modules except *sysnat.natural.language.executable.examples*. In this module, the domain user only needs the directories _ExecutableExample_, _reports_, _help_, _TestData_ as well as the file _settings.config_. This lets your IDE look like a simple text editor and increases the motivation for non-developers to use it.
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/SysNatUserView.jpg)
 
