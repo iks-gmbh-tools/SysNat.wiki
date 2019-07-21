@@ -10,7 +10,7 @@ The unit test level represent tests distributed over all SysNat modules. The nam
 
 The module level represents tests located in the *sysnat.quality.assurance* module and test the interaction of two or more modules. Therefore, the names of these JUnit test classes end with *ModuleLevelTest*. Technically they are also test classes like the *ClassLevelTests* but here method calls cross module boundaries!
 
-The system test level represent tests located in the *sysnat.quality.assurance* module and tests in the interaction of all modules (end-to-end-tests). That is why the names of these JUnit test classes end with *SystemLevelTest*. 
+The system test level represent tests located in the *sysnat.quality.assurance* module and tests the interaction of all modules (end-to-end-tests). That is why the names of these JUnit test classes end with *SystemLevelTest*. 
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/ModulesQualityAssurance.JPG)
 
