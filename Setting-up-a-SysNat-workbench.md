@@ -26,7 +26,7 @@ B) Make sure that the IDE has compiled and build all projects.
 
 C) Close your IDE and start Notepad++ by the batch file *SysNat_Notepad++.bat* in the repository's root directory. It starts a Portable Notepad++ with several _SysNat settings_ predefined.
 
-D) Make sure that _Notepad++_ shows in a view on the left the _SysNat_ directory, its subfolders and files.
+D) Make sure that _Notepad++_ shows on the left the _SysNat_ directory with its subfolders and files (Explorer Plugin).
 
 E) Make sure that *.nlxx and *.nls files have syntax highlighting. Otherwise you can import the customized language from file "./SysNat/Notepad++/SysNatSyntaxHighlightingNotepadPP.xml" and associate this SysNat language with nlxx- and nls-files.
 
