@@ -4,7 +4,7 @@
 
 **Note:** The first three steps can be done automatically by using the class *TestApplicationGenerator* (see this [tutorial](https://github.com/iks-github/SysNat/wiki/Tutorial%3A-Create-new-test-application)).
 
-1. In your local workspace go to directory [sysnat.natural.language.executable.examples](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples), open the text file _settings.config_ and add a new test application name to the list of allowed values already present (let us assume that the new application name is e.g. _MyTestApp_).
+1. In your local workspace go to directory [sysnat.natural.language.executable.examples](https://github.com/iks-github/SysNatTesting/tree/master/sources/sysnat.natural.language.executable.examples), open the text file _settings.config_ and add a new test application name to the list of allowed values already present (let us assume that the new application name is e.g. _MyTestApp_).
 
        # Values allowed / Mögliche Werte:
        # HomePageIKS, HelloWorldSpringBoot, MyTestApp
