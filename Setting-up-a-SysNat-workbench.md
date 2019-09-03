@@ -37,6 +37,10 @@ F) Make sure that the following Run configurations are available:
 
 Now a user without technical skills can start working on natural language instruction files with Notepad++. For executing _SysNat_ the Run configuration "Run SysNatTesting" is available in the Run menu. This configurations starts the batch file "./SysNat/Notepad++/StartSysNatTesting.bat".
 
+### Setup of Firefox
+The [execution.properties](https://github.com/iks-github/SysNat/blob/master/sources/sysnat.test.runtime.environment/src/main/resources/execution_properties/execution.properties) also defines two properties to tell _SysNat_ where to find Firefox. One property uses a relative path for Firefox versions that are located in the _webdriver_ directory mentioned above. You may put the Firefox version for _SysNat_ tests there. Alternatively, use the version already installed on your system. For that case use the absolute path property. Typically Firefox is installed in _C://Program Files//Mozilla Firefox_, but check this and adapt the property so that SysNat can start Firefox.
+
+The experience has been made that Firefox is the browser in which web application run most stable during automated GUI tests. SysNat uses Selenium 3.13.0 in combination with [geckodriver](https://github.com/mozilla/geckodriver). The Selenium version can handle Firefox form at least version 45 up to at least 68. However, depending on the Firefox version, a suitable geckodriver must be used. Any time in future it will be necessary to download a new geckodriver version. Put it in the [webdriver](https://github.com/iks-github/SysNat/tree/master/webdriver) directory and configure SysNat to use it in the _execution.properties_ mentioned above.
 
 * * *
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
