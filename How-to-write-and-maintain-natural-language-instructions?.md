@@ -6,7 +6,7 @@ Unlike programming, before the first natural language instruction exists, you ha
 
 2. Follow the given Best Practices (see [[Scalability in natural language testing]]).
 
-3. By default, SysNat has example applications under test. Have a look into their [language template libraries](https://github.com/iks-github/SysNatTesting/tree/master/workspace/sysnat.natural.language.executable.examples/help).
+3. By default, SysNat has example applications under test. Have a look into their [language template libraries](https://github.com/iks-github/SysNatTesting/tree/master/sources/sysnat.natural.language.executable.examples/help).
 
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
