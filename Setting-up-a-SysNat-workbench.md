@@ -13,7 +13,7 @@ Especially take care to configure the **Domain User View** which provides an eas
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/SysNatUserView.jpg)
 
-Zhe *Domain User View* is very important for your non-technical collegues which will likely refuse to work with a developer IDE. In Eclipse the _Domain User View_ is predefined as a custom Windows Working Set of the Package Explorer, in IntelliJ as a custom Scope within the Project View. In case the _Sysnat User View_ is empty make sure to add the folders and files shown above.
+The *Domain User View* is very important for your non-technical collegues which will likely refuse to work with a developer IDE. In the prepared workspace of Eclipse the _Domain User View_ is predefined as a custom Windows Working Set of the Package Explorer, in the prepared project of IntelliJ as a custom Scope within the Project View. In case the _Sysnat User View_ is empty make sure to add the folders and files shown above.
 
 Furthermore, it is helpful to hide development tools in the toolbar and the pop down menus of the project editor. Useful non-development tools in the toolbar that are valuable for non-technicians are for instance "Save", "Save All", "Run", "Search", "Last edit location", "Back", "Forward". Non-useful tools are typical for development such as "Debug", "New Java Class", "New Java Package". Having technical tools hidden, your IDE looks like a simple text editor and this increases the motivation for non-developers to use it. In Eclipse, you can even use a different perspective (e.g. the Debug perspective) to keep a technical look used only by deverlopers and the Java Perspective for the _SysNat User View_.
 
