@@ -1,4 +1,4 @@
-Searching for a specific text is one of three different approaches of the [[SysNat DocVal Framework]]. The following natural language instructions exist to follow this appoach of document validation:
+Searching for a specific text is one of the three different approaches of the [[SysNat DocVal Framework]]. The following natural language instructions exist to follow this approach:
 
     The document consists of "12" page(s).
     The document contains the sequence "Software".
