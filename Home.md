@@ -10,7 +10,7 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 **It allows** to import data from Excel and text files.
 
-**It provides** many means to validate the content of PDF files.
+**It provides** many means to validate the content of documents [[SysNat DocVal Framework]].
 
 **It needs** a developer to set it up but only domain and business skills to apply it.
 
