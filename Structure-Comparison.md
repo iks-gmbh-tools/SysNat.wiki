@@ -24,7 +24,7 @@ A root cell is the upper left cell of a data matrix and a matrix is a square of 
 
 Having prepared these structure data, it can be used by one of the two following natural language instructions:
 
-    Does structure of document 'MyDocument.pdf' in assumption of structure information from ^PdfStructureInfo.dat^ match structure ''?
-    Does structure of document 'MyDocument.pdf' in assumption of structure information from ^PdfStructureInfo.dat^ match the content in text file "ExpectedDocumentStructure.txt"?
+    Does structure of document 'MyDocument.pdf' in assumption of structure information from "StructureInfo.dat" match structure 'Structure1'?
+    Does structure of document 'MyDocument.pdf' in assumption of structure information from "StructureInfo.dat" match the content in text file "ExpectedDocumentStructure.txt"?
    
 [Back to DocVal](https://github.com/iks-github/SysNat/wiki/SysNat-DocVal-Framework)
