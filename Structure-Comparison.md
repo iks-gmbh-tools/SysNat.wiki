@@ -1,10 +1,10 @@
-Analysing and comparing the structure of a document is one of three different approaches of the [[SysNat DocVal Framework]]. To define structure information an Excel file is needed that contains a definition of document parts in the following form:
+Analysing the structure of a document and comparing it with an expected structure is one of three different approaches of the [[SysNat DocVal Framework]]. To follow this approach an Excel file is needed that contains the structure information. At first, document parts (of which a document may consists) must be defined in the following form:
 
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/DocValPartDefinition.jpg)
 
 
-In addition to this part definitions, one ore more possible structures can be defined in the following form:
+In addition to these part definitions one ore more possible structures can be defined in the following form:
 
 
 ![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/DocValStructureDefinition.jpg)
