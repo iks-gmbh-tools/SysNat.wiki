@@ -1,0 +1,2 @@
+
+To assert a document's content by comparing it with a Should-Be document two preconditions must be fulfilled. A valid document asserted by a domain expert by a manual/visual check must be available (Should-Be document) and a number of Ignore Rules must be defined to skip those details for comparison that are specific to each individual document (e.g. order number or issue date). For defining those Ignore-Rules different possibilities exist:
