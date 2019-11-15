@@ -1,4 +1,4 @@
-Validating the whole content of a document by comparison with a predefined Should-Be document is one of three different approaches of the [[SysNat DocVal Framework]]. To follow this approach, two preconditions must be fulfilled. A valid document asserted by a domain expert by a manual/visual check must be available (Should-Be document) and a number of Ignore Rules must be defined to skip those details for comparison that are specific to each individual document (e.g. order number or issue date). 
+Validating the whole content of a document by comparison with a predefined Should-Be document is one of the three different approaches of the [[SysNat DocVal Framework]]. To follow this approach, two preconditions must be fulfilled. A valid document (asserted by a domain expert by a manual/visual check must be available and called Should-Be document) and a number of Ignore Rules must be defined to skip those details for comparison that are specific to each individual document (e.g. order number or issue date). 
 
 For defining those Ignore-Rules different possibilities exist:
 
@@ -11,3 +11,7 @@ For defining those Ignore-Rules different possibilities exist:
     For document comparison, the line 3 on page 4 in the should-be-document is ignored. 
     For document comparison, the line 5 on page 6 in both documents is ignored.   
 
+
+See also [this example](https://github.com/iks-github/SysNat/blob/master/sources/sysnat.natural.language.executable.examples/ExecutableExamples/HomePageIKS/PdfContent/CheckPdfContent.nlxx).
+
+[Back to DocVal](https://github.com/iks-github/SysNat/wiki/SysNat-DocVal-Framework)
