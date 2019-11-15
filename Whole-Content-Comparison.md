@@ -11,6 +11,14 @@ For defining those Ignore-Rules the following possibilities exist:
     For document comparison, the line 3 on page 4 in the should-be-document is ignored. 
     For document comparison, the line 5 on page 6 in both documents is ignored.   
 
+Having prepared such a nldocval file (e.g. MyDocumentComparisonRules.nldocval) the following natural language instruction can be used in an Executable Example:
+
+    Does content of document 'MyDocument.pdf' match the content-comparison rules in "MyDocumentComparisonRules.nldocval"?
+
+In case you wish an exact comparison you can use the natural language instruction 
+
+    Does content of document 'MyDocument.pdf' and the one of document "AnotherDocument.pdf" match exactly?
+
 
 See also [this example](https://github.com/iks-github/SysNat/blob/master/sources/sysnat.natural.language.executable.examples/ExecutableExamples/HomePageIKS/PdfContent/CheckPdfContent.nlxx).
 
