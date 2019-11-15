@@ -23,4 +23,4 @@ Alternatively, the document can be validated directly in the XX without writing 
 See also [this example](https://github.com/iks-github/SysNat/blob/master/sources/sysnat.natural.language.executable.examples/ExecutableExamples/HomePageIKS/PdfContent/CheckPdfContent.nlxx).
 
 
-(Back to DocVal)[https://github.com/iks-github/SysNat/wiki/SysNat-DocVal-Framework]
+[Back to DocVal](https://github.com/iks-github/SysNat/wiki/SysNat-DocVal-Framework)
