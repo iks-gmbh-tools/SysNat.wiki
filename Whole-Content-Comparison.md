@@ -1,6 +1,6 @@
 Validating the whole content of a document by comparison with a predefined Should-Be document is one of the three different approaches of the [[SysNat DocVal Framework]]. To follow this approach, two preconditions must be fulfilled. A valid document (asserted by a domain expert by a manual/visual check must be available and called Should-Be document) and a number of Ignore Rules must be defined to skip those details for comparison that are specific to each individual document (e.g. order number or issue date). 
 
-For defining those Ignore-Rules different possibilities exist:
+For defining those Ignore-Rules the following possibilities exist:
 
     For document comparison, file "ShouldBe.pdf" is used as should-be-document. 
     For document comparison, all lines that start with, end with or represent a date value of format "DD.mm.YYYY" are ignored. 
