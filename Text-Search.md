@@ -7,11 +7,11 @@ Searching for a specific text is one of three deffierent approaches of the [[Sys
     The document contains on page with sequence "Content" the sequence "Preface".
     The document contains on page with sequence "Summary" in line 3 the sequence "Table".
 
-Having defined validation rules like this in a nldocval file (e.g. TextSearch.nldocval), an Executable Example or an Natural language script can use the following instruction:
+Having defined validation rules like this in a nldocval file (e.g. TextSearch.nldocval), an Executable Example (XX) or an Natural language script can use the following instruction:
 
     Does document 'MyDocument.pdf' match the validation rules defined in "TextSearch.nldocval"?
 
-Alternatively, the document can be validated directly without writing a nldocval file:
+Alternatively, the document can be validated directly in the XX without writing a nldocval file:
 
     Does document 'MyDocument.pdf' consists of "8" page(s)?
     Does document 'MyDocument.pdf' contain the sequence "Figure 1"?
@@ -22,4 +22,4 @@ Alternatively, the document can be validated directly without writing a nldocval
 
 See also [this example](https://github.com/iks-github/SysNat/blob/master/sources/sysnat.natural.language.executable.examples/ExecutableExamples/HomePageIKS/PdfContent/CheckPdfContent.nlxx).
 
-[Back to DocVal](SysNat DocVal Framework)
+(Back to DocVal)[SysNat DocVal Framework]
