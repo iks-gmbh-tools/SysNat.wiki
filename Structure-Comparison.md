@@ -22,7 +22,7 @@ To enable SysNat to find these document structure data, a dat-file must exist wi
 
 A root cell is the upper left cell of a data matrix and a matrix is a square of cells in a Excel sheet that is surrounded by empty cells.
 
-Having prepared these structure data, it can be used by one of the two following natural language instructions:
+Having prepared these structure data, it can be used in an Executable Example by one of the two following natural language instructions:
 
     Does structure of document 'MyDocument.pdf' in assumption of structure information from "StructureInfo.dat" match structure 'Structure1'?
     Does structure of document 'MyDocument.pdf' in assumption of structure information from "StructureInfo.dat" match the content in text file "ExpectedDocumentStructure.txt"?
