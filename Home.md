@@ -1,4 +1,4 @@
-# Test software SYStems in NATural language
+# Drive the development of software SYStems in NATural language
 ***
 _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
