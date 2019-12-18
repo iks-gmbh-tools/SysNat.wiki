@@ -4,7 +4,7 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 **It let** you describe system behaviour (i.e. requirements) in a natural language DSL which is executable ([Executable Examples](https://github.com/iks-github/SysNat/wiki/What-is-an-Executable-Example%3F)).
 
-**It generates** different types of system documentations for you (in *SysNat* called "[[Docing]]") that provides good overview which requirement is implementated and stable on which environment.
+**It generates** different types of system documentations for you (in *SysNat* called "[[Docing]]") that provide overview which requirement is implementated and stable on which environment.
 
 **It enables** you to formulate tests in a compact declarative way but let you simultaneously specify details in imperative [[Natural Language Scripts]].
 
