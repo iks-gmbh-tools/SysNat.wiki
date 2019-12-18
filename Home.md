@@ -8,9 +8,9 @@ _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
 **It enables** you to formulate tests in a compact declarative way but let you simultaneously specify details in imperative [[Natural Language Scripts]].
 
-**It gives** you a [[Domain User Valuable Test Report]].
+**It gives** you a [[Domain User Valuable Test Report]] for each executed test.
 
-**It allows** to import data from Excel and text files.
+**It allows** to import test data from Excel and text files.
 
 **It provides** many means to validate the content of documents ([[SysNat DocVal Framework]]).
 
