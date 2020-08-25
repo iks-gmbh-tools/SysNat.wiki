@@ -1,6 +1,6 @@
 # Fill the gap between business and development 
 
-<img src="documentation/SysNatLogo.png"/>
+<img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/SysNatLogo.png"/>
 
 ***
 _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
