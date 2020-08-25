@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/SysNatLogo.png"/>
 
 ***
-_SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
+_SysNat_ is an [[XXDD-Tool]] with the following features:
 
 **It let** you describe system behaviour (i.e. requirements) in a natural language DSL which is executable ([Executable Examples](https://github.com/iks-github/SysNat/wiki/What-is-an-Executable-Example%3F)).
 
