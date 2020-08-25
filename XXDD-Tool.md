@@ -2,10 +2,10 @@
 * * *
 _XX_ in XXDD may stand for Executable Example but also for AT, B or D (ATDD, BDD, DDD). The central concept of _SysNat_ is the [Executable Example](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F) (in short XX). An XX has two basic properties that both change slightly over time so that altogether four purposes exist for working with XXs:
 
-|Property|Early Stages|Later Stages|
+|Usage as|Early Stages|Later Stages|
 |--------|------------|------------|
 |Explanation|Requirement Specification|System Description|
-|Executable|Assure that requirement is completely implemented|Assure that system behaviour is still the same|
+|Execution|Assure that requirement is completely implemented|Assure that system behaviour is still the same|
 
 In the field of sofware development three movements exist that each suggest at least one of these purposes: **Acceptance Test Driven Development** (ATDD), **Behaviour Driven Development** (BDD) and **Domain Driven Development** (DDD). The combined advantages of the best practises these movements teach can be achieved by working with XXs:
 
