@@ -1,7 +1,6 @@
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
 * * *
-
-The central concept of _SysNat_ is the [Executable Example](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F) (in short XX). An XX has two basic properties that both change slightly over time so that altogether four purposes exist for working with XXs:
+_XX_ in XXDD may stand for Executable Example but also for AT, B or D (ATDD, BDD, DDD). The central concept of _SysNat_ is the [Executable Example](https://github.com/iks-github/SysNat/wiki/What-is-an-executable-example%3F) (in short XX). An XX has two basic properties that both change slightly over time so that altogether four purposes exist for working with XXs:
 
 |Property|Early Stages|Later Stages|
 |--------|------------|------------|
