@@ -1,4 +1,5 @@
-# Drive the development of software SYStems in NATural language
+# Fill the gap between business and development 
+![](documentation/SysNatLogo.png)
 ***
 _SysNat_ is an [[ATDD/BDD/DDD-Tool]] with the following features:
 
