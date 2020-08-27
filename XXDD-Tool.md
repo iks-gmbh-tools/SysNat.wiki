@@ -19,5 +19,10 @@ When a modification of an existung system behaviour is necessary, this procedure
 
 _SysNat_ is a tool that is going to support this procedure and therefore tries to supports ATDD, BDD, DDD and their combined effect.
 
+The XX represent the potter's wheel for developing software:
+
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/PottersWheel.PNG)
+
+
 * * *
 [Back to Home](https://github.com/iks-github/SysNatTesting/wiki)
