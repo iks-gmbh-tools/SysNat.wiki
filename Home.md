@@ -21,11 +21,13 @@ _SysNat_ is an [[XXDD-Tool]] with the following features:
 
 **It comes** with an extensive Selenium webdriver support and is therefore ideal for testing web applications (support of other frontend technologies is prepared).
 
-**It supports** archiving of test results.
+**It supports** you with archiving test results.
 
 **It is applicable** by default in English and German (support of other language is prepared).
 
 **It is made** for cross functional teams and promotes tight collaboration between technical and domain experts.
+
+**It helps** developers with code generation for frequent requirements (see [GenerationDialog]).
 
 ***
 
