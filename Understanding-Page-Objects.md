@@ -7,5 +7,7 @@
 * This function may be overwritten or extended if needed.
 * When used as intended by the design of _SysNat_, the implementation of a concrete page objects consists basically only on the mapping of business field names onto technical field names (more details about this [here](https://github.com/iks-github/SysNat/wiki/Introducing-a-new-page-object)).
 
+See also [[PageChangeEvents]].
+
 * * *
 [Back](https://github.com/iks-github/SysNatTesting/wiki/How-to-set-it-up-%28Developer-Guide%29)
