@@ -1,7 +1,7 @@
 
 Problem:
 
-A test app contains many data masks. Best developer practise is to have a page object for each of those. In this case SysNat must know which page object is the current because its data mask is currently visible. The programmer can let SysNat search for the current page object. However, this can be very time consuming. For good test execution performance SysNat should always know exactly which page object is current.
+A test app contains many data masks. Best developer practice is to have a page object for each of those. In this case SysNat must know which page object is the current because its data mask is currently visible. The programmer can let SysNat search for the current page object. However, this can be very time consuming. For good test execution performance SysNat should always know exactly which page object is current.
 
 Solution:
 
