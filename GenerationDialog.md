@@ -13,6 +13,7 @@ A:
 
 B:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/PageObjectGeneration.png"/>
+See also [[PageChangeEvents]].
 
 C:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/NLInstructionMethodGenerator.png"/>
