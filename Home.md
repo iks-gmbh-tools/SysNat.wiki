@@ -27,7 +27,7 @@ _SysNat_ is an [[XXDD-Tool]] with the following features:
 
 **It is made** for cross functional teams and promotes tight collaboration between technical and domain experts.
 
-**It helps** developers with code generation for frequent requirements (see [GenerationDialog]).
+**It helps** developers with code generation for frequent requirements (see [[GenerationDialog]]).
 
 ***
 
