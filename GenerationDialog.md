@@ -1,4 +1,4 @@
-The GenerationDialog is tool box for develops. For frequently occurring requirements the SysNat-developer is able to generate code which does not be written manually. Those requirements are:
+The GenerationDialog is tool box for developers. For frequently occurring requirements the SysNat-developer is able to generate code which does not be written manually. Those requirements are:
 
 A) Configuring a new test application in SysNat
 B) Introducing a new page object for an existing test application
