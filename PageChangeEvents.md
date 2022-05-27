@@ -9,4 +9,5 @@ Defining PageChangeObjects is an easy-to-use-mechanism to let SysNat care for up
 
 `addPageChangeEvent(new PageChangeEventBuilder().from(loginPageObject).via(EventType.ButtonClick).on("Log in").to(mainPageObject).waiting(1000).build());
 `
+
 With "waiting" either a number of milliseconds is defined to wait for the new page to be displayed. Or alternatively, a technical id of ui element can be determined here. SysNat waits for ths element to appear.
