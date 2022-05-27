@@ -1,0 +1,1 @@
+The GenerationDialog is tool box for develops. For frequently occurring requirements the SysNat-developer is able to generate code which does not be written manually.
