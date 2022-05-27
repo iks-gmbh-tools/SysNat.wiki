@@ -33,6 +33,9 @@ If a single text data file contains two or more datasets, the name of the datase
 
     Enter in field "Name" the value "OrderData1_1::name".
 
+
+See also [[Synonyms]].
+
 * * *
 [Previous](https://github.com/iks-github/SysNat/wiki/How-to-define-test-data%3F) | [Next](https://github.com/iks-github/SysNat/wiki/How-to-write-and-use-natural-language-scripts%3F)
 
