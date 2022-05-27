@@ -20,4 +20,4 @@ See also [[PageChangeEvents]].
 C:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/NLInstructionMethodGenerator.png"/>
 
-After analysing the natural language inserted text, SysNat will ask the developer a couple of details needed. If completely given, SysNat will do the code generation.
+After analysing the inserted text for the new natural language instruction, SysNat will ask the developer a couple of details. If completely given, SysNat will do the code generation.
