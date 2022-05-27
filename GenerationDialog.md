@@ -6,7 +6,7 @@ B) Introducing a new page object for an existing test application
 
 C) Creating a new natural language instruction (i.e. writting its java method stub
 
-The GenerationDialog offers for each of these requirements a separator tab. To start the GenerationDialog start the SysNatDialog with DialogMode 'Developer' or switch to this mode by pressing <SHIFT><CTRL><ALT>m.
+The GenerationDialog offers for each of these requirements a separator tab. To start the GenerationDialog start the SysNatDialog with DialogMode 'Developer' or switch to this mode by pressing SHIFT TRL ALT m.
 
 The three tabs for the named requirements look that way:
 
