@@ -21,3 +21,11 @@ C:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/NLInstructionMethodGenerator.png"/>
 
 After analysing the inserted text for the new natural language instruction, SysNat will ask the developer a couple of details. If completely given, SysNat will do the code generation.
+
+D:
+<img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/ID-Mapping-Generator.png"/>
+See also [[XY]].
+
+E:
+<img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/TestApp-Deletion.png"/>
+Deletes all files in the file system that relates to the selected test application.
