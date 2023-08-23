@@ -9,9 +9,10 @@ A new Executable Example is created when a new requirement must be described or 
 
 2. Give this nlxx-file the following content:
 
-`XX: Search for SysNat with DuckDuckGo`
+    `XX: Search for SysNat with DuckDuckGo`
 
-`Enter search text "SysNat".`
+    `Enter search text "SysNat".`
+
 
 3. Start SysNat and read the message in the error report. A non-developer needs help now. Alternatively, there is another language template that can be used for the same purpose. A non-developer may have a look in the file '/sysnat.natural.language.executable.examples/help/ExistingNLInstructions_InternetSearch.html' or call a developer for help.
 
