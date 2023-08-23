@@ -11,7 +11,7 @@ A new Executable Example is created when a new requirement must be described or 
 
 ```
    XX: Search for SysNat with DuckDuckGo
-   Enter search text "SysNat".
+   Enter search text "SysNat IKS".
 ```
 
 3. Start SysNat and read the message in the error report. A non-developer needs help now. Alternatively, there is another language template that can be used for the same purpose. A non-developer may have a look in the file '/sysnat.natural.language.executable.examples/help/ExistingNLInstructions_InternetSearch.html' or call a developer for help.
@@ -35,7 +35,7 @@ A new Executable Example is created when a new requirement must be described or 
     @LanguageTemplate(value = "Enter search text ^^.")
     public void enterSearchText(String searchString)
     {
-	getCurrentPage().enterTextInTextField("fieldName", searchString);
+	executableExample.inputText("search_button_homepage", searchString);
 	executableExample.addReportMessage("Search text <b>" + searchString + "</b> entered.");
     }	
 ```
@@ -66,9 +66,9 @@ A new Executable Example is created when a new requirement must be described or 
         String question = "Is text <b>" + searchText + "</b> displayed" + QUESTION_IDENTIFIER; 
         executableExample.answerQuestion(question, ok); 
 
-13. Make the code compile, rebuild the code and restart SysNat. Watch the test execution. It should run without problems.
+13. Make the code compile, rebuild the code and restart SysNat. It will run without problem.
 
-14. Check the test report. It should contain the executed steps.
+14. Check the test report. It ontains the executed steps.
 
 * * *
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
