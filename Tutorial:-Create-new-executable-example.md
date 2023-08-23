@@ -45,8 +45,7 @@ A new Executable Example is created when a new requirement must be described or 
 8. Add the following lines to the nlxx-file:
 
        Start search.
-       Search results contain "https://github.com/iks-github/SysNat".
-       Search results contain "Operate your software system"
+       Search results contain "iks-gmbh-tools/SysNat - GitHub".
 
 9. Repeat step 4 and 5.
 
@@ -68,7 +67,7 @@ A new Executable Example is created when a new requirement must be described or 
 
 13. Make the code compile, rebuild the code and restart SysNat. It will run without problem.
 
-14. Check the test report. It ontains the executed steps.
+14. Check the test report. It contains the three executed steps.
 
 * * *
 [Back](https://github.com/iks-github/SysNat/wiki/Google-Search-Tutorial)
