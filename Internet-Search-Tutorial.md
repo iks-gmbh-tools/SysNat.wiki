@@ -3,7 +3,7 @@
 * * *
 
 ### The Task:
-This tutorial let you create the test application "Google-Search" together with an executable example which allows to automatically check whether a given web page is found by Google and listed in the search results. 
+This tutorial let you create the test application "Internet-Search" together with an executable example which allows to automatically check whether a given web page is found by the search engine _DuckDuckGo_ and listed in the search results. 
 
 
 ### Preconditions:
