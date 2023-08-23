@@ -9,7 +9,8 @@ A new Executable Example is created when a new requirement must be described or 
 
 2. Give this nlxx-file the following content:
 
-```XX: Search for SysNat with DuckDuckGo
+```
+   XX: Search for SysNat with DuckDuckGo
    Enter search text "SysNat".
 ```
 
