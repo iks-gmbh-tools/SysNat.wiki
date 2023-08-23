@@ -16,7 +16,7 @@ The most principal difference is that the Cucumber core functionality is transla
 |No support to archive test results|An archive layer is integrated|
 |Test reports simply repeats natural language instructions|Generation of a [[Domain User Valuable Test Report]]|
 |No support for Dynamic Test Objects|[Dynamic Test Objects](https://github.com/iks-github/SysNat/wiki/How-to-use-Dynamic-Test-Objects%3F) supported|
-|Only _Background _supported as Feature Level Step|Supports four kinds of [Behaviour Level Instructions](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)|
+|Only <Background> supported as Feature Level Step|Supports four kinds of [Behaviour Level Instructions](https://github.com/iks-github/SysNat/wiki/How-to-use-Behaviour-Level-Instructions%3F)|
 
 
 **Differences from the developer's point of view**
