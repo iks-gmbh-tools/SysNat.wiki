@@ -12,7 +12,7 @@ This tutorial let you create the test application "Internet-Search" together wit
 
 
 ### Doing:
-a) [[Tutorial: Create new test application]]
+a) Follow the [[Tutorial: Create new test application]]. Use 'InternetSearch' as application name, choose PRODUCTION as environment, choose login mode WITHOUT and enter start URL 'https://duckduckgo.com'.
 
 b) [[Tutorial: Create new executable example]]
 
