@@ -30,6 +30,8 @@ After analysing the inserted text for the new natural language instruction, SysN
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/ID-Mapping-Generator.png"/>
 See also [[XY]].
 
+After analysing the html code copied into the clipboard, SysNat will do the generation of the field mappings.
+
+
 # E:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/TestApp-Deletion.png"/>
-Deletes all files in the file system that relates to the selected test application.
