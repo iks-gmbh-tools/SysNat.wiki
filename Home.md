@@ -52,7 +52,7 @@ Do you know already other BDD-tools? Come to know what _SysNat_ can do more for 
 
 [[How it is designed (Architectural Guide)]]
 
-[[Google-Search Tutorial]]
+[[Internet-Search Tutorial]]
  
 ***
 
