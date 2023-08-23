@@ -14,22 +14,22 @@ The GenerationDialog offers for each of these requirements a separator tab. To s
 
 The tabs for the named requirements look that way:
 
-A:
+# A:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/TestAppGeneration.png"/>
 
-B:
+# B:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/PageObjectGeneration.png"/>
 See also [[PageChangeEvents]].
 
-C:
+# C:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/NLInstructionMethodGenerator.png"/>
 
 After analysing the inserted text for the new natural language instruction, SysNat will ask the developer a couple of details. If completely given, SysNat will do the code generation.
 
-D:
+# D:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/ID-Mapping-Generator.png"/>
 See also [[XY]].
 
-E:
+# E:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/TestApp-Deletion.png"/>
 Deletes all files in the file system that relates to the selected test application.
