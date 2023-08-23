@@ -12,7 +12,7 @@ E) Deleting a test application in SysNat with all information and files relating
 
 The GenerationDialog offers for each of these requirements a separator tab. To start the GenerationDialog start the SysNatDialog with DialogMode 'Developer' or switch to this mode by pressing SHIFT CTRL ALT m.
 
-The three tabs for the named requirements look that way:
+The tabs for the named requirements look that way:
 
 A:
 <img src="https://raw.githubusercontent.com/iks-github/SysNat/master/documentation/misc/TestAppGeneration.png"/>
