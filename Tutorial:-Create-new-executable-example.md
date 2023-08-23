@@ -60,7 +60,7 @@ A new Executable Example is created when a new requirement must be described or 
 
 11. Give the second new method the name **checkSearchResult** and the following body:
 
-        executableExample.sleep(1000);  // give browser time to finish loading the result
+        executableExample.sleep(2500);  // give browser enough time to finish loading the result
         boolean ok = executableExample.isTextCurrentlyDisplayed(possibleMatch); 
         String question = "Is text <b>" + searchText + "</b> displayed" + QUESTION_IDENTIFIER; 
         executableExample.answerQuestion(question, ok); 
