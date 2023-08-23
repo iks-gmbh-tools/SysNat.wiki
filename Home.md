@@ -56,7 +56,7 @@ Do you know already other BDD-tools? Come to know what _SysNat_ can do more for 
  
 ***
 
-Current version: **1.0.0**
+Current version: **1.3.0**
 
 Copyright by [IKS GmbH](https://www.iks-gmbh.com)
 
@@ -64,7 +64,7 @@ Licenced under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.h
 
 Supported OS: Windows
 
-Supported JVMs: 1.8
+Supported JVMs: minimum 1.8, 20 recommended
  
 ***
 
