@@ -18,12 +18,15 @@ A new Executable Example is created when a new requirement must be described or 
 
 4. As developer, have a look into the console output. The messages there contain information how the problem can be solved: by creating a new java method. A suggestion what the new method is supposed to look like is available. Copy the suggestion for the new method from the console into the clipboard. It should look like that: 
 
-`@LanguageTemplate(value = "Enter search text ^^.")`
-`public void replaceByAnExpressiveMethodName(String SysNat)`
-`{`
-    `// Implement here code that corresponds to the Language Template's promise.`
-    `// And don't forget to create a report message entry!`
-`}`
+    `@LanguageTemplate(value = "Enter search text ^^.")`
+
+    `public void replaceByAnExpressiveMethodName(String SysNat)`
+
+    `{`
+        `// Implement here code that corresponds to the Language Template's promise.`
+
+        `// And don't forget to create a report message entry!`
+    `}`
 
 5. Paste the suggestion into the file "*./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/internetsearch/**LanguageTemplatesInternetSearchBasics.java***". Rebuild the code, restart the test execution and check the test report. It is successful but shows no details, because the step defined does nothing.
 
