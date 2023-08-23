@@ -52,7 +52,7 @@ A new Executable Example is created when a new requirement must be described or 
 
 10. Give the first new method the name **startSearch** and the following body:
 
-        executableExample.getGuiController().pressEnter();
+        executableExample.getActiveGuiController().pressEnter();
         executableExample.addReportMessage("Search started.");
 
 11. Enter the following import instruction:
