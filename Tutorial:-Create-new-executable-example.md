@@ -16,20 +16,23 @@ A new Executable Example is created when a new requirement must be described or 
 
 4. As developer, have a look into the console output. The messages there contain information how the problem can be solved: by creating a new java method. A suggestion what the new method is supposed to look like is available. Copy the suggestion for the new method from the console into the clipboard. It should look like that: 
 
-       @LanguageTemplate(value = "Enter search text ^^.")
-       public void replaceByAnExpressiveMethodName(String SysNat)
-       {
-           // Implement here code that corresponds to the Language Template's promise.
-           // And don't forget to create a report message entry!
-       }
-
+`@LanguageTemplate(value = "Enter search text ^^.")`
+`public void replaceByAnExpressiveMethodName(String SysNat)`
+`{`
+    `// Implement here code that corresponds to the Language Template's promise.`
+    `// And don't forget to create a report message entry!`
+`}`
 
 5. Paste the suggestion into the file "*./sysnat.test.runtime.environment/src/main/java/com/iksgmbh/sysnat/language_templates/internetsearch/**LanguageTemplatesInternetSearchBasics.java***". Rebuild the code, restart the test execution and check the test report. It is successful but shows no details, because the step defined does nothing.
 
-6. Give the new method the name **enterSearchText** and the following body:
+6. Make the method look like that:
 
-       executableExample.getGuiController().insertText(searchString, "q");
-       executableExample.addReportMessage("Search text <b>" + searchString + "</b> entered.");
+`@LanguageTemplate(value = "Enter search text ^^.")`
+`public void enterSearchText(String searchString)`
+`{`
+	`getCurrentPage().enterTextInTextField("fieldName", searchString);`
+	`executableExample.addReportMessage("Search text <b>" + searchString + "</b> entered.");	`
+`}	`
 
 7. Make the code compile, rebuild, restart the test execution und check the test report. It tells that the first step has been executed.
 
