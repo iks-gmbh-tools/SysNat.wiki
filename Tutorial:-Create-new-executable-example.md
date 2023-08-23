@@ -5,7 +5,7 @@ A new Executable Example is created when a new requirement must be described or 
 
 **Note:** Running SysNat means starting two separate JVMs one after another. The first creates Java code and the second compiles and executes this code by calling Maven. If you change code executed by the second JVM (i.e. the LanguageTemplateContainer) you must rebuild your code base by maven (clean+install) to have the jar files in your local Maven repository updated. Otherwise your changed code will not execute. If the following instructions say *Rebuild*, it means a clean and install by Maven (best done on the parent project).
 
-1. Create a new text file *"./sysnat.natural.language.executable.examples/ExecutableExamples/**InternetSearch/SearchSysNat.nlxx***".
+1. Create a new text file *"./sysnat.natural.language.executable.examples/ExecutableExamples/**InternetSearch/SearchForSysNat.nlxx***".
 
 2. Give this nlxx-file the following content:
 
