@@ -11,7 +11,7 @@ For Eclipse, follow the instructions of [readme.md](https://github.com/iks-githu
 
 Especially take care to configure the **Domain User View** which provides an easy use for non-technical team members. This is done by hiding all modules except *sysnat.natural.language.executable.examples*. In this module, the domain user only needs the directories _ExecutableExample_, _reports_, _help_, _TestData_ as well as the file _settings.config_. 
 
-![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/sources-view.jpg)
+![](https://raw.github.com/iks-github/SysNatTesting/master/documentation/Figures/SysNatUserView.jpg)
 
 The *Domain User View* is very important for your non-technical collegues which will likely refuse to work with a developer IDE. In the prepared workspace of Eclipse the _Domain User View_ is predefined as a custom Windows Working Set of the Package Explorer, in the prepared project of IntelliJ as a custom Scope within the Project View. In case the _Sysnat User View_ is empty make sure to add the folders and files shown above.
 
